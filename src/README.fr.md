@@ -65,10 +65,10 @@ Pour $p=1$, le pas vaut $-1$, un nombre entier, et $\Lambda$ est simplement la m
 | Une matrice comme $\Lambda$ existe si et seulement si $J\bar J$ est le même | **Vérifié par Lean** |
 | Si le polynôme de Jones de $s/(-a)$ est le dénominateur quantique de $b/s$, à une unité près, alors $a+a^\ast\equiv b-b^\ast \pmod s$ | **Vérifié par Lean** |
 | La règle des multiples de $p$ | Équivalence des deux groupes **prouvée** sur papier ; lecture des bords **calculée**, aucune exception sur 27 737 paires |
-| Toute coïncidence entre un nœud et une fraction appartient à une famille infinie de ce genre | **Conjecturé**. Aucune exception pour $s$ sous 30 000 et $a-b$ entre 3 et 9 ; 4 classes indécises sur 767 en dessous de 3 000 |
+| Toute coïncidence entre un nœud et une fraction appartient à une famille infinie de ce genre | **Conjecturé**. Aucune exception connue : les 767 classes en dessous de 3 000, et les 741 coïncidences sous 30 000 avec $a-b$ entre 3 et 9, appartiennent toutes à une telle famille |
 | Il n'y a pas d'autres bords pour ce cœur | **Conjecturé** ; calculé jusqu'au dénominateur 3 000 |
 | Coïncidences avec $s$ sous 30 000 et $a-b=p$ entre 3 et 9 : il y en a 741. Le théorème en donne 516, qui sont toutes celles à reste torique. Un second cœur, avec la même $\Lambda$, en donne 71 de plus | **Calculé** ; les deux constructions sont **vérifiées par Lean**. Les 154 autres viennent de six autres cœurs du même genre (seulement **calculé**) : **aucune ne reste sans explication** dans ce domaine |
-| En dessous de 3 000 : les 518 classes à reste torique sont toutes expliquées ; 245 des 249 autres relèvent d'un autre cœur, avec sa propre famille infinie ; pour 4, nous n'en avons pas encore trouvé | **Calculé** |
+| En dessous de 3 000 : les 518 classes à reste torique sont toutes expliquées ; les 249 autres relèvent toutes d'un autre cœur, avec sa propre famille infinie | **Calculé** |
 
 ## 6. Pour aller plus loin
 

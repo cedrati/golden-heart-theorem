@@ -63,10 +63,10 @@ For <i>p</i> = 1 the step is −1, a whole number, and Λ is just the matrix <
 | A matrix like Λ exists if and only if <i>JJ̄</i> is the same | **Checked by Lean** |
 | If the Jones polynomial of <i>s</i>/(−<i>a</i>) is the quantum denominator of <i>b</i>/<i>s</i>, up to a unit, then <i>a</i> + <i>a</i><sup>∗</sup> ≡ <i>b</i> − <i>b</i><sup>∗</sup> (mod <i>s</i>) | **Checked by Lean** |
 | The rule with multiples of <i>p</i> | Equivalence of the two groups **proved** on paper; reading of the flanks **computed**, no exception in 27,737 pairs |
-| Every coincidence between a knot and a fraction belongs to an infinite family of this kind | **Conjectured**. No exception for <i>s</i> &lt; 30,000 and <i>a</i> − <i>b</i> between 3 and 9; 4 undecided classes out of 767 below 3,000 |
+| Every coincidence between a knot and a fraction belongs to an infinite family of this kind | **Conjectured**. No exception is known: all 767 classes below 3,000, and all 741 coincidences below 30,000 with <i>a</i> − <i>b</i> between 3 and 9, belong to such a family |
 | There are no other flanks for this heart | **Conjectured**; computed up to denominator 3,000 |
 | Coincidences with <i>s</i> &lt; 30,000 and <i>a</i> − <i>b</i> = <i>p</i> between 3 and 9: there are 741. The theorem gives 516 of them, which are all those with a torus remainder. A second heart, with the same Λ, gives 71 more | **Computed**; both constructions are **checked by Lean**. The 154 others come from six more hearts of the same kind (**computed** only), so **none is left unexplained** in this range |
-| Below <i>s</i> = 3,000: all 518 classes with a torus remainder are explained; 245 of the 249 others start from another heart with its own infinite family; for 4, we found none so far | **Computed** |
+| Below <i>s</i> = 3,000: all 518 classes with a torus remainder are explained; the 249 others all start from another heart with its own infinite family | **Computed** |
 
 ## 6. Read more
 

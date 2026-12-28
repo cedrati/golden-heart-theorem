@@ -191,6 +191,8 @@ Le côté gauche est la trace de $\gamma$. Chaque polynôme porte un tel nombre 
 
 **Ouvert.**
 1. Y a-t-il d'autres bords pour le cœur du §2 ? Nous conjecturons que non.
-2. Toute coïncidence entre un polynôme de Jones et un dénominateur quantique vient-elle d'un cœur et d'un entrelaceur ? En dessous de 3 000, il y a 767 classes. Les 518 à reste torique sont toutes expliquées. Parmi les 249 autres, 245 appartiennent à une classe qui a son propre point de départ, dont la matrice est un entrelaceur et donne une famille infinie (**calculé**). Pour les 4 autres ($s=1709, 1711, 2111, 2651$), nous n'en avons pas encore trouvé. Leurs translations ont de grands dénominateurs, de 235 à 707, où la recherche va moins loin. Nous nous attendons à ce que chaque classe en ait un.
+2. Toute coïncidence entre un polynôme de Jones et un dénominateur quantique vient-elle d'un cœur et d'un entrelaceur ? En dessous de 3 000, il y a 767 classes. Les 518 à reste torique sont toutes expliquées. Les 249 autres appartiennent toutes à une classe qui a son propre point de départ, dont la matrice est un entrelaceur et donne une famille infinie (**calculé**, vérifié par deux programmes).
+
+**Un motif** (**calculé**, 767 classes sur 767). Le point $c$ où l'entrelacement a lieu peut toujours être trouvé avec le dénominateur $s\thinspace q$ ou $2s\thinspace q$, où $s$ est le dénominateur de la paire de départ et $q$ celui de la translation. Pour 395 classes, $c$ est la fraction $b/s$ de la paire de départ elle-même, décalée d'un multiple de $1/m$. Nous ne savons pas pourquoi ; ce pourrait être le chemin vers une preuve de la conjecture.
 3. Quelles paires de fractions ont un point de départ, et pas seulement une matrice $\Lambda$ ?
 4. Y a-t-il une raison topologique, sur les nœuds eux-mêmes ?
