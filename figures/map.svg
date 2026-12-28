@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 430" role="img" font-family="system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif"><title>One theorem, one number p</title><defs><marker id="a1f2a36" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="4.6" markerHeight="4.6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#1f2a36"/></marker><marker id="a5b6876" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="4.6" markerHeight="4.6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#5b6876"/></marker><marker id="a2563a8" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="4.6" markerHeight="4.6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#2563a8"/></marker><marker id="ad4691e" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="4.6" markerHeight="4.6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#d4691e"/></marker><marker id="a2f8557" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="4.6" markerHeight="4.6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#2f8557"/></marker><marker id="ab3372f" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="4.6" markerHeight="4.6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#b3372f"/></marker></defs><rect width="960" height="430" rx="14" fill="#ffffff"/><text x="480.0" y="42.0" font-size="24" fill="#1f2a36" text-anchor="middle" font-weight="650" >One theorem, one number p</text>
+<text x="480.0" y="70.0" font-size="16" fill="#5b6876" text-anchor="middle" font-weight="400" >p measures the step (p − 2)/p of the translation</text>
+<rect x="60.0" y="104.0" width="260.0" height="190.0" rx="12" fill="#fbf1d3" stroke="#b7860b" stroke-width="2" />
+<text x="190.0" y="144.0" font-size="26" fill="#b7860b" text-anchor="middle" font-weight="700" >p = 1</text>
+<text x="190.0" y="180.0" font-size="16.5" fill="#1f2a36" text-anchor="middle" font-weight="600" >whole step: −1</text>
+<text x="190.0" y="212.0" font-size="15.5" fill="#5b6876" text-anchor="middle" font-weight="400" >remainder: the trivial knot</text>
+<text x="190.0" y="262.0" font-size="17" fill="#b7860b" text-anchor="middle" font-weight="650" >the golden ratio</text>
+<rect x="350.0" y="104.0" width="260.0" height="190.0" rx="12" fill="#eef1f4" stroke="#5b6876" stroke-width="2" />
+<text x="480.0" y="144.0" font-size="26" fill="#5b6876" text-anchor="middle" font-weight="700" >p = 2</text>
+<text x="480.0" y="180.0" font-size="16.5" fill="#1f2a36" text-anchor="middle" font-weight="600" >no step: 0</text>
+<text x="480.0" y="212.0" font-size="15.5" fill="#5b6876" text-anchor="middle" font-weight="400" >remainder: the Hopf link</text>
+<text x="480.0" y="262.0" font-size="17" fill="#5b6876" text-anchor="middle" font-weight="650" >between the two</text>
+<rect x="640.0" y="104.0" width="260.0" height="190.0" rx="12" fill="#e4eef8" stroke="#2563a8" stroke-width="2" />
+<text x="770.0" y="144.0" font-size="26" fill="#2563a8" text-anchor="middle" font-weight="700" >p ≥ 3</text>
+<text x="770.0" y="180.0" font-size="16.5" fill="#1f2a36" text-anchor="middle" font-weight="600" >fractional step</text>
+<text x="770.0" y="212.0" font-size="15.5" fill="#5b6876" text-anchor="middle" font-weight="400" >remainder: torus link T(2, p)</text>
+<text x="770.0" y="262.0" font-size="17" fill="#2563a8" text-anchor="middle" font-weight="650" >families F1 to F9, and more</text>
+<path d="M322 199h24" fill="none" stroke="#5b6876" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#a5b6876)"/>
+<path d="M612 199h24" fill="none" stroke="#5b6876" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#a5b6876)"/>
+<text x="480.0" y="340.0" font-size="17" fill="#1f2a36" text-anchor="middle" font-weight="600" >The remainder is the small knot that is left over when the two sides are compared as vectors.</text>
+<text x="480.0" y="370.0" font-size="15.5" fill="#5b6876" text-anchor="middle" font-weight="400" >p = 1: every golden case is obtained (checked by Lean).</text>
+<text x="480.0" y="396.0" font-size="15.5" fill="#5b6876" text-anchor="middle" font-weight="400" >p ≥ 3: every pair of flanks built from the two starting points works (checked by Lean).</text></svg>

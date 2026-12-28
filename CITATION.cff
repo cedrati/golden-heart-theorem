@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+title: "The Golden Heart Theorem: quantum fractional translations and coincidences between Jones polynomials and q-deformed rationals"
+message: "If you use this work, please cite it as below."
+type: software
+authors:
+  - family-names: Cedrati
+    given-names: Olivier
+repository-code: "https://github.com/cedrati/golden-heart-theorem"
+date-released: 2026-12-28
+keywords:
+  - knot theory
+  - Jones polynomial
+  - rational knots
+  - q-deformed rationals
+  - modular group
+  - Burau representation
+  - golden ratio
+  - Lean 4
+license:
+  - Apache-2.0
+  - CC-BY-4.0

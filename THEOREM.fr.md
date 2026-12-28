@@ -1,0 +1,122 @@
+# Le théorème du cœur d'or : énoncé et preuve
+
+*[English version](THEOREM.md)* · *Olivier Cedrati et Claude (Anthropic), 28 décembre 2026.*
+
+**Statut :** le théorème du §2, le cas doré (§4), le critère (§6) et la congruence (§7) sont **vérifiés par Lean** ([fichiers](lean/README.md)). Ce qui est seulement calculé ou conjecturé est signalé. Relu par des IA seulement.
+
+## 1. Le cadre
+
+**La représentation.** On pose $\delta=u-u^{-1}$ et $N_6=\delta^2+1$. Soient $S,T$ les générateurs habituels de $\mathrm{SL}_2(\mathbb Z)$ et
+```math
+\rho(S)=\begin{pmatrix}0&-1\cr 1&0\end{pmatrix},\qquad \rho(T)=\begin{pmatrix}u&1\cr 0&u^{-1}\end{pmatrix},\qquad e_1=\begin{pmatrix}1\cr 0\end{pmatrix},\qquad w=\begin{pmatrix}1\cr -\delta\end{pmatrix}.
+```
+À une normalisation près, c'est la représentation de Burau réduite du groupe de tresses à trois brins, et le groupe modulaire $q$-déformé de Morier-Genoud et Ovsienko, avec $q=u^2$.
+
+**Les deux polynômes.** Pour $\gamma$ dans $\mathrm{SL}_2(\mathbb Z)$ :
+- $\Sigma(\gamma)$ est le coefficient en bas à gauche de $\rho(\gamma)$. Si la première colonne de $\gamma$ est $(b,s)$, c'est le **dénominateur quantique** de $b/s$, à une puissance de $u$ près.
+- $J(\gamma)$ est la seconde coordonnée de $\rho(\gamma)w$. Si la première colonne de $\gamma$ est $(a,s)$, c'est le **polynôme de Jones** du nœud rationnel $s/(-a)$, à une unité et un changement de variable près (Lawrence et Rosenstein, théorème 4.2).
+
+**Notations.** $L=ST^{-1}S^{-1}$ est la matrice $`\begin{pmatrix}1&0\cr 1&1\end{pmatrix}`$. Pour une matrice $g$, $\tilde g$ est $g$ dont on a échangé les deux lignes et les deux colonnes ; donc $\tilde T=L$. Enfin $`K_0=\begin{pmatrix}\delta&1\cr 1&-\delta\end{pmatrix}`$.
+
+## 2. Le théorème
+
+On fixe un entier $p$. On pose $P=L^pTL^{-p}$ et $P'=(TL^{-p})\thinspace T\thinspace(TL^{-p})^{-1}$. Ce sont deux copies de $T$, centrées en $1/p$ et en $(p-1)/p$.
+
+**Paires permises.** Ce sont les paires $(g,g')$ obtenues à partir des deux paires de départ
+- $(1,1)$ (premier type),
+- $(L^p,\ TL^{-p})$ (second type),
+
+par les mouvements $(g,g')\to(T^{\pm1}g,\ T^{\pm1}g')$, $\ (g,g')\to(P^{\pm1}g,\ P'^{\pm1}g')$ et $(g,g')\to(gT^n,\ g'T^n)$.
+
+> **Théorème.** Pour toute paire permise $(g,g')$, on pose
+> $$A=g'^{-1}S^{-1}\cdot L^{p-1}T\cdot\tilde g\thinspace ST,\qquad B=g'^{-1}S^{-1}\cdot T^{p+1}\cdot g.$$
+> Alors $J(A)=u^{-1}\thinspace\Sigma(B)$. Plus précisément,
+> $$\rho(A)w=\lambda\thinspace e_1+u^{-1}\rho(B)e_1,$$
+> où le reste est $\lambda=J(L^p)$ pour le premier type et $\lambda=u^{-1}J(L^{-p})$ pour le second.
+
+**En mots.** Les blocs du milieu, $L^{p-1}T$ et $T^{p+1}$, sont le **cœur** : ils donnent le motif $[x+p-1,1,x]\leftrightarrow[x,x+p+1]$, où $x$ est absorbé par les mouvements avec $T$. Les matrices $g$ et $g'$ sont les deux **bords**. Le reste $J(L^p)$ est, à une unité et au miroir près, le polynôme de Jones de l'entrelacs torique $T(2,p)$. Pour lire $A$ et $B$ comme un nœud et une fraction, on les multiplie par des puissances de $T$ de façon que les coefficients en bas à droite soient entre $0$ et $s$ ; cela change seulement les deux côtés par la même puissance de $u$.
+
+## 3. La preuve
+
+**Étape 1. Une torsion.** Pour tout $g$, $\rho(\tilde g)K_0=K_0\thinspace\rho(g)$. Il suffit de le vérifier sur $S$ et $T$. De plus, $\rho(ST)w=u^{-1}K_0e_1$.
+
+**Étape 2. La matrice $\Lambda$.** On pose $X=u^p$ et
+```math
+\Lambda=\rho(S)^{-1}\bigl(\rho(L^{p-1}T)K_0-\rho(T^{p+1})\bigr).
+```
+Un calcul direct donne une matrice triangulaire supérieure :
+```math
+\Lambda=\begin{pmatrix}u\thinspace\dfrac{X-N_6X^{-1}}{\delta}&\dfrac{Xu^{-2}-X^{-1}u^{2}}{\delta}\cr 0&u^{-1}\thinspace\dfrac{N_6X-X^{-1}}{\delta}\end{pmatrix}.
+```
+En $u=1$, c'est $`\begin{pmatrix}p&p-2\cr 0&p\end{pmatrix}`$, qui agit comme $z\mapsto z+\frac{p-2}{p}$.
+
+**Étape 3. L'assemblage.** Pour **tous** $g$ et $g'$, les étapes 1 et 2 donnent
+```math
+\rho(A)w-u^{-1}\rho(B)e_1=u^{-1}\rho(g')^{-1}\thinspace\Lambda\thinspace\rho(g)e_1.
+```
+Le théorème est donc vrai dès que $\Lambda\rho(g)e_1=c\thinspace\rho(g')e_1$ pour un scalaire $c$, et alors $\lambda=u^{-1}c$.
+
+**Étape 4. Les paires permises vérifient cette condition.**
+- *Départ.* $\Lambda e_1$ est un multiple de $e_1$, et $\Lambda\rho(L^p)e_1$ est un multiple de $\rho(TL^{-p})e_1$.
+- *Mouvements.* $\Lambda\rho(T)=\rho(T)\Lambda$ et $\Lambda\rho(P)=\rho(P')\Lambda$. La condition est donc conservée quand on multiplie $g$ et $g'$ à gauche par $T$ et $T$, ou par $P$ et $P'$. Multiplier à droite par $T^n$ multiplie seulement $\rho(g)e_1$ et $\rho(g')e_1$ par la même puissance de $u$. ∎
+
+**Ce qu'est $\Lambda$.** Un **entrelaceur** : la représentation $\rho$, restreinte au groupe engendré par $T$ et $P$, et restreinte au groupe engendré par $T$ et $P'$, est la même au changement de base $\Lambda$ près. Les deux groupes se déduisent l'un de l'autre par une translation de $(p-2)/p$, qui n'est pas dans $\mathrm{SL}_2(\mathbb Z)$ pour $p\ge3$.
+
+## 4. Le cas doré, $p=1$
+
+Pour $p=1$, $\Lambda=\rho(T^{-1})$. Donc $(g,T^{-1}g)$ est permise pour **tout** $g$, et le reste est une puissance de $u$ : le nœud trivial.
+
+> **Théorème (cas doré).** Soit $a(a+1)-bs=1$. Il existe un $g$ tel que, avec $p=1$ et $g'=T^{-1}g$, la matrice $AT^{-1}$ soit $`\begin{pmatrix}a&b\cr s&a+1\end{pmatrix}`$.
+
+La condition $a(a+1)\equiv1 \pmod s$ est l'équation de $1/\varphi$, l'inverse du nombre d'or. Le [théorème doré](https://github.com/cedrati/jones-rational-coincidences/blob/main/golden/README.fr.md) est donc le cas $p=1$, sans rien oublier.
+
+*Preuve.* Avec la réflexion $\bar g$ (la conjugaison par $\mathrm{diag}(1,-1)$), on a $\tilde g=S\bar gS^{-1}$. Cela donne $AT^{-1}=g^{-1}(TS^{-1}TS)\bar g$. La matrice $TS^{-1}TS$ est $kU\bar k^{-1}$ avec $U=ST$ et $k=T^{-1}S$, donc $AT^{-1}=hU\bar h^{-1}$ avec $h=g^{-1}k$. Toute matrice $`\begin{pmatrix}a&b\cr s&a+1\end{pmatrix}`$ de déterminant 1 a cette forme : c'est un fait classique (nombre de classes un pour $\mathbb Z[\varphi]$, avec une unité de norme $-1$), prouvé en Lean par une descente d'Euclide. ∎
+
+## 5. La règle sur les fractions continues
+
+Nous avons d'abord trouvé les bords permis dans une table. Pour $p\ge3$, les deux bords ont le numérateur $N=pM$. Le bord droit est $N/(M+e)$. Le bord gauche, lu dans l'autre sens, est $N/l$ avec $N-l=M-e$.
+
+> **Règle.** La coïncidence a lieu, pour tout $x$, exactement quand $M/e$ est dans l'orbite de $1/0$ sous le groupe $G_p$ engendré par $S$ et $T^p$ ; autrement dit, quand $M/e$ a une fraction continue signée dont toutes les entrées sont des multiples de $p$.
+
+- **C'est la même condition qu'au §2** (**prouvé** sur papier). Le changement de coordonnée $z\mapsto pz-1$ envoie $T$ sur $T^p$ et $P$ sur $L^{-p}$. Le groupe engendré par $T^p$ et $L^p$ est d'indice 2 dans $G_p$, et $S$ échange les deux générateurs, au signe près. Les deux orbites du §2, celles de $\infty$ et de $1/p$, forment donc ensemble l'orbite de $\infty$ sous $G_p$. La relation entre les deux bords, $l=M+e+(p-2)M$, est l'action de $\Lambda$ en $u=1$.
+- **La lecture des bords comme $g$ et $g'$** est **calculée**, pas rédigée comme une preuve. Pour $3\le p\le7$, la règle a été testée sur 27 737 paires de bords : 855 coïncidences, 26 882 échecs, aucune exception (trois valeurs de $x$, modulo un grand nombre premier). Sur un échantillon, 700 égalités ont été vérifiées exactement.
+- **Qu'il n'y ait pas d'autres bords** est **conjecturé**. Calculé pour tous les dénominateurs jusqu'à 3 000, pour $3\le p\le12$.
+
+## 6. Quand une telle matrice existe-t-elle ?
+
+Soient $c=g\cdot\infty$ et $c'=g'\cdot\infty$ deux fractions, et $P_c=gTg^{-1}$. On note $\Sigma(c)$ et $J(c)$ les deux polynômes de $g$, et $\bar J$ le polynôme $J$ où l'on échange $u$ et $u^{-1}$ (l'image miroir).
+
+> **Critère.** Il existe une matrice inversible qui commute à $\rho(T)$ et transporte $\rho(P_c)$ sur $\rho(P_{c'})$ si et seulement si $J(c)\bar J(c)=J(c')\bar J(c')$. Dans la base $(e_1,w)$ de vecteurs propres de $\rho(T)$, c'est alors
+> $$\Lambda=\mathrm{diag}\bigl(\bar J(c')\Sigma(c),\ \bar J(c)\Sigma(c')\bigr).$$
+
+*Preuve.* Une matrice commute à $\rho(T)$ exactement quand elle est diagonale dans cette base. La trace de $\rho(T)\rho(P_c)$ vaut $2-J(c)\bar J(c)$, donc la condition est nécessaire. Pour la matrice ci-dessus, $\Lambda\rho(P_c)-\rho(P_{c'})\Lambda$ vaut $J(c)\bar J(c)-J(c')\bar J(c')$ fois une matrice de rang un, donc la condition est suffisante. La matrice est inversible parce que $J$, $\bar J$ et $\Sigma$ ne sont pas nuls : en $u=1$, ils valent $\pm$ le dénominateur. ∎
+
+**Ce critère est proche de résultats connus.** Pour les nœuds à deux ponts, $J\bar J$ détermine le polynôme $Q$, et réciproquement (Kanenobu, 1989) ; la condition dit donc « même polynôme $Q$ ». Voir [PRIOR-WORK.md](PRIOR-WORK.md).
+
+**Une matrice ne suffit pas.** Pour obtenir des coïncidences, il faut aussi un point de départ, comme le cœur du §2. L'existence de $\Lambda$ seule n'en donne aucune.
+
+## 7. Une condition nécessaire pour toute coïncidence
+
+> **Théorème.** Soit $s\ne0$. Si $J(\gamma)=\pm u^k\thinspace\Sigma(\gamma')$, où les premières colonnes de $\gamma$ et $\gamma'$ sont $(a,s)$ et $(b,s)$, alors $s$ divise $(a-b)ab+a+b$. Autrement dit, $a+a^\ast\equiv b-b^\ast \pmod s$, où l'étoile est l'inverse modulo $s$.
+
+Le côté gauche est la trace de $\gamma$. Chaque polynôme porte un tel nombre dans sa pente en $u=1$. Le même argument donne $a+a^\ast\equiv c+c^\ast$ pour deux nœuds, et $b-b^\ast\equiv d-d^\ast$ pour deux fractions. La condition n'est pas suffisante.
+
+## 8. D'autres cœurs, et des questions ouvertes
+
+**Le cœur général** (**vérifié par Lean**, `seed_laurent`). Les étapes 3 et 4 marchent pour deux blocs du milieu quelconques. Chaque paire de blocs donne donc sa propre matrice $\Lambda$, et ses propres familles quand cette matrice est un entrelaceur.
+
+**Un second cœur, avec la même $\Lambda$** (**vérifié par Lean**, `six_laurent`). Une autre paire de blocs donne exactement $(u^2+u^{-2})\Lambda$, où $\Lambda$ est la matrice de $p=3$. Il a donc les mêmes paires permises, et son reste est multiplié par $u^2+u^{-2}$, le polynôme de l'entrelacs de Hopf.
+
+**Trois autres cœurs sont connus** (le premier est celui ci-dessus ; les deux autres sont seulement **calculés**). Ils couvrent les 89 coïncidences, sur 605, que le théorème n'explique pas dans notre recherche en dessous de 30 000 :
+
+| Pas, à un entier près | Nombre de cas | Reste |
+| --- | --- | --- |
+| 1/3, le second cœur | 71 | le produit des polynômes de $T(2,2)$ et de $T(2,3)$ |
+| 2/3 | 10 | pas un entrelacs torique |
+| 1/2 | 8 | pas un entrelacs torique |
+
+**Ouvert.**
+1. Y a-t-il d'autres bords pour le cœur du §2 ? Nous conjecturons que non.
+2. Toute coïncidence entre un polynôme de Jones et un dénominateur quantique vient-elle d'un cœur et d'un entrelaceur ? En dessous de 3 000, il y a 767 classes. Les 518 à reste torique sont toutes expliquées. Parmi les 249 autres, au moins 115 appartiennent à des familles infinies semblables ; le calcul est en cours.
+3. Quelles paires de fractions ont un point de départ, et pas seulement une matrice $\Lambda$ ?
+4. Y a-t-il une raison topologique, sur les nœuds eux-mêmes ?

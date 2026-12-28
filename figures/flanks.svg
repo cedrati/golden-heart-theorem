@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 560" role="img" font-family="system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif"><title>How the good flanks are built (p = 3)</title><defs><marker id="a1f2a36" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="4.6" markerHeight="4.6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#1f2a36"/></marker><marker id="a5b6876" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="4.6" markerHeight="4.6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#5b6876"/></marker><marker id="a2563a8" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="4.6" markerHeight="4.6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#2563a8"/></marker><marker id="ad4691e" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="4.6" markerHeight="4.6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#d4691e"/></marker><marker id="a2f8557" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="4.6" markerHeight="4.6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#2f8557"/></marker><marker id="ab3372f" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="4.6" markerHeight="4.6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#b3372f"/></marker></defs><rect width="960" height="560" rx="14" fill="#ffffff"/><text x="480.0" y="42.0" font-size="24" fill="#1f2a36" text-anchor="middle" font-weight="650" >How the good flanks are built (p = 3)</text>
+<text x="480.0" y="70.0" font-size="16" fill="#5b6876" text-anchor="middle" font-weight="400" >Start from 1/0. Use only multiples of 3. Each fraction M/e gives a pair of flanks</text>
+<path d="M480.0 180.0L150.0 232.0" fill="none" stroke="#d9dee4" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M480.0 180.0L370.0 232.0" fill="none" stroke="#d9dee4" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M480.0 180.0L590.0 232.0" fill="none" stroke="#d9dee4" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M480.0 180.0L810.0 232.0" fill="none" stroke="#d9dee4" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="382.0" y="100.0" width="196.0" height="80.0" rx="8" fill="#fbf1d3" stroke="#b7860b" stroke-width="1.5" />
+<text x="480.0" y="127.0" font-size="19" fill="#1f2a36" text-anchor="middle" font-weight="700" >1/0</text>
+<text x="480.0" y="149.0" font-size="15" fill="#5b6876" text-anchor="middle" font-weight="400" >start</text>
+<text x="480.0" y="170.0" font-size="15" fill="#b7860b" text-anchor="middle" font-weight="600" >numerator 3</text>
+<rect x="52.0" y="232.0" width="196.0" height="80.0" rx="8" fill="#e2f1e8" stroke="#2f8557" stroke-width="1.5" />
+<text x="150.0" y="259.0" font-size="19" fill="#1f2a36" text-anchor="middle" font-weight="700" >6/1</text>
+<text x="150.0" y="281.0" font-size="15" fill="#5b6876" text-anchor="middle" font-weight="400" >6</text>
+<text x="150.0" y="302.0" font-size="15" fill="#2f8557" text-anchor="middle" font-weight="600" >numerator 18</text>
+<rect x="272.0" y="232.0" width="196.0" height="80.0" rx="8" fill="#e2f1e8" stroke="#2f8557" stroke-width="1.5" />
+<text x="370.0" y="259.0" font-size="19" fill="#1f2a36" text-anchor="middle" font-weight="700" >3/−1</text>
+<text x="370.0" y="281.0" font-size="15" fill="#5b6876" text-anchor="middle" font-weight="400" >−3</text>
+<text x="370.0" y="302.0" font-size="15" fill="#2f8557" text-anchor="middle" font-weight="600" >numerator 9</text>
+<rect x="492.0" y="232.0" width="196.0" height="80.0" rx="8" fill="#e2f1e8" stroke="#2f8557" stroke-width="1.5" />
+<text x="590.0" y="259.0" font-size="19" fill="#1f2a36" text-anchor="middle" font-weight="700" >3/1</text>
+<text x="590.0" y="281.0" font-size="15" fill="#5b6876" text-anchor="middle" font-weight="400" >3</text>
+<text x="590.0" y="302.0" font-size="15" fill="#2f8557" text-anchor="middle" font-weight="600" >numerator 9</text>
+<rect x="712.0" y="232.0" width="196.0" height="80.0" rx="8" fill="#e2f1e8" stroke="#2f8557" stroke-width="1.5" />
+<text x="810.0" y="259.0" font-size="19" fill="#1f2a36" text-anchor="middle" font-weight="700" >9/1</text>
+<text x="810.0" y="281.0" font-size="15" fill="#5b6876" text-anchor="middle" font-weight="400" >9</text>
+<text x="810.0" y="302.0" font-size="15" fill="#2f8557" text-anchor="middle" font-weight="600" >numerator 27</text>
+<path d="M370.0 312.0L150.0 366.0" fill="none" stroke="#d9dee4" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M370.0 312.0L370.0 366.0" fill="none" stroke="#d9dee4" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M590.0 312.0L590.0 366.0" fill="none" stroke="#d9dee4" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M590.0 312.0L810.0 366.0" fill="none" stroke="#d9dee4" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="52.0" y="366.0" width="196.0" height="80.0" rx="8" fill="#e4eef8" stroke="#2563a8" stroke-width="1.5" />
+<text x="150.0" y="393.0" font-size="19" fill="#1f2a36" text-anchor="middle" font-weight="700" >8/−3</text>
+<text x="150.0" y="415.0" font-size="15" fill="#5b6876" text-anchor="middle" font-weight="400" >−(3 − 1/3)</text>
+<text x="150.0" y="436.0" font-size="15" fill="#2563a8" text-anchor="middle" font-weight="600" >numerator 24</text>
+<rect x="272.0" y="366.0" width="196.0" height="80.0" rx="8" fill="#e4eef8" stroke="#2563a8" stroke-width="1.5" />
+<text x="370.0" y="393.0" font-size="19" fill="#1f2a36" text-anchor="middle" font-weight="700" >10/−3</text>
+<text x="370.0" y="415.0" font-size="15" fill="#5b6876" text-anchor="middle" font-weight="400" >−(3 + 1/3)</text>
+<text x="370.0" y="436.0" font-size="15" fill="#2563a8" text-anchor="middle" font-weight="600" >numerator 30</text>
+<rect x="492.0" y="366.0" width="196.0" height="80.0" rx="8" fill="#e4eef8" stroke="#2563a8" stroke-width="1.5" />
+<text x="590.0" y="393.0" font-size="19" fill="#1f2a36" text-anchor="middle" font-weight="700" >8/3</text>
+<text x="590.0" y="415.0" font-size="15" fill="#5b6876" text-anchor="middle" font-weight="400" >3 − 1/3</text>
+<text x="590.0" y="436.0" font-size="15" fill="#2563a8" text-anchor="middle" font-weight="600" >numerator 24</text>
+<rect x="712.0" y="366.0" width="196.0" height="80.0" rx="8" fill="#e4eef8" stroke="#2563a8" stroke-width="1.5" />
+<text x="810.0" y="393.0" font-size="19" fill="#1f2a36" text-anchor="middle" font-weight="700" >10/3</text>
+<text x="810.0" y="415.0" font-size="15" fill="#5b6876" text-anchor="middle" font-weight="400" >3 + 1/3</text>
+<text x="810.0" y="436.0" font-size="15" fill="#2563a8" text-anchor="middle" font-weight="600" >numerator 30</text>
+<text x="480.0" y="484.0" font-size="16" fill="#1f2a36" text-anchor="middle" font-weight="400" >Allowed: any fraction M/e whose signed continued fraction has only multiples of p.</text>
+<text x="480.0" y="512.0" font-size="16" fill="#b3372f" text-anchor="middle" font-weight="600" >5/1 is not allowed: 5 is not a multiple of 3, and the coincidence fails.</text>
+<text x="480.0" y="540.0" font-size="14" fill="#5b6876" text-anchor="middle" font-weight="400" >The numerator of both flanks is p × M. Only the first cases are drawn.</text></svg>
