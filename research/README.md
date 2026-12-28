@@ -8,6 +8,7 @@
 | [`2-heart/`](2-heart/REPORT.md) | The theorem: proof, counts, other hearts, and a list of every statement with its status |
 | [`3-lambda/`](3-lambda/NOTE.md) | The criterion with <i>JJ̄</i> and the explicit matrix |
 | [`4-bibliography/`](4-bibliography/REPORT.md) | The literature search |
+| [`5-last-sixty/`](5-last-sixty/results.txt) | The 60 classes below 3,000 that a first, short search had left without an infinite family. A longer search finds one for 56 of them |
 
 The steps before the theorem are in [jones-rational-coincidences](https://github.com/cedrati/jones-rational-coincidences/tree/main/research): the golden family, the families F1 to F5, and the census below 3,000.
 

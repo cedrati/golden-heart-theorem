@@ -67,7 +67,7 @@ For $p=1$ the step is $-1$, a whole number, and $\Lambda$ is just the matrix $T^
 | The rule with multiples of $p$ | Equivalence of the two groups **proved** on paper; reading of the flanks **computed**, no exception in 27,737 pairs |
 | There are no other flanks for this heart | **Conjectured**; computed up to denominator 3,000 |
 | Coincidences with $s<30{,}000$ and $a-b=p$ between 3 and 9: there are 741. The theorem gives 516 of them, which are all those with a torus remainder. A second heart, with the same $\Lambda$, gives 71 more | **Computed**; both constructions are **checked by Lean**. Of the 154 others, 18 have two other hearts, and **136 are not explained** |
-| Below $s=3{,}000$: all 518 classes with a torus remainder are explained; 189 of the 249 others start from another heart with its own infinite family; for 60, we found none | **Computed** |
+| Below $s=3{,}000$: all 518 classes with a torus remainder are explained; 245 of the 249 others start from another heart with its own infinite family; for 4, we found none so far | **Computed** |
 
 ## 6. Read more
 

@@ -67,7 +67,7 @@ Pour $p=1$, le pas vaut $-1$, un nombre entier, et $\Lambda$ est simplement la m
 | La règle des multiples de $p$ | Équivalence des deux groupes **prouvée** sur papier ; lecture des bords **calculée**, aucune exception sur 27 737 paires |
 | Il n'y a pas d'autres bords pour ce cœur | **Conjecturé** ; calculé jusqu'au dénominateur 3 000 |
 | Coïncidences avec $s$ sous 30 000 et $a-b=p$ entre 3 et 9 : il y en a 741. Le théorème en donne 516, qui sont toutes celles à reste torique. Un second cœur, avec la même $\Lambda$, en donne 71 de plus | **Calculé** ; les deux constructions sont **vérifiées par Lean**. Parmi les 154 autres, 18 ont deux autres cœurs, et **136 ne sont pas expliquées** |
-| En dessous de 3 000 : les 518 classes à reste torique sont toutes expliquées ; 189 des 249 autres relèvent d'un autre cœur, avec sa propre famille infinie ; pour 60, nous n'en avons trouvé aucun | **Calculé** |
+| En dessous de 3 000 : les 518 classes à reste torique sont toutes expliquées ; 245 des 249 autres relèvent d'un autre cœur, avec sa propre famille infinie ; pour 4, nous n'en avons pas encore trouvé | **Calculé** |
 
 ## 6. Pour aller plus loin
 

@@ -172,6 +172,6 @@ The left side is the trace of <i>γ</i>. Each polynomial carries such a number i
 
 **Open.**
 1. Are there other flanks for the heart of §2? We conjecture that there are none.
-2. Does every coincidence between a Jones polynomial and a quantum denominator come from a heart and an intertwiner? Below 3,000, there are 767 classes. All 518 with a torus remainder are explained. Among the 249 others, 189 belong to a class with a starting point of its own, whose matrix is an intertwiner and gives an infinite family (**computed**). For the 60 others, we found no intertwiner, in a bounded search.
+2. Does every coincidence between a Jones polynomial and a quantum denominator come from a heart and an intertwiner? Below 3,000, there are 767 classes. All 518 with a torus remainder are explained. Among the 249 others, 245 belong to a class with a starting point of its own, whose matrix is an intertwiner and gives an infinite family (**computed**). For the 4 others (<i>s</i> = 1709,1711,2111,2651), we found none so far. Their translations have large denominators, from 235 to 707, where the search goes less far. We expect that every class has one.
 3. Which pairs of fractions have a starting point, and not only a matrix Λ?
 4. Is there a topological reason, on the knots themselves?
