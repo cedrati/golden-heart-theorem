@@ -248,8 +248,23 @@ satisfy $J(A_n)=u^{-1}\Sigma(B_n)$ for every $n$.
 
 Lean does not say that the lists are complete. This comes from the searches (**computed**).
 
+**A condition on the first seeds** (**checked by Lean**, `Palindrome.lean`). Put $h=g_2^{-1}g_1$, as in §8. If $(A,B)$ is a coincidence, then
+```math
+-\delta^2-\mathrm{tr}\bigl(\rho(h)K_0\bigr)=\bar x\thinspace x
+```
+for a Laurent polynomial $x$ with $x(1)=a-b$: a polynomial times its mirror. The left side is always a palindrome, for every $h$; the theorem says more: for a coincidence, it splits into a half and its mirror image. *Proof.* The left side is $\mathrm{det}\thinspace X$. By §8, $X$ is triangular and its first diagonal entry is the mirror of the second. ∎
+
+The matrix $hW$ has determinant $-1$ and trace $-(a-b)^2$, so for a given $a-b$ there are finitely many classes of such matrices. For $a-b$ from 1 to 26 (**computed**):
+
+| Classes | Number | Coincidences |
+| --- | --- | --- |
+| that fail the condition | 542 | none, by the theorem |
+| that satisfy it | 123 | 102 give coincidences; for 21, none was found |
+
+For each class, the search looks for a starting point $c=g\cdot\infty$ in the coordinates of the class, with a denominator up to 1,500 for the 21. This is not the denominator of the coincidence. For $a-b\le11$, every class that satisfies the condition gives coincidences. The first exceptions appear at $a-b=12$. One more class, with $a-b=24$, was found with a starting point of denominator 1,001, so some of the 21 may still give coincidences further away. A test at the roots of unity of order $2n$ for $n\le5$, where the group is finite, eliminates none of them. The programs are in [research/10-first-seeds](research/10-first-seeds/).
+
 **Open.**
 1. Are there other flanks for the heart of §2? We conjecture that there are none.
-2. Where do the first coincidences come from? The matrices $X$ fall into classes; we know many of them, but cannot describe them all.
+2. Where do the first coincidences come from? A necessary condition is known (above); we do not know if it is sufficient.
 3. Which pairs of fractions have a starting point, and not only a matrix $\Lambda$?
 4. Is there a topological reason, on the knots themselves?

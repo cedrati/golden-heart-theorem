@@ -235,8 +235,23 @@ vérifient <i>J</i>(<i>A</i><sub><i>n</i></sub>) = <i>u</i><sup>−1</sup>Σ(<
 
 Lean ne dit pas que ces listes sont complètes. Cela vient des recherches (**calculé**).
 
+**Une condition sur les premières graines** (**vérifié par Lean**, `Palindrome.lean`). Posons <i>h</i> = <i>g</i><sub>2</sub><sup>−1</sup><i>g</i><sub>1</sub>, comme au §8. Si (<i>A</i>,<i>B</i>) est une coïncidence, alors
+
+<p align="center"><img src="figures/formulas/28369d977c.svg" width="218" alt="-\delta^2-\mathrm{tr}\bigl(\rho(h)K_0\bigr)=\bar x\thinspace x"></p>
+
+pour un polynôme de Laurent <i>x</i> avec <i>x</i>(1) = <i>a</i> − <i>b</i> : un polynôme multiplié par son miroir. Le membre de gauche est toujours un palindrome, pour tout <i>h</i> ; le théorème dit plus : pour une coïncidence, il se sépare en une moitié et son image dans le miroir. *Preuve.* Le membre de gauche est det <i>X</i>. D'après le §8, <i>X</i> est triangulaire et sa première case diagonale est le miroir de la seconde. ∎
+
+La matrice <i>hW</i> a pour déterminant −1 et pour trace −(<i>a</i> − <i>b</i>)<sup>2</sup> ; pour un écart <i>a</i> − <i>b</i> donné, il n'y a donc qu'un nombre fini de classes de telles matrices. Pour <i>a</i> − <i>b</i> de 1 à 26 (**calculé**) :
+
+| Classes | Nombre | Coïncidences |
+| --- | --- | --- |
+| qui ne vérifient pas la condition | 542 | aucune, d'après le théorème |
+| qui la vérifient | 123 | 102 donnent des coïncidences ; pour 21, aucune n'a été trouvée |
+
+Pour chaque classe, on cherche un point de départ <i>c</i> = <i>g</i>·∞ dans les coordonnées de la classe, de dénominateur jusqu'à 1 500 pour les 21. Ce n'est pas le dénominateur de la coïncidence. Pour <i>a</i> − <i>b</i> ≤ 11, toute classe qui vérifie la condition donne des coïncidences. Les premières exceptions apparaissent à <i>a</i> − <i>b</i> = 12. Une classe de plus, avec <i>a</i> − <i>b</i> = 24, a été trouvée avec un point de départ de dénominateur 1 001 ; certaines des 21 donnent donc peut-être des coïncidences plus loin. Un test aux racines de l’unité d’ordre 2<i>n</i> pour <i>n</i> ≤ 5, où le groupe est fini, n'en élimine aucune. Les programmes sont dans [research/10-first-seeds](research/10-first-seeds/).
+
 **Ouvert.**
 1. Y a-t-il d'autres bords pour le cœur du §2 ? Nous conjecturons que non.
-2. D'où viennent les premières coïncidences ? Les matrices <i>X</i> se rangent en classes ; nous en connaissons beaucoup, sans savoir les décrire toutes.
+2. D'où viennent les premières coïncidences ? Une condition nécessaire est connue (ci-dessus) ; nous ne savons pas si elle est suffisante.
 3. Quelles paires de fractions ont un point de départ, et pas seulement une matrice Λ ?
 4. Y a-t-il une raison topologique, sur les nœuds eux-mêmes ?

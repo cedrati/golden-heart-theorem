@@ -248,8 +248,23 @@ vérifient $J(A_n)=u^{-1}\Sigma(B_n)$ pour tout $n$.
 
 Lean ne dit pas que ces listes sont complètes. Cela vient des recherches (**calculé**).
 
+**Une condition sur les premières graines** (**vérifié par Lean**, `Palindrome.lean`). Posons $h=g_2^{-1}g_1$, comme au §8. Si $(A,B)$ est une coïncidence, alors
+```math
+-\delta^2-\mathrm{tr}\bigl(\rho(h)K_0\bigr)=\bar x\thinspace x
+```
+pour un polynôme de Laurent $x$ avec $x(1)=a-b$ : un polynôme multiplié par son miroir. Le membre de gauche est toujours un palindrome, pour tout $h$ ; le théorème dit plus : pour une coïncidence, il se sépare en une moitié et son image dans le miroir. *Preuve.* Le membre de gauche est $\mathrm{det}\thinspace X$. D'après le §8, $X$ est triangulaire et sa première case diagonale est le miroir de la seconde. ∎
+
+La matrice $hW$ a pour déterminant $-1$ et pour trace $-(a-b)^2$ ; pour un écart $a-b$ donné, il n'y a donc qu'un nombre fini de classes de telles matrices. Pour $a-b$ de 1 à 26 (**calculé**) :
+
+| Classes | Nombre | Coïncidences |
+| --- | --- | --- |
+| qui ne vérifient pas la condition | 542 | aucune, d'après le théorème |
+| qui la vérifient | 123 | 102 donnent des coïncidences ; pour 21, aucune n'a été trouvée |
+
+Pour chaque classe, on cherche un point de départ $c=g\cdot\infty$ dans les coordonnées de la classe, de dénominateur jusqu'à 1 500 pour les 21. Ce n'est pas le dénominateur de la coïncidence. Pour $a-b\le11$, toute classe qui vérifie la condition donne des coïncidences. Les premières exceptions apparaissent à $a-b=12$. Une classe de plus, avec $a-b=24$, a été trouvée avec un point de départ de dénominateur 1 001 ; certaines des 21 donnent donc peut-être des coïncidences plus loin. Un test aux racines de l’unité d’ordre $2n$ pour $n\le5$, où le groupe est fini, n'en élimine aucune. Les programmes sont dans [research/10-first-seeds](research/10-first-seeds/).
+
 **Ouvert.**
 1. Y a-t-il d'autres bords pour le cœur du §2 ? Nous conjecturons que non.
-2. D'où viennent les premières coïncidences ? Les matrices $X$ se rangent en classes ; nous en connaissons beaucoup, sans savoir les décrire toutes.
+2. D'où viennent les premières coïncidences ? Une condition nécessaire est connue (ci-dessus) ; nous ne savons pas si elle est suffisante.
 3. Quelles paires de fractions ont un point de départ, et pas seulement une matrice $\Lambda$ ?
 4. Y a-t-il une raison topologique, sur les nœuds eux-mêmes ?
