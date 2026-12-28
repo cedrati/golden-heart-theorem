@@ -8,7 +8,11 @@
 
 **The representation.** Put $\delta=u-u^{-1}$ and $N_6=\delta^2+1$. Let $S,T$ be the usual generators of $\mathrm{SL}_2(\mathbb Z)$ and
 ```math
-\rho(S)=\begin{pmatrix}0&-1\cr 1&0\end{pmatrix},\qquad \rho(T)=\begin{pmatrix}u&1\cr 0&u^{-1}\end{pmatrix},\qquad e_1=\begin{pmatrix}1\cr 0\end{pmatrix},\qquad w=\begin{pmatrix}1\cr -\delta\end{pmatrix}.
+\rho(S)=\begin{pmatrix}0&-1\cr 1&0\end{pmatrix},\quad \rho(T)=\begin{pmatrix}u&1\cr 0&u^{-1}\end{pmatrix}
+```
+and the two vectors
+```math
+e_1=\begin{pmatrix}1\cr 0\end{pmatrix},\quad w=\begin{pmatrix}1\cr -\delta\end{pmatrix}
 ```
 Up to normalisation, this is the reduced Burau representation of the braid group on three strands, and the $q$-deformed modular group of Morier-Genoud and Ovsienko, with $q=u^2$.
 
@@ -16,25 +20,55 @@ Up to normalisation, this is the reduced Burau representation of the braid group
 - $\Sigma(\gamma)$ is the lower left entry of $\rho(\gamma)$. If the first column of $\gamma$ is $(b,s)$, it is the **quantum denominator** of $b/s$, up to a power of $u$.
 - $J(\gamma)$ is the second coordinate of $\rho(\gamma)w$. If the first column of $\gamma$ is $(a,s)$, it is the **Jones polynomial** of the rational knot $s/(-a)$, up to a unit and a change of variable (Lawrence and Rosenstein, Theorem 4.2).
 
-**Notation.** $L=ST^{-1}S^{-1}$ is the matrix $`\begin{pmatrix}1&0\cr 1&1\end{pmatrix}`$. For a matrix $g$, $\tilde g$ is $g$ with its two rows exchanged and its two columns exchanged; so $\tilde T=L$. Finally $`K_0=\begin{pmatrix}\delta&1\cr 1&-\delta\end{pmatrix}`$.
+**Notation.** We use $L=ST^{-1}S^{-1}$ and a matrix $K_0$:
+```math
+L=\begin{pmatrix}1&0\cr 1&1\end{pmatrix},\quad K_0=\begin{pmatrix}\delta&1\cr 1&-\delta\end{pmatrix}
+```
+For a matrix $g$, $\tilde g$ is $g$ with its two rows exchanged and its two columns exchanged. So $\tilde T=L$.
 
 ## 2. The theorem
 
-Fix an integer $p$. Put $P=L^pTL^{-p}$ and $P'=(TL^{-p})\thinspace T\thinspace(TL^{-p})^{-1}$. These are two copies of $T$, centred at $1/p$ and at $(p-1)/p$.
+Fix an integer $p$. Put $R=TL^{-p}$ and
+```math
+P=L^p\thinspace T\thinspace L^{-p},\quad P'=R\thinspace T\thinspace R^{-1}
+```
+These are two copies of $T$, centred at $1/p$ and at $(p-1)/p$.
 
 **Allowed pairs.** They are the pairs $(g,g')$ obtained from the two starting pairs
 - $(1,1)$ (first type),
-- $(L^p,\ TL^{-p})$ (second type),
+- $(L^p,\ R)$ (second type),
 
-by the moves $(g,g')\to(T^{\pm1}g,\ T^{\pm1}g')$, $\ (g,g')\to(P^{\pm1}g,\ P'^{\pm1}g')$ and $(g,g')\to(gT^n,\ g'T^n)$.
+by three moves:
+```math
+\begin{aligned}
+(g,\ g')&\to(T^{\pm1}g,\ T^{\pm1}g')\cr
+(g,\ g')&\to(P^{\pm1}g,\ P'^{\pm1}g')\cr
+(g,\ g')&\to(g\thinspace T^n,\ g'\thinspace T^n)
+\end{aligned}
+```
 
 > **Theorem.** For every allowed pair $(g,g')$, put
-> $$A=g'^{-1}S^{-1}\cdot L^{p-1}T\cdot\tilde g\thinspace ST,\qquad B=g'^{-1}S^{-1}\cdot T^{p+1}\cdot g.$$
+> 
+> ```math
+> \begin{aligned}
+> A&=g'^{-1}\thinspace S^{-1}\cdot L^{p-1}T\cdot\tilde g\thinspace ST\cr
+> B&=g'^{-1}\thinspace S^{-1}\cdot T^{p+1}\cdot g
+> \end{aligned}
+> ```
+> 
 > Then $J(A)=u^{-1}\thinspace\Sigma(B)$. More precisely,
-> $$\rho(A)w=\lambda\thinspace e_1+u^{-1}\rho(B)e_1,$$
+> 
+> ```math
+> \rho(A)\thinspace w=\lambda\thinspace e_1+u^{-1}\thinspace\rho(B)\thinspace e_1
+> ```
+> 
 > where the remainder is $\lambda=J(L^p)$ for the first type and $\lambda=u^{-1}J(L^{-p})$ for the second.
 
-**In words.** The middle blocks $L^{p-1}T$ and $T^{p+1}$ are the **heart**: they give the pattern $[x+p-1,1,x]\leftrightarrow[x,x+p+1]$, where $x$ is absorbed by the moves with $T$. The matrices $g$ and $g'$ are the two **flanks**. The remainder $J(L^p)$ is, up to a unit and mirror image, the Jones polynomial of the torus link $T(2,p)$. To read $A$ and $B$ as a knot and a fraction, one multiplies them by powers of $T$ so that the lower right entries lie between $0$ and $s$; this only changes both sides by the same power of $u$.
+**In words.** The middle blocks $L^{p-1}T$ and $T^{p+1}$ are the **heart**: they give the pattern
+```math
+[x+p-1,\ 1,\ x]\quad\longleftrightarrow\quad[x,\ x+p+1]
+```
+where $x$ is absorbed by the moves with $T$. The matrices $g$ and $g'$ are the two **flanks**. The remainder $J(L^p)$ is, up to a unit and mirror image, the Jones polynomial of the torus link $T(2,p)$. To read $A$ and $B$ as a knot and a fraction, one multiplies them by powers of $T$ so that the lower right entries lie between $0$ and $s$; this only changes both sides by the same power of $u$.
 
 ## 3. The proof
 
@@ -46,9 +80,20 @@ by the moves $(g,g')\to(T^{\pm1}g,\ T^{\pm1}g')$, $\ (g,g')\to(P^{\pm1}g,\ P'^{\
 ```
 A direct computation gives an upper triangular matrix:
 ```math
-\Lambda=\begin{pmatrix}u\thinspace\dfrac{X-N_6X^{-1}}{\delta}&\dfrac{Xu^{-2}-X^{-1}u^{2}}{\delta}\cr 0&u^{-1}\thinspace\dfrac{N_6X-X^{-1}}{\delta}\end{pmatrix}.
+\Lambda=\begin{pmatrix}u\thinspace\alpha&\kappa\cr 0&u^{-1}\beta\end{pmatrix}
 ```
-At $u=1$, it is $`\begin{pmatrix}p&p-2\cr 0&p\end{pmatrix}`$, which acts as $z\mapsto z+\frac{p-2}{p}$.
+with
+```math
+\begin{aligned}
+\alpha&=\frac{X-N_6X^{-1}}{\delta}\cr
+\beta&=\frac{N_6X-X^{-1}}{\delta}\cr
+\kappa&=\frac{Xu^{-2}-X^{-1}u^{2}}{\delta}
+\end{aligned}
+```
+At $u=1$, it becomes
+```math
+\Lambda=\begin{pmatrix}p&p-2\cr 0&p\end{pmatrix},\quad z\mapsto z+\frac{p-2}{p}
+```
 
 **Step 3. Assembly.** For **all** $g$ and $g'$, steps 1 and 2 give
 ```math
@@ -57,7 +102,7 @@ At $u=1$, it is $`\begin{pmatrix}p&p-2\cr 0&p\end{pmatrix}`$, which acts as $z\m
 So the theorem holds as soon as $\Lambda\rho(g)e_1=c\thinspace\rho(g')e_1$ for some scalar $c$, and then $\lambda=u^{-1}c$.
 
 **Step 4. The allowed pairs satisfy this condition.**
-- *Start.* $\Lambda e_1$ is a multiple of $e_1$, and $\Lambda\rho(L^p)e_1$ is a multiple of $\rho(TL^{-p})e_1$.
+- *Start.* $\Lambda e_1$ is a multiple of $e_1$, and $\Lambda\rho(L^p)e_1$ is a multiple of $\rho(R)e_1$.
 - *Moves.* $\Lambda\rho(T)=\rho(T)\Lambda$ and $\Lambda\rho(P)=\rho(P')\Lambda$. So the condition is kept when $g$ and $g'$ are multiplied on the left by $T$ and $T$, or by $P$ and $P'$. Multiplying on the right by $T^n$ only multiplies $\rho(g)e_1$ and $\rho(g')e_1$ by the same power of $u$. ∎
 
 **What $\Lambda$ is.** An **intertwiner**: the representation $\rho$, restricted to the group generated by $T$ and $P$, and restricted to the group generated by $T$ and $P'$, are the same up to the change of basis $\Lambda$. The two groups are deduced from each other by a translation of $(p-2)/p$, which is not in $\mathrm{SL}_2(\mathbb Z)$ for $p\ge3$.
@@ -66,11 +111,15 @@ So the theorem holds as soon as $\Lambda\rho(g)e_1=c\thinspace\rho(g')e_1$ for s
 
 For $p=1$, $\Lambda=\rho(T^{-1})$. So $(g,T^{-1}g)$ is allowed for **every** $g$, and the remainder is a power of $u$: the trivial knot.
 
-> **Theorem (golden case).** Let $a(a+1)-bs=1$. There is a $g$ such that, with $p=1$ and $g'=T^{-1}g$, the matrix $AT^{-1}$ is $`\begin{pmatrix}a&b\cr s&a+1\end{pmatrix}`$.
+> **Theorem (golden case).** Let $a(a+1)-bs=1$. There is a $g$ such that, with $p=1$ and $g'=T^{-1}g$, we have
+> 
+> ```math
+> A\thinspace T^{-1}=\begin{pmatrix}a&b\cr s&a+1\end{pmatrix}
+> ```
 
 The condition $a(a+1)\equiv1 \pmod s$ is the equation of $1/\varphi$, the inverse of the golden ratio. So the [golden theorem](https://github.com/cedrati/jones-rational-coincidences/blob/main/golden/README.md) is the case $p=1$, with nothing left out.
 
-*Proof.* In terms of the reflection $\bar g$ (conjugation by $`\mathrm{diag}(1,-1)`$), $\tilde g=S\bar gS^{-1}$. This gives $AT^{-1}=g^{-1}(TS^{-1}TS)\bar g$. The matrix $TS^{-1}TS$ is $kU\bar k^{-1}$ with $U=ST$ and $k=T^{-1}S$, so $AT^{-1}=hU\bar h^{-1}$ with $h=g^{-1}k$. Every matrix $`\begin{pmatrix}a&b\cr s&a+1\end{pmatrix}`$ of determinant 1 has this form: this is a classical fact (class number one for $\mathbb Z[\varphi]$, with a unit of norm $-1$), proved in Lean by a Euclidean descent. ∎
+*Proof.* In terms of the reflection $\bar g$ (conjugation by $`\mathrm{diag}(1,-1)`$), $\tilde g=S\bar gS^{-1}$. This gives $AT^{-1}=g^{-1}(TS^{-1}TS)\bar g$. The matrix $TS^{-1}TS$ is $kU\bar k^{-1}$ with $U=ST$ and $k=T^{-1}S$, so $AT^{-1}=hU\bar h^{-1}$ with $h=g^{-1}k$. Every matrix as in the statement, of determinant 1, has this form: this is a classical fact (class number one for $\mathbb Z[\varphi]$, with a unit of norm $-1$), proved in Lean by a Euclidean descent. ∎
 
 ## 5. The rule on continued fractions
 
@@ -87,7 +136,10 @@ We first found the allowed flanks in a table. For $p\ge3$, both flanks have the 
 Let $c=g\cdot\infty$ and $c'=g'\cdot\infty$ be two fractions, and $P_c=gTg^{-1}$. Write $\Sigma(c)$ and $J(c)$ for the two polynomials of $g$, and $\bar J$ for $J$ with $u$ and $u^{-1}$ exchanged (the mirror image).
 
 > **Criterion.** There is an invertible matrix that commutes with $\rho(T)$ and carries $\rho(P_c)$ to $\rho(P_{c'})$ if and only if $J(c)\bar J(c)=J(c')\bar J(c')$. In the basis $(e_1,w)$ of eigenvectors of $\rho(T)$, it is then
-> $$\Lambda=\mathrm{diag}\bigl(\bar J(c')\Sigma(c),\ \bar J(c)\Sigma(c')\bigr).$$
+> 
+> ```math
+> \Lambda=\begin{pmatrix}\bar J(c')\thinspace\Sigma(c)&0\cr 0&\bar J(c)\thinspace\Sigma(c')\end{pmatrix}
+> ```
 
 *Proof.* A matrix commutes with $\rho(T)$ exactly when it is diagonal in this basis. The trace of $\rho(T)\rho(P_c)$ is $2-J(c)\bar J(c)$, which proves that the condition is necessary. For the matrix above, $\Lambda\rho(P_c)-\rho(P_{c'})\Lambda$ is $J(c)\bar J(c)-J(c')\bar J(c')$ times a matrix of rank one, which proves that it is sufficient. It is invertible because $J$, $\bar J$ and $\Sigma$ are not zero: at $u=1$, they are $\pm$ the denominator. ∎
 

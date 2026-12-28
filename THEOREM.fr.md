@@ -8,7 +8,11 @@
 
 **La représentation.** On pose $\delta=u-u^{-1}$ et $N_6=\delta^2+1$. Soient $S,T$ les générateurs habituels de $\mathrm{SL}_2(\mathbb Z)$ et
 ```math
-\rho(S)=\begin{pmatrix}0&-1\cr 1&0\end{pmatrix},\qquad \rho(T)=\begin{pmatrix}u&1\cr 0&u^{-1}\end{pmatrix},\qquad e_1=\begin{pmatrix}1\cr 0\end{pmatrix},\qquad w=\begin{pmatrix}1\cr -\delta\end{pmatrix}.
+\rho(S)=\begin{pmatrix}0&-1\cr 1&0\end{pmatrix},\quad \rho(T)=\begin{pmatrix}u&1\cr 0&u^{-1}\end{pmatrix}
+```
+et les deux vecteurs
+```math
+e_1=\begin{pmatrix}1\cr 0\end{pmatrix},\quad w=\begin{pmatrix}1\cr -\delta\end{pmatrix}
 ```
 À une normalisation près, c'est la représentation de Burau réduite du groupe de tresses à trois brins, et le groupe modulaire $q$-déformé de Morier-Genoud et Ovsienko, avec $q=u^2$.
 
@@ -16,25 +20,55 @@
 - $\Sigma(\gamma)$ est le coefficient en bas à gauche de $\rho(\gamma)$. Si la première colonne de $\gamma$ est $(b,s)$, c'est le **dénominateur quantique** de $b/s$, à une puissance de $u$ près.
 - $J(\gamma)$ est la seconde coordonnée de $\rho(\gamma)w$. Si la première colonne de $\gamma$ est $(a,s)$, c'est le **polynôme de Jones** du nœud rationnel $s/(-a)$, à une unité et un changement de variable près (Lawrence et Rosenstein, théorème 4.2).
 
-**Notations.** $L=ST^{-1}S^{-1}$ est la matrice $`\begin{pmatrix}1&0\cr 1&1\end{pmatrix}`$. Pour une matrice $g$, $\tilde g$ est $g$ dont on a échangé les deux lignes et les deux colonnes ; donc $\tilde T=L$. Enfin $`K_0=\begin{pmatrix}\delta&1\cr 1&-\delta\end{pmatrix}`$.
+**Notations.** On utilise $L=ST^{-1}S^{-1}$ et une matrice $K_0$ :
+```math
+L=\begin{pmatrix}1&0\cr 1&1\end{pmatrix},\quad K_0=\begin{pmatrix}\delta&1\cr 1&-\delta\end{pmatrix}
+```
+Pour une matrice $g$, $\tilde g$ est $g$ dont on a échangé les deux lignes et les deux colonnes. Donc $\tilde T=L$.
 
 ## 2. Le théorème
 
-On fixe un entier $p$. On pose $P=L^pTL^{-p}$ et $P'=(TL^{-p})\thinspace T\thinspace(TL^{-p})^{-1}$. Ce sont deux copies de $T$, centrées en $1/p$ et en $(p-1)/p$.
+On fixe un entier $p$. On pose $R=TL^{-p}$ et
+```math
+P=L^p\thinspace T\thinspace L^{-p},\quad P'=R\thinspace T\thinspace R^{-1}
+```
+Ce sont deux copies de $T$, centrées en $1/p$ et en $(p-1)/p$.
 
 **Paires permises.** Ce sont les paires $(g,g')$ obtenues à partir des deux paires de départ
 - $(1,1)$ (premier type),
-- $(L^p,\ TL^{-p})$ (second type),
+- $(L^p,\ R)$ (second type),
 
-par les mouvements $(g,g')\to(T^{\pm1}g,\ T^{\pm1}g')$, $\ (g,g')\to(P^{\pm1}g,\ P'^{\pm1}g')$ et $(g,g')\to(gT^n,\ g'T^n)$.
+par trois mouvements :
+```math
+\begin{aligned}
+(g,\ g')&\to(T^{\pm1}g,\ T^{\pm1}g')\cr
+(g,\ g')&\to(P^{\pm1}g,\ P'^{\pm1}g')\cr
+(g,\ g')&\to(g\thinspace T^n,\ g'\thinspace T^n)
+\end{aligned}
+```
 
 > **Théorème.** Pour toute paire permise $(g,g')$, on pose
-> $$A=g'^{-1}S^{-1}\cdot L^{p-1}T\cdot\tilde g\thinspace ST,\qquad B=g'^{-1}S^{-1}\cdot T^{p+1}\cdot g.$$
+> 
+> ```math
+> \begin{aligned}
+> A&=g'^{-1}\thinspace S^{-1}\cdot L^{p-1}T\cdot\tilde g\thinspace ST\cr
+> B&=g'^{-1}\thinspace S^{-1}\cdot T^{p+1}\cdot g
+> \end{aligned}
+> ```
+> 
 > Alors $J(A)=u^{-1}\thinspace\Sigma(B)$. Plus précisément,
-> $$\rho(A)w=\lambda\thinspace e_1+u^{-1}\rho(B)e_1,$$
+> 
+> ```math
+> \rho(A)\thinspace w=\lambda\thinspace e_1+u^{-1}\thinspace\rho(B)\thinspace e_1
+> ```
+> 
 > où le reste est $\lambda=J(L^p)$ pour le premier type et $\lambda=u^{-1}J(L^{-p})$ pour le second.
 
-**En mots.** Les blocs du milieu, $L^{p-1}T$ et $T^{p+1}$, sont le **cœur** : ils donnent le motif $[x+p-1,1,x]\leftrightarrow[x,x+p+1]$, où $x$ est absorbé par les mouvements avec $T$. Les matrices $g$ et $g'$ sont les deux **bords**. Le reste $J(L^p)$ est, à une unité et au miroir près, le polynôme de Jones de l'entrelacs torique $T(2,p)$. Pour lire $A$ et $B$ comme un nœud et une fraction, on les multiplie par des puissances de $T$ de façon que les coefficients en bas à droite soient entre $0$ et $s$ ; cela change seulement les deux côtés par la même puissance de $u$.
+**En mots.** Les blocs du milieu, $L^{p-1}T$ et $T^{p+1}$, sont le **cœur** : ils donnent le motif
+```math
+[x+p-1,\ 1,\ x]\quad\longleftrightarrow\quad[x,\ x+p+1]
+```
+où $x$ est absorbé par les mouvements avec $T$. Les matrices $g$ et $g'$ sont les deux **bords**. Le reste $J(L^p)$ est, à une unité et au miroir près, le polynôme de Jones de l'entrelacs torique $T(2,p)$. Pour lire $A$ et $B$ comme un nœud et une fraction, on les multiplie par des puissances de $T$ de façon que les coefficients en bas à droite soient entre $0$ et $s$ ; cela change seulement les deux côtés par la même puissance de $u$.
 
 ## 3. La preuve
 
@@ -46,9 +80,20 @@ par les mouvements $(g,g')\to(T^{\pm1}g,\ T^{\pm1}g')$, $\ (g,g')\to(P^{\pm1}g,\
 ```
 Un calcul direct donne une matrice triangulaire supérieure :
 ```math
-\Lambda=\begin{pmatrix}u\thinspace\dfrac{X-N_6X^{-1}}{\delta}&\dfrac{Xu^{-2}-X^{-1}u^{2}}{\delta}\cr 0&u^{-1}\thinspace\dfrac{N_6X-X^{-1}}{\delta}\end{pmatrix}.
+\Lambda=\begin{pmatrix}u\thinspace\alpha&\kappa\cr 0&u^{-1}\beta\end{pmatrix}
 ```
-En $u=1$, c'est $`\begin{pmatrix}p&p-2\cr 0&p\end{pmatrix}`$, qui agit comme $z\mapsto z+\frac{p-2}{p}$.
+avec
+```math
+\begin{aligned}
+\alpha&=\frac{X-N_6X^{-1}}{\delta}\cr
+\beta&=\frac{N_6X-X^{-1}}{\delta}\cr
+\kappa&=\frac{Xu^{-2}-X^{-1}u^{2}}{\delta}
+\end{aligned}
+```
+En $u=1$, elle devient
+```math
+\Lambda=\begin{pmatrix}p&p-2\cr 0&p\end{pmatrix},\quad z\mapsto z+\frac{p-2}{p}
+```
 
 **Étape 3. L'assemblage.** Pour **tous** $g$ et $g'$, les étapes 1 et 2 donnent
 ```math
@@ -57,7 +102,7 @@ En $u=1$, c'est $`\begin{pmatrix}p&p-2\cr 0&p\end{pmatrix}`$, qui agit comme $z\
 Le théorème est donc vrai dès que $\Lambda\rho(g)e_1=c\thinspace\rho(g')e_1$ pour un scalaire $c$, et alors $\lambda=u^{-1}c$.
 
 **Étape 4. Les paires permises vérifient cette condition.**
-- *Départ.* $\Lambda e_1$ est un multiple de $e_1$, et $\Lambda\rho(L^p)e_1$ est un multiple de $\rho(TL^{-p})e_1$.
+- *Départ.* $\Lambda e_1$ est un multiple de $e_1$, et $\Lambda\rho(L^p)e_1$ est un multiple de $\rho(R)e_1$.
 - *Mouvements.* $\Lambda\rho(T)=\rho(T)\Lambda$ et $\Lambda\rho(P)=\rho(P')\Lambda$. La condition est donc conservée quand on multiplie $g$ et $g'$ à gauche par $T$ et $T$, ou par $P$ et $P'$. Multiplier à droite par $T^n$ multiplie seulement $\rho(g)e_1$ et $\rho(g')e_1$ par la même puissance de $u$. ∎
 
 **Ce qu'est $\Lambda$.** Un **entrelaceur** : la représentation $\rho$, restreinte au groupe engendré par $T$ et $P$, et restreinte au groupe engendré par $T$ et $P'$, est la même au changement de base $\Lambda$ près. Les deux groupes se déduisent l'un de l'autre par une translation de $(p-2)/p$, qui n'est pas dans $\mathrm{SL}_2(\mathbb Z)$ pour $p\ge3$.
@@ -66,11 +111,15 @@ Le théorème est donc vrai dès que $\Lambda\rho(g)e_1=c\thinspace\rho(g')e_1$ 
 
 Pour $p=1$, $\Lambda=\rho(T^{-1})$. Donc $(g,T^{-1}g)$ est permise pour **tout** $g$, et le reste est une puissance de $u$ : le nœud trivial.
 
-> **Théorème (cas doré).** Soit $a(a+1)-bs=1$. Il existe un $g$ tel que, avec $p=1$ et $g'=T^{-1}g$, la matrice $AT^{-1}$ soit $`\begin{pmatrix}a&b\cr s&a+1\end{pmatrix}`$.
+> **Théorème (cas doré).** Soit $a(a+1)-bs=1$. Il existe un $g$ tel que, avec $p=1$ et $g'=T^{-1}g$, on ait
+> 
+> ```math
+> A\thinspace T^{-1}=\begin{pmatrix}a&b\cr s&a+1\end{pmatrix}
+> ```
 
 La condition $a(a+1)\equiv1 \pmod s$ est l'équation de $1/\varphi$, l'inverse du nombre d'or. Le [théorème doré](https://github.com/cedrati/jones-rational-coincidences/blob/main/golden/README.fr.md) est donc le cas $p=1$, sans rien oublier.
 
-*Preuve.* Avec la réflexion $\bar g$ (la conjugaison par $`\mathrm{diag}(1,-1)`$), on a $\tilde g=S\bar gS^{-1}$. Cela donne $AT^{-1}=g^{-1}(TS^{-1}TS)\bar g$. La matrice $TS^{-1}TS$ est $kU\bar k^{-1}$ avec $U=ST$ et $k=T^{-1}S$, donc $AT^{-1}=hU\bar h^{-1}$ avec $h=g^{-1}k$. Toute matrice $`\begin{pmatrix}a&b\cr s&a+1\end{pmatrix}`$ de déterminant 1 a cette forme : c'est un fait classique (nombre de classes un pour $\mathbb Z[\varphi]$, avec une unité de norme $-1$), prouvé en Lean par une descente d'Euclide. ∎
+*Preuve.* Avec la réflexion $\bar g$ (la conjugaison par $`\mathrm{diag}(1,-1)`$), on a $\tilde g=S\bar gS^{-1}$. Cela donne $AT^{-1}=g^{-1}(TS^{-1}TS)\bar g$. La matrice $TS^{-1}TS$ est $kU\bar k^{-1}$ avec $U=ST$ et $k=T^{-1}S$, donc $AT^{-1}=hU\bar h^{-1}$ avec $h=g^{-1}k$. Toute matrice comme dans l'énoncé, de déterminant 1, a cette forme : c'est un fait classique (nombre de classes un pour $\mathbb Z[\varphi]$, avec une unité de norme $-1$), prouvé en Lean par une descente d'Euclide. ∎
 
 ## 5. La règle sur les fractions continues
 
@@ -87,7 +136,10 @@ Nous avons d'abord trouvé les bords permis dans une table. Pour $p\ge3$, les de
 Soient $c=g\cdot\infty$ et $c'=g'\cdot\infty$ deux fractions, et $P_c=gTg^{-1}$. On note $\Sigma(c)$ et $J(c)$ les deux polynômes de $g$, et $\bar J$ le polynôme $J$ où l'on échange $u$ et $u^{-1}$ (l'image miroir).
 
 > **Critère.** Il existe une matrice inversible qui commute à $\rho(T)$ et transporte $\rho(P_c)$ sur $\rho(P_{c'})$ si et seulement si $J(c)\bar J(c)=J(c')\bar J(c')$. Dans la base $(e_1,w)$ de vecteurs propres de $\rho(T)$, c'est alors
-> $$\Lambda=\mathrm{diag}\bigl(\bar J(c')\Sigma(c),\ \bar J(c)\Sigma(c')\bigr).$$
+> 
+> ```math
+> \Lambda=\begin{pmatrix}\bar J(c')\thinspace\Sigma(c)&0\cr 0&\bar J(c)\thinspace\Sigma(c')\end{pmatrix}
+> ```
 
 *Preuve.* Une matrice commute à $\rho(T)$ exactement quand elle est diagonale dans cette base. La trace de $\rho(T)\rho(P_c)$ vaut $2-J(c)\bar J(c)$, donc la condition est nécessaire. Pour la matrice ci-dessus, $\Lambda\rho(P_c)-\rho(P_{c'})\Lambda$ vaut $J(c)\bar J(c)-J(c')\bar J(c')$ fois une matrice de rang un, donc la condition est suffisante. La matrice est inversible parce que $J$, $\bar J$ et $\Sigma$ ne sont pas nuls : en $u=1$, ils valent $\pm$ le dénominateur. ∎
 
