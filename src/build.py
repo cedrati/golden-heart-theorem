@@ -99,7 +99,7 @@ def main():
         for k in ("THEOREM.md", "THEOREM.fr.md"):
             s = disp.sub(lambda m: m.group(1).rstrip() + "\n" + m.group(1) + "$$" + clean(m.group(1), m.group(2)).replace("\n", " ") + "$$\n" + m.group(1).rstrip(), src[k])
             s = re.sub(r"\$`(.+?)`\$", r"$\1$", s); s = re.sub(r"(?m)^(.*[^\n].*)\n(- )", lambda m: m.group(0) if m.group(1).startswith(("- ", "  ")) else m.group(1) + "\n\n" + m.group(2), s)
-            s = re.sub(r"\]\((?!http)([^)#]+)(#[^)]*)?\)", r"](https://github.com/cedrati/golden-heart-theorem/blob/main/\1)", s).replace("∎", r"$\square$")
+            s = re.sub(r"(?m)^(\*\*(?:Open|Ouvert)\.\*\*)\n1\. ", r"\1\n\n1. ", s); s = re.sub(r"\]\((?!http)([^)#]+)(#[^)]*)?\)", r"](https://github.com/cedrati/golden-heart-theorem/blob/main/\1)", s).replace("∎", r"$\square$")
             t, b = s.split("\n", 1); fr = k.endswith(".fr.md"); b = re.sub(r"(?m)^\*\[(English version|Version française)\].*$", "", b, count=1)
             y = "---\ntitle: \"%s\"\nauthor: \"Olivier Cedrati %s Claude (Anthropic)\"\ndate: \"%s\"\nlang: %s\n---\n" % (t[2:], "et" if fr else "and", "28 décembre 2026" if fr else "28 December 2026", "fr" if fr else "en")
             subprocess.run(["pandoc", "-f", "markdown-implicit_figures", "-o", os.path.join(ROOT, k[:-3] + ".pdf"), "--pdf-engine=xelatex", "-V", "geometry:margin=26mm", "-V", "fontsize=11pt", "-V", "colorlinks=true"], input=y + b, text=True, check=True)
