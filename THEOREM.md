@@ -135,7 +135,13 @@ We first found the allowed flanks in a table. For $p\ge3$, both flanks have the 
 
 Let $c=g\cdot\infty$ and $c'=g'\cdot\infty$ be two fractions, and $P_c=gTg^{-1}$. Write $\Sigma(c)$ and $J(c)$ for the two polynomials of $g$, and $\bar J$ for $J$ with $u$ and $u^{-1}$ exchanged (the mirror image).
 
-> **Criterion.** There is an invertible matrix that commutes with $\rho(T)$ and carries $\rho(P_c)$ to $\rho(P_{c'})$ if and only if $J(c)\bar J(c)=J(c')\bar J(c')$. In the basis $(e_1,w)$ of eigenvectors of $\rho(T)$, it is then
+> **Criterion.** There is an invertible matrix that commutes with $\rho(T)$ and carries $\rho(P_c)$ to $\rho(P_{c'})$ if and only if
+> 
+> ```math
+> J(c)\thinspace\bar J(c)=J(c')\thinspace\bar J(c')
+> ```
+> 
+> In the basis $(e_1,w)$ of eigenvectors of $\rho(T)$, it is then
 > 
 > ```math
 > \Lambda=\begin{pmatrix}\bar J(c')\thinspace\Sigma(c)&0\cr 0&\bar J(c)\thinspace\Sigma(c')\end{pmatrix}
@@ -149,7 +155,13 @@ Let $c=g\cdot\infty$ and $c'=g'\cdot\infty$ be two fractions, and $P_c=gTg^{-1}$
 
 ## 7. A necessary condition for every coincidence
 
-> **Theorem.** Let $s\ne0$. If $J(\gamma)=\pm u^k\thinspace\Sigma(\gamma')$, where the first columns of $\gamma$ and $\gamma'$ are $(a,s)$ and $(b,s)$, then $s$ divides $(a-b)ab+a+b$. In other words, $a+a^\ast\equiv b-b^\ast \pmod s$, where the star is the inverse modulo $s$.
+> **Theorem.** Let $s\ne0$. If $J(\gamma)=\pm u^k\thinspace\Sigma(\gamma')$, where the first columns of $\gamma$ and $\gamma'$ are $(a,s)$ and $(b,s)$, then $s$ divides $(a-b)ab+a+b$. In other words,
+> 
+> ```math
+> a+a^\ast\equiv b-b^\ast \pmod s
+> ```
+> 
+> where the star is the inverse modulo $s$.
 
 The left side is the trace of $\gamma$. Each polynomial carries such a number in its slope at $u=1$. The same argument gives $a+a^\ast\equiv c+c^\ast$ for two knots, and $b-b^\ast\equiv d-d^\ast$ for two fractions. It is not sufficient.
 
