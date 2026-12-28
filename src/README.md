@@ -65,10 +65,10 @@ For $p=1$ the step is $-1$, a whole number, and $\Lambda$ is just the matrix $T^
 | A matrix like $\Lambda$ exists if and only if $J\bar J$ is the same | **Checked by Lean** |
 | If the Jones polynomial of $s/(-a)$ is the quantum denominator of $b/s$, up to a unit, then $a+a^\ast\equiv b-b^\ast \pmod s$ | **Checked by Lean** |
 | The rule with multiples of $p$ | Equivalence of the two groups **proved** on paper; reading of the flanks **computed**, no exception in 27,737 pairs |
-| Every coincidence between a knot and a fraction belongs to an infinite family of this kind | **Conjectured**. No exception is known: all 767 classes below 3,000, and all 741 coincidences below 30,000 with $a-b$ between 3 and 9, belong to such a family |
+| Every coincidence between a knot and a fraction belongs to an infinite family of this kind | **Conjectured**. No exception is known. For two lists of known coincidences, **Lean checks** that each one starts an infinite family: 767 with $s<3{,}000$, and 741 with $s<30{,}000$ and $a-b$ between 3 and 9. That the lists are complete is **computed** |
 | There are no other flanks for this heart | **Conjectured**; computed up to denominator 3,000 |
-| Coincidences with $s<30{,}000$ and $a-b=p$ between 3 and 9: there are 741. The theorem gives 516 of them, which are all those with a torus remainder. A second heart, with the same $\Lambda$, gives 71 more | **Computed**; both constructions are **checked by Lean**. The 154 others come from six more hearts of the same kind (**computed** only), so **none is left unexplained** in this range |
-| Below $s=3{,}000$: all 518 classes with a torus remainder are explained; the 249 others all start from another heart with its own infinite family | **Computed** |
+| Coincidences with $s<30{,}000$ and $a-b=p$ between 3 and 9: there are 741. The theorem gives 516 of them, which are all those with a torus remainder. A second heart, with the same $\Lambda$, gives 71 more | **Computed**; both constructions are **checked by Lean**. The 154 others come from six more hearts of the same kind, whose families are **checked by Lean** too, so **none is left unexplained** in this range |
+| Below $s=3{,}000$: all 518 classes with a torus remainder are explained; the 249 others all start from another heart with its own infinite family | **Computed**; the infinite family of each one is **checked by Lean** |
 
 ## 6. Read more
 

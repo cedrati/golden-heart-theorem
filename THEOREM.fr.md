@@ -2,7 +2,7 @@
 
 *[English version](THEOREM.md)* · *Olivier Cedrati et Claude (Anthropic), 28 décembre 2026.*
 
-**Statut :** le théorème du §2, le cas doré (§4), le critère (§6) et la congruence (§7) sont **vérifiés par Lean** ([fichiers](lean/README.md)). Ce qui est seulement calculé ou conjecturé est signalé. Relu par des IA seulement.
+**Statut :** le théorème du §2, le cas doré (§4), le critère (§6), la congruence (§7) et les familles du §8 sont **vérifiés par Lean** ([fichiers](lean/README.md)). Ce qui est seulement calculé ou conjecturé est signalé. Relu par des IA seulement.
 
 ## 1. Le cadre
 
@@ -160,7 +160,7 @@ Le côté gauche est la trace de <i>γ</i>. Chaque polynôme porte un tel nombre
 
 **Un second cœur, avec la même Λ** (**vérifié par Lean**, `six_laurent`). Une autre paire de blocs donne exactement (<i>u</i><sup>2</sup> + <i>u</i><sup>−2</sup>)Λ, où Λ est la matrice de <i>p</i> = 3. Il a donc les mêmes paires permises, et son reste est multiplié par <i>u</i><sup>2</sup> + <i>u</i><sup>−2</sup>, le polynôme de l'entrelacs de Hopf.
 
-**Sept autres cœurs sont connus** (le premier est celui ci-dessus ; les six autres sont seulement **calculés**). En dessous de 30 000, pour <i>a</i> − <i>b</i> = <i>p</i> entre 3 et 9, il y a 741 coïncidences. Le théorème en donne 516, et ces cœurs donnent les 225 autres :
+**Sept autres cœurs sont connus** (le premier est celui ci-dessus ; les familles des six autres sont maintenant **vérifiées par Lean** aussi, `NewHearts.lean`). En dessous de 30 000, pour <i>a</i> − <i>b</i> = <i>p</i> entre 3 et 9, il y a 741 coïncidences. Le théorème en donne 516, et ces cœurs donnent les 225 autres :
 
 | Pas, à un entier près | Nombre de cas | Reste |
 | --- | --- | --- |
@@ -172,13 +172,22 @@ Le côté gauche est la trace de <i>γ</i>. Chaque polynôme porte un tel nombre
 | 8/9 | 20 | pas un nœud rationnel |
 | 5/9 | 3 | pas un nœud rationnel |
 
-**Les quatre derniers ont été trouvés en dernier.** Un exemple est le nœud 89/(−27) avec la fraction 20/89 ; il vient de la paire 19/(−11) et 4/19. Pour chacun de ces cœurs, le groupe engendré par <i>T</i> et quelques copies entrelacées de <i>T</i>, appliqué à un petit nombre de points de départ, redonne tous les cas.
+**Les quatre derniers ont été trouvés en dernier.** Un exemple est le nœud 89/(−27) avec la fraction 20/89 ; il vient de la paire 19/(−11) et 4/19. Pour chacun de ces cœurs, le groupe engendré par <i>T</i> et quelques copies entrelacées de <i>T</i>, appliqué à un petit nombre de points de départ, redonne tous les cas (**calculé**).
+
+**Chaque coïncidence connue est le début d'une famille infinie** (**vérifié par Lean**, `EveryFamily.lean`). Prenons une coïncidence, avec ses deux matrices <i>g</i><sub>1</sub>, <i>g</i><sub>2</sub> et <i>X</i> = <i>ρ</i>(<i>g</i><sub>1</sub>)<i>K</i><sub>0</sub> − <i>ρ</i>(<i>g</i><sub>2</sub>). Si deux matrices entières <i>p</i>, <i>q</i> vérifient <i>Xρ</i>(<i>p</i>) = <i>ρ</i>(<i>q</i>)<i>X</i>, alors les paires (<i>p</i><sup><i>n</i></sup>,<i>q</i><sup><i>n</i></sup>) donnent une coïncidence pour chaque <i>n</i>. Un petit programme vérifie cette égalité avec des polynômes exacts, et Lean prouve que ce programme est correct (`family_of_good`). Il a été appliqué à deux listes :
+
+| Liste | Coïncidences | Ce que Lean prouve pour chacune |
+| --- | --- | --- |
+| <i>s</i> sous 3 000, une par polynôme | 767 | c'est le premier terme d'une famille infinie, aux dénominateurs croissants |
+| <i>s</i> sous 30 000 et <i>a</i> − <i>b</i> entre 3 et 9 | 741 | la même chose |
+
+Lean ne dit pas que ces listes sont complètes. Cela vient des recherches (**calculé**).
 
 > **Conjecture.** Toute coïncidence entre un polynôme de Jones et un dénominateur quantique appartient à une famille infinie, portée par un entrelaceur qui agit comme une translation rationnelle.
 
 **Ouvert.**
 1. Y a-t-il d'autres bords pour le cœur du §2 ? Nous conjecturons que non.
-2. Toute coïncidence entre un polynôme de Jones et un dénominateur quantique vient-elle d'un cœur et d'un entrelaceur ? En dessous de 3 000, il y a 767 classes. Les 518 à reste torique sont toutes expliquées. Les 249 autres appartiennent toutes à une classe qui a son propre point de départ, dont la matrice est un entrelaceur et donne une famille infinie (**calculé**, vérifié par deux programmes).
+2. Toute coïncidence entre un polynôme de Jones et un dénominateur quantique vient-elle d'un cœur et d'un entrelaceur ? En dessous de 3 000, il y a 767 classes. Les 518 à reste torique sont toutes expliquées. Les 249 autres ont leur propre point de départ et une famille infinie (**vérifié par Lean** pour chacune). Il manque une preuve pour tout <i>s</i>.
 
 **Un motif** (**calculé**, 767 classes sur 767). Le point <i>c</i> où l'entrelacement a lieu peut toujours être trouvé avec le dénominateur <i>s</i> <i>q</i> ou 2<i>s</i> <i>q</i>, où <i>s</i> est le dénominateur de la paire de départ et <i>q</i> celui de la translation. Pour 395 classes, <i>c</i> est la fraction <i>b</i>/<i>s</i> de la paire de départ elle-même, décalée d'un multiple de 1/<i>m</i>. Nous ne savons pas pourquoi ; ce pourrait être le chemin vers une preuve de la conjecture.
 3. Quelles paires de fractions ont un point de départ, et pas seulement une matrice Λ ?

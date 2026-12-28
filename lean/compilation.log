@@ -1,6 +1,6 @@
 Lean (version 4.37.0, x86_64-unknown-linux-gnu, commit 8ace68f13a4e75a6379035dc8cb6366221ca8c1d, Release)
 Mathlib commit: b19a33db3379b26e9dd8e640ee93c4f0548fca0a
-Compiled from an empty build folder, in this order, with: lean -o F.olean F.lean
+Compiled from an empty build folder, with: lean -o F.olean F.lean
 Parity.lean  exit 0  errors 0
 Obstruction.lean  exit 0  errors 0
 Orientations.lean  exit 0  errors 0
@@ -21,6 +21,17 @@ HeartExtras.lean  exit 0  errors 0
 GoldenAll.lean  exit 0  errors 0
 Seed.lean  exit 0  errors 0
 LambdaCriterion.lean  exit 0  errors 0
+Census.lean  exit 0  errors 0
+Below3000_1.lean  exit 0  errors 0
+Below3000_2.lean  exit 0  errors 0
+Below3000_3.lean  exit 0  errors 0
+Below3000_4.lean  exit 0  errors 0
+Below30000_1.lean  exit 0  errors 0
+Below30000_2.lean  exit 0  errors 0
+Below30000_3.lean  exit 0  errors 0
+Below30000_4.lean  exit 0  errors 0
+EveryFamily.lean  exit 0  errors 0
+NewHearts.lean  exit 0  errors 0
 
 'Obstruction.Golden.js_congruence' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Obstruction.Heart.til_K0' depends on axioms: [propext, Classical.choice, Quot.sound]
@@ -51,6 +62,29 @@ LambdaCriterion.lean  exit 0  errors 0
 'Obstruction.LambdaCriterion.jbar_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Obstruction.LambdaCriterion.Lam_T' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Obstruction.LambdaCriterion.nonzero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Obstruction.Census.family_of_good' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Obstruction.Census.table3000_families' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Obstruction.Census.table3000_length' does not depend on any axioms
+'Obstruction.Census.table3000_sorted' depends on axioms: [propext, Classical.choice]
+'Obstruction.Census.table3000_bounds' does not depend on any axioms
+'Obstruction.Census.table30000_families' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Obstruction.Census.table30000_length' does not depend on any axioms
+'Obstruction.Census.table30000_sorted' depends on axioms: [propext, Classical.choice]
+'Obstruction.Census.table30000_bounds' does not depend on any axioms
+'Obstruction.NewHearts.h23_laurent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Obstruction.NewHearts.h23_start' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Obstruction.NewHearts.h12_laurent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Obstruction.NewHearts.h12_start' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Obstruction.NewHearts.h67_laurent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Obstruction.NewHearts.h67_start' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Obstruction.NewHearts.h34_laurent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Obstruction.NewHearts.h34_start' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Obstruction.NewHearts.h89_laurent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Obstruction.NewHearts.h89_start' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Obstruction.NewHearts.h89b_laurent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Obstruction.NewHearts.h89b_start' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Obstruction.NewHearts.h59_laurent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Obstruction.NewHearts.h59_start' depends on axioms: [propext, Classical.choice, Quot.sound]
 
 ff31ffc4c9f01c694b7a2942e709a10e397d10331a4cec7c297e1f9e6734a62b  Parity.lean
 798fcf62c5baf726438484c7188aa09ee71e189cc22cfe7e55541f86b8426a3b  Obstruction.lean
@@ -72,3 +106,14 @@ c9a2b02d6eb4ee32c2a54a5a5c76a733112f13b8ebb10cc10962aa123324e3f3  Heart.lean
 7687d9b0527f8f29837a1de40550d8719cdc6070818af509ade1b8eb959648d3  GoldenAll.lean
 110d937b736a40e247b6ed9e6ef14b4abefd209252af6225259de786a6511134  Seed.lean
 894677b6b98ca5f9e27b0f162bcb8abc99a6bc7c024e45e24cd257ff7477b757  LambdaCriterion.lean
+23fc9adf2d9bbeda511d706fe369ee06fc537be52677fdce30062914b923f1ab  Census.lean
+dede5106cdd0d2aa0bb5632765150ca11f8fe48e96904a46bac39b79bf05301e  Below3000_1.lean
+ab5fdc4a4b063aa18a51c0eb2fa9e23aa1d767c8a8f4df9d16366f64e1c74ae6  Below3000_2.lean
+cd5b1f9deb46ee4f5415c42f08c164a3dea95a8e72a62a03c26ada2174672b8c  Below3000_3.lean
+46cf5441cfca73c470822c8a3824a0c6dfd9c324fe1753277b78bcd2fed6a33e  Below3000_4.lean
+38d864cc3f07dccf5beee169f5e1fe0d802add881e96263701f4fa7dd29a0394  Below30000_1.lean
+ff4d01e29a5134feb42dcdbfa36d24584a8e0cf0edbbae59efade73592e22755  Below30000_2.lean
+e80d9cb83cce774f2f8b817c6dd6c51e760ee87b705214cd7a3493341b4b7b3e  Below30000_3.lean
+23df6e8b45914fa62f7076640a0a6641de8c4248533143ba47956f37729f808d  Below30000_4.lean
+c99c91e3bf460205cb23bf71d36312543e0c9a90a250b2eb46b52154330f1f83  EveryFamily.lean
+889a0005a16c6cc2a82a481f86033e7129217dda67507b72f7444907e3a50cd7  NewHearts.lean

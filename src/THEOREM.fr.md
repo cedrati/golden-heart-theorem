@@ -2,7 +2,7 @@
 
 *[English version](THEOREM.md)* · *Olivier Cedrati et Claude (Anthropic), 28 décembre 2026.*
 
-**Statut :** le théorème du §2, le cas doré (§4), le critère (§6) et la congruence (§7) sont **vérifiés par Lean** ([fichiers](lean/README.md)). Ce qui est seulement calculé ou conjecturé est signalé. Relu par des IA seulement.
+**Statut :** le théorème du §2, le cas doré (§4), le critère (§6), la congruence (§7) et les familles du §8 sont **vérifiés par Lean** ([fichiers](lean/README.md)). Ce qui est seulement calculé ou conjecturé est signalé. Relu par des IA seulement.
 
 ## 1. Le cadre
 
@@ -173,7 +173,7 @@ Le côté gauche est la trace de $\gamma$. Chaque polynôme porte un tel nombre 
 
 **Un second cœur, avec la même $\Lambda$** (**vérifié par Lean**, `six_laurent`). Une autre paire de blocs donne exactement $(u^2+u^{-2})\Lambda$, où $\Lambda$ est la matrice de $p=3$. Il a donc les mêmes paires permises, et son reste est multiplié par $u^2+u^{-2}$, le polynôme de l'entrelacs de Hopf.
 
-**Sept autres cœurs sont connus** (le premier est celui ci-dessus ; les six autres sont seulement **calculés**). En dessous de 30 000, pour $a-b=p$ entre 3 et 9, il y a 741 coïncidences. Le théorème en donne 516, et ces cœurs donnent les 225 autres :
+**Sept autres cœurs sont connus** (le premier est celui ci-dessus ; les familles des six autres sont maintenant **vérifiées par Lean** aussi, `NewHearts.lean`). En dessous de 30 000, pour $a-b=p$ entre 3 et 9, il y a 741 coïncidences. Le théorème en donne 516, et ces cœurs donnent les 225 autres :
 
 | Pas, à un entier près | Nombre de cas | Reste |
 | --- | --- | --- |
@@ -185,13 +185,22 @@ Le côté gauche est la trace de $\gamma$. Chaque polynôme porte un tel nombre 
 | 8/9 | 20 | pas un nœud rationnel |
 | 5/9 | 3 | pas un nœud rationnel |
 
-**Les quatre derniers ont été trouvés en dernier.** Un exemple est le nœud $89/(-27)$ avec la fraction $20/89$ ; il vient de la paire $19/(-11)$ et $4/19$. Pour chacun de ces cœurs, le groupe engendré par $T$ et quelques copies entrelacées de $T$, appliqué à un petit nombre de points de départ, redonne tous les cas.
+**Les quatre derniers ont été trouvés en dernier.** Un exemple est le nœud $89/(-27)$ avec la fraction $20/89$ ; il vient de la paire $19/(-11)$ et $4/19$. Pour chacun de ces cœurs, le groupe engendré par $T$ et quelques copies entrelacées de $T$, appliqué à un petit nombre de points de départ, redonne tous les cas (**calculé**).
+
+**Chaque coïncidence connue est le début d'une famille infinie** (**vérifié par Lean**, `EveryFamily.lean`). Prenons une coïncidence, avec ses deux matrices $g_1$, $g_2$ et $X=\rho(g_1)K_0-\rho(g_2)$. Si deux matrices entières $p$, $q$ vérifient $X\rho(p)=\rho(q)X$, alors les paires $(p^n,q^n)$ donnent une coïncidence pour chaque $n$. Un petit programme vérifie cette égalité avec des polynômes exacts, et Lean prouve que ce programme est correct (`family_of_good`). Il a été appliqué à deux listes :
+
+| Liste | Coïncidences | Ce que Lean prouve pour chacune |
+| --- | --- | --- |
+| $s$ sous 3 000, une par polynôme | 767 | c'est le premier terme d'une famille infinie, aux dénominateurs croissants |
+| $s$ sous 30 000 et $a-b$ entre 3 et 9 | 741 | la même chose |
+
+Lean ne dit pas que ces listes sont complètes. Cela vient des recherches (**calculé**).
 
 > **Conjecture.** Toute coïncidence entre un polynôme de Jones et un dénominateur quantique appartient à une famille infinie, portée par un entrelaceur qui agit comme une translation rationnelle.
 
 **Ouvert.**
 1. Y a-t-il d'autres bords pour le cœur du §2 ? Nous conjecturons que non.
-2. Toute coïncidence entre un polynôme de Jones et un dénominateur quantique vient-elle d'un cœur et d'un entrelaceur ? En dessous de 3 000, il y a 767 classes. Les 518 à reste torique sont toutes expliquées. Les 249 autres appartiennent toutes à une classe qui a son propre point de départ, dont la matrice est un entrelaceur et donne une famille infinie (**calculé**, vérifié par deux programmes).
+2. Toute coïncidence entre un polynôme de Jones et un dénominateur quantique vient-elle d'un cœur et d'un entrelaceur ? En dessous de 3 000, il y a 767 classes. Les 518 à reste torique sont toutes expliquées. Les 249 autres ont leur propre point de départ et une famille infinie (**vérifié par Lean** pour chacune). Il manque une preuve pour tout $s$.
 
 **Un motif** (**calculé**, 767 classes sur 767). Le point $c$ où l'entrelacement a lieu peut toujours être trouvé avec le dénominateur $s\thinspace q$ ou $2s\thinspace q$, où $s$ est le dénominateur de la paire de départ et $q$ celui de la translation. Pour 395 classes, $c$ est la fraction $b/s$ de la paire de départ elle-même, décalée d'un multiple de $1/m$. Nous ne savons pas pourquoi ; ce pourrait être le chemin vers une preuve de la conjecture.
 3. Quelles paires de fractions ont un point de départ, et pas seulement une matrice $\Lambda$ ?
