@@ -9,6 +9,7 @@
 | [`3-lambda/`](3-lambda/NOTE.md) | The criterion with <i>JJ̄</i> and the explicit matrix |
 | [`4-bibliography/`](4-bibliography/REPORT.md) | The literature search |
 | [`5-last-sixty/`](5-last-sixty/results.txt) | The 60 classes below 3,000 that a first, short search had left without an infinite family. A longer search finds one for 56 of them |
+| [`6-the-136/`](6-the-136/) | The 136 cases below 30,000 that had no explanation: they come from four hearts (`prep.py` finds them, `cov.py` and `cov9.py` generate every case back) |
 
 The steps before the theorem are in [jones-rational-coincidences](https://github.com/cedrati/jones-rational-coincidences/tree/main/research): the golden family, the families F1 to F5, and the census below 3,000.
 
@@ -19,5 +20,5 @@ The steps before the theorem are in [jones-rational-coincidences](https://github
 - The congruence of §7 was first announced as a property of torus remainders. It holds for **every** coincidence.
 - The golden family was first attached to the step 0. It is the step −1.
 - A series with denominators 2101, 2401, 2501 was taken for a new family. It was F4 with <i>n</i> = 9, already proved.
-- The search below 30,000 only kept the cases with <i>s</i> ≡ ±1 modulo <i>p</i>. This filter hid 136 coincidences, found by the last audit: there are 741, not 605.
+- The search below 30,000 only kept the cases with <i>s</i> ≡ ±1 modulo <i>p</i>. This filter hid 136 coincidences, found by the last audit: there are 741, not 605. They were explained later.
 - The rule on the flanks was first thought to depend only on the numerators. The denominators matter.

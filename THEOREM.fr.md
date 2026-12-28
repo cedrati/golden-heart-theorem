@@ -160,15 +160,21 @@ Le côté gauche est la trace de <i>γ</i>. Chaque polynôme porte un tel nombre
 
 **Un second cœur, avec la même Λ** (**vérifié par Lean**, `six_laurent`). Une autre paire de blocs donne exactement (<i>u</i><sup>2</sup> + <i>u</i><sup>−2</sup>)Λ, où Λ est la matrice de <i>p</i> = 3. Il a donc les mêmes paires permises, et son reste est multiplié par <i>u</i><sup>2</sup> + <i>u</i><sup>−2</sup>, le polynôme de l'entrelacs de Hopf.
 
-**Trois autres cœurs sont connus** (le premier est celui ci-dessus ; les deux autres sont seulement **calculés**). En dessous de 30 000, pour <i>a</i> − <i>b</i> = <i>p</i> entre 3 et 9, il y a 741 coïncidences. Le théorème en donne 516, et ces cœurs en donnent 89 de plus :
+**Sept autres cœurs sont connus** (le premier est celui ci-dessus ; les six autres sont seulement **calculés**). En dessous de 30 000, pour <i>a</i> − <i>b</i> = <i>p</i> entre 3 et 9, il y a 741 coïncidences. Le théorème en donne 516, et ces cœurs donnent les 225 autres :
 
 | Pas, à un entier près | Nombre de cas | Reste |
 | --- | --- | --- |
 | 1/3, le second cœur | 71 | le produit des polynômes de <i>T</i>(2,2) et de <i>T</i>(2,3) |
 | 2/3 | 10 | pas un entrelacs torique |
 | 1/2 | 8 | pas un entrelacs torique |
+| 6/7 | 97 | le polynôme du nœud rationnel 7/2 |
+| 3/4 | 16 | pas un nœud rationnel |
+| 8/9 | 20 | pas un nœud rationnel |
+| 5/9 | 3 | pas un nœud rationnel |
 
-**Les 136 autres ne sont pas expliquées.** Elles ont <i>p</i> = 7 (97 cas), 8 (16) ou 9 (23), et leur reste n'est pas un entrelacs torique. Un exemple : le nœud 89/(−27) et la fraction 20/89.
+**Les quatre derniers ont été trouvés en dernier.** Un exemple est le nœud 89/(−27) avec la fraction 20/89 ; il vient de la paire 19/(−11) et 4/19. Pour chacun de ces cœurs, le groupe engendré par <i>T</i> et quelques copies entrelacées de <i>T</i>, appliqué à un petit nombre de points de départ, redonne tous les cas.
+
+> **Conjecture.** Toute coïncidence entre un polynôme de Jones et un dénominateur quantique appartient à une famille infinie, portée par un entrelaceur qui agit comme une translation rationnelle.
 
 **Ouvert.**
 1. Y a-t-il d'autres bords pour le cœur du §2 ? Nous conjecturons que non.

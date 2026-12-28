@@ -65,8 +65,9 @@ For $p=1$ the step is $-1$, a whole number, and $\Lambda$ is just the matrix $T^
 | A matrix like $\Lambda$ exists if and only if $J\bar J$ is the same | **Checked by Lean** |
 | If the Jones polynomial of $s/(-a)$ is the quantum denominator of $b/s$, up to a unit, then $a+a^\ast\equiv b-b^\ast \pmod s$ | **Checked by Lean** |
 | The rule with multiples of $p$ | Equivalence of the two groups **proved** on paper; reading of the flanks **computed**, no exception in 27,737 pairs |
+| Every coincidence between a knot and a fraction belongs to an infinite family of this kind | **Conjectured**. No exception for $s<30{,}000$ and $a-b$ between 3 and 9; 4 undecided classes out of 767 below 3,000 |
 | There are no other flanks for this heart | **Conjectured**; computed up to denominator 3,000 |
-| Coincidences with $s<30{,}000$ and $a-b=p$ between 3 and 9: there are 741. The theorem gives 516 of them, which are all those with a torus remainder. A second heart, with the same $\Lambda$, gives 71 more | **Computed**; both constructions are **checked by Lean**. Of the 154 others, 18 have two other hearts, and **136 are not explained** |
+| Coincidences with $s<30{,}000$ and $a-b=p$ between 3 and 9: there are 741. The theorem gives 516 of them, which are all those with a torus remainder. A second heart, with the same $\Lambda$, gives 71 more | **Computed**; both constructions are **checked by Lean**. The 154 others come from six more hearts of the same kind (**computed** only), so **none is left unexplained** in this range |
 | Below $s=3{,}000$: all 518 classes with a torus remainder are explained; 245 of the 249 others start from another heart with its own infinite family; for 4, we found none so far | **Computed** |
 
 ## 6. Read more

@@ -2,7 +2,7 @@
 
 > **Archive, 28 décembre 2026.** Rapport de travail d'un agent Claude. Les fichiers Lean `Coeur.lean` et `Coeur2.lean` s'appellent ici [`Heart.lean`](../../lean/Heart.lean) et [`HeartExtras.lean`](../../lean/HeartExtras.lean).
 > - La surjectivité de la famille dorée, annoncée ci-dessous « sur papier », est maintenant vérifiée par Lean : [`GoldenAll.lean`](../../lean/GoldenAll.lean).
-> - Le total « 605 » ci-dessous ne compte que les cas où s ≡ ±1 modulo p. Sans ce filtre, il y a 741 coïncidences ; les 136 de plus ne sont pas expliquées.
+> - Le total « 605 » ci-dessous ne compte que les cas où s ≡ ±1 modulo p. Sans ce filtre, il y a 741 coïncidences ; les 136 de plus viennent de quatre autres cœurs ([`6-the-136`](../6-the-136/)).
 > - Les « 60 » classes sans famille ci-dessous venaient d'une recherche trop courte : il en reste 4 ([`5-last-sixty`](../5-last-sixty/results.txt)).
 > - Les chemins `/home/claude/…` désignent l'environnement de travail.
 
