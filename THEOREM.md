@@ -170,8 +170,9 @@ If the two polynomials are only equal up to a unit ±<i>u</i><sup><i>k</i></sup>
 
 *Proof.* Put <i>g</i><sub>1</sub> = <i>A</i>(<i>ST</i>)<sup>−1</sup>, <i>g</i><sub>2</sub> = <i>B</i> and <i>X</i> = <i>ρ</i>(<i>g</i><sub>1</sub>)<i>K</i><sub>0</sub> − <i>ρ</i>(<i>g</i><sub>2</sub>).
 
-1. **A coincidence is a zero.** By step 1 of §3, the lower left entry of <i>X</i> is <i>uJ</i>(<i>A</i>) − Σ(<i>B</i>). So it is zero.
-2. **The mirror gives the rest.** Write a bar for the exchange of <i>u</i> and <i>u</i><sup>−1</sup>, and put
+**Step 1. A coincidence is a zero.** By step 1 of §3, the lower left entry of <i>X</i> is <i>uJ</i>(<i>A</i>) − Σ(<i>B</i>). So it is zero.
+
+**Step 2. The mirror gives the rest.** Write a bar for the exchange of <i>u</i> and <i>u</i><sup>−1</sup>, and put
 
 <p align="center"><img src="figures/formulas/d9ecb4e8bb.svg" width="147" alt="F=\begin{pmatrix}1&amp;-\delta\cr\delta&amp;1\end{pmatrix}."></p>
 
@@ -180,7 +181,8 @@ For every matrix <i>g</i>,
 <p align="center"><img src="figures/formulas/805486b1a7.svg" width="468" alt="\overline{\rho(g)}\thinspace F=F\rho(g),\qquad \overline{K_0}\thinspace F=FK_0,\qquad\text{so}\quad\overline{X}\thinspace F=FX."></p>
 
 The equality <i>X</i><sub>21</sub> = 0 is an equality of polynomials, so it stays true when <i>u</i> and <i>u</i><sup>−1</sup> are exchanged: <i>X̄</i><sub>21</sub> = 0 too. The second row of the last equality then gives <i>X̄</i><sub>22</sub> = <i>X</i><sub>11</sub> and <i>X̄</i><sub>22</sub> = <i>δX</i><sub>12</sub> + <i>X</i><sub>22</sub>. So <i>X</i><sub>11</sub> − <i>X</i><sub>22</sub> = <i>δX</i><sub>12</sub>, which says exactly that <i>X</i> commutes with <i>ρ</i>(<i>T</i>).
-3. **The germination point.** Put <i>h</i> = <i>g</i><sub>2</sub><sup>−1</sup><i>g</i><sub>1</sub> and
+
+**Step 3. The germination point.** Put <i>h</i> = <i>g</i><sub>2</sub><sup>−1</sup><i>g</i><sub>1</sub> and
 
 <p align="center"><img src="figures/formulas/c384d24306.svg" width="334" alt="P=h\thinspace\tilde T\thinspace h^{-1},\qquad Q=g_1\thinspace\widetilde{(g_2^{-1}Tg_2)}\thinspace g_1^{-1}."></p>
 
@@ -189,12 +191,14 @@ Let <i>Y</i> = <i>ρ</i>(<i>g</i><sub>1</sub>)<i>K</i><sub>0</sub> and <i>G</i
 <p align="center"><img src="figures/formulas/294dd1ec16.svg" width="528" alt="X\rho(P)\thinspace G^{-1}Y=XG^{-1}Y\rho(T),\qquad \rho(Q)X\thinspace G^{-1}Y=YG^{-1}X\rho(T)"></p>
 
 The two right sides are equal. The matrix <i>G</i><sup>−1</sup><i>Y</i> is invertible, because det <i>K</i><sub>0</sub> = −(<i>δ</i><sup>2</sup> + 1) is not zero. So <i>Xρ</i>(<i>P</i>) = <i>ρ</i>(<i>Q</i>)<i>X</i>.
-4. **The family.** By step 3 of §3, the matrices
+
+**Step 4. The family.** By step 3 of §3, the matrices
 
 <p align="center"><img src="figures/formulas/31ad7679a2.svg" width="358" alt="A_n=Q^{-n}\thinspace g_1\thinspace\widetilde{P^n}\thinspace ST,\qquad B_n=Q^{-n}\thinspace g_2\thinspace P^n"></p>
 
 satisfy <i>J</i>(<i>A</i><sub><i>n</i></sub>) = <i>u</i><sup>−1</sup>Σ(<i>B</i><sub><i>n</i></sub>) for every <i>n</i>.
-5. **It does not stop.** The denominator of <i>A</i><sub><i>n</i></sub> and <i>B</i><sub><i>n</i></sub> is <i>s</i> + <i>nα</i> − <i>n</i><sup>2</sup><i>m</i><sup>2</sup><i>s</i><sup>3</sup>, for an integer <i>α</i>. The coefficient of <i>n</i><sup>2</sup> is not zero: if <i>m</i> = 0, the determinants force <i>s</i> to divide 2. ∎
+
+**Step 5. It does not stop.** The denominator of <i>A</i><sub><i>n</i></sub> and <i>B</i><sub><i>n</i></sub> is <i>s</i> + <i>nα</i> − <i>n</i><sup>2</sup><i>m</i><sup>2</sup><i>s</i><sup>3</sup>, for an integer <i>α</i>. The coefficient of <i>n</i><sup>2</sup> is not zero: if <i>m</i> = 0, the determinants force <i>s</i> to divide 2. ∎
 
 **Example.** The coincidence 5/(−2) with 1/5 gives 95/(−53) with 54/95, then 445/(−258) with 259/445, and so on. The coincidence 19/(−7) with 4/19 gives the denominators 19, 51965, 227411...
 

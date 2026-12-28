@@ -170,8 +170,9 @@ Si les deux polynômes ne sont égaux qu'à une unité ±<i>u</i><sup><i>k</i></
 
 *Preuve.* Posons <i>g</i><sub>1</sub> = <i>A</i>(<i>ST</i>)<sup>−1</sup>, <i>g</i><sub>2</sub> = <i>B</i> et <i>X</i> = <i>ρ</i>(<i>g</i><sub>1</sub>)<i>K</i><sub>0</sub> − <i>ρ</i>(<i>g</i><sub>2</sub>).
 
-1. **Une coïncidence est un zéro.** D'après l'étape 1 du §3, le coin inférieur gauche de <i>X</i> est <i>uJ</i>(<i>A</i>) − Σ(<i>B</i>). Il est donc nul.
-2. **Le miroir donne le reste.** Notons par une barre l'échange de <i>u</i> et <i>u</i><sup>−1</sup>, et posons
+**Étape 1. Une coïncidence est un zéro.** D'après l'étape 1 du §3, le coin inférieur gauche de <i>X</i> est <i>uJ</i>(<i>A</i>) − Σ(<i>B</i>). Il est donc nul.
+
+**Étape 2. Le miroir donne le reste.** Notons par une barre l'échange de <i>u</i> et <i>u</i><sup>−1</sup>, et posons
 
 <p align="center"><img src="figures/formulas/d9ecb4e8bb.svg" width="147" alt="F=\begin{pmatrix}1&amp;-\delta\cr\delta&amp;1\end{pmatrix}."></p>
 
@@ -180,7 +181,8 @@ Pour toute matrice <i>g</i>,
 <p align="center"><img src="figures/formulas/23efc093b7.svg" width="489" alt="\overline{\rho(g)}\thinspace F=F\rho(g),\qquad \overline{K_0}\thinspace F=FK_0,\qquad\text{donc}\quad\overline{X}\thinspace F=FX."></p>
 
 L'égalité <i>X</i><sub>21</sub> = 0 est une égalité de polynômes, donc elle reste vraie quand on échange <i>u</i> et <i>u</i><sup>−1</sup> : on a aussi <i>X̄</i><sub>21</sub> = 0. La deuxième ligne de la dernière égalité donne alors <i>X̄</i><sub>22</sub> = <i>X</i><sub>11</sub> et <i>X̄</i><sub>22</sub> = <i>δX</i><sub>12</sub> + <i>X</i><sub>22</sub>. Donc <i>X</i><sub>11</sub> − <i>X</i><sub>22</sub> = <i>δX</i><sub>12</sub>, ce qui dit exactement que <i>X</i> commute avec <i>ρ</i>(<i>T</i>).
-3. **Le point de germination.** Posons <i>h</i> = <i>g</i><sub>2</sub><sup>−1</sup><i>g</i><sub>1</sub> et
+
+**Étape 3. Le point de germination.** Posons <i>h</i> = <i>g</i><sub>2</sub><sup>−1</sup><i>g</i><sub>1</sub> et
 
 <p align="center"><img src="figures/formulas/c384d24306.svg" width="334" alt="P=h\thinspace\tilde T\thinspace h^{-1},\qquad Q=g_1\thinspace\widetilde{(g_2^{-1}Tg_2)}\thinspace g_1^{-1}."></p>
 
@@ -189,12 +191,14 @@ Soient <i>Y</i> = <i>ρ</i>(<i>g</i><sub>1</sub>)<i>K</i><sub>0</sub> et <i>G<
 <p align="center"><img src="figures/formulas/294dd1ec16.svg" width="528" alt="X\rho(P)\thinspace G^{-1}Y=XG^{-1}Y\rho(T),\qquad \rho(Q)X\thinspace G^{-1}Y=YG^{-1}X\rho(T)"></p>
 
 Les deux membres de droite sont égaux. La matrice <i>G</i><sup>−1</sup><i>Y</i> est inversible, car det <i>K</i><sub>0</sub> = −(<i>δ</i><sup>2</sup> + 1) n'est pas nul. Donc <i>Xρ</i>(<i>P</i>) = <i>ρ</i>(<i>Q</i>)<i>X</i>.
-4. **La famille.** D'après l'étape 3 du §3, les matrices
+
+**Étape 4. La famille.** D'après l'étape 3 du §3, les matrices
 
 <p align="center"><img src="figures/formulas/31ad7679a2.svg" width="358" alt="A_n=Q^{-n}\thinspace g_1\thinspace\widetilde{P^n}\thinspace ST,\qquad B_n=Q^{-n}\thinspace g_2\thinspace P^n"></p>
 
 vérifient <i>J</i>(<i>A</i><sub><i>n</i></sub>) = <i>u</i><sup>−1</sup>Σ(<i>B</i><sub><i>n</i></sub>) pour tout <i>n</i>.
-5. **Elle ne s'arrête pas.** Le dénominateur de <i>A</i><sub><i>n</i></sub> et de <i>B</i><sub><i>n</i></sub> est <i>s</i> + <i>nα</i> − <i>n</i><sup>2</sup><i>m</i><sup>2</sup><i>s</i><sup>3</sup>, pour un entier <i>α</i>. Le coefficient de <i>n</i><sup>2</sup> n'est pas nul : si <i>m</i> = 0, les déterminants obligent <i>s</i> à diviser 2. ∎
+
+**Étape 5. Elle ne s'arrête pas.** Le dénominateur de <i>A</i><sub><i>n</i></sub> et de <i>B</i><sub><i>n</i></sub> est <i>s</i> + <i>nα</i> − <i>n</i><sup>2</sup><i>m</i><sup>2</sup><i>s</i><sup>3</sup>, pour un entier <i>α</i>. Le coefficient de <i>n</i><sup>2</sup> n'est pas nul : si <i>m</i> = 0, les déterminants obligent <i>s</i> à diviser 2. ∎
 
 **Exemple.** La coïncidence 5/(−2) avec 1/5 donne 95/(−53) avec 54/95, puis 445/(−258) avec 259/445, et ainsi de suite. La coïncidence 19/(−7) avec 4/19 donne les dénominateurs 19, 51965, 227411...
 

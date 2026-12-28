@@ -183,8 +183,9 @@ If the two polynomials are only equal up to a unit $\pm u^k$, replace $B$ by $\p
 
 *Proof.* Put $g_1=A(ST)^{-1}$, $g_2=B$ and $X=\rho(g_1)K_0-\rho(g_2)$.
 
-1. **A coincidence is a zero.** By step 1 of §3, the lower left entry of $X$ is $uJ(A)-\Sigma(B)$. So it is zero.
-2. **The mirror gives the rest.** Write a bar for the exchange of $u$ and $u^{-1}$, and put
+**Step 1. A coincidence is a zero.** By step 1 of §3, the lower left entry of $X$ is $uJ(A)-\Sigma(B)$. So it is zero.
+
+**Step 2. The mirror gives the rest.** Write a bar for the exchange of $u$ and $u^{-1}$, and put
 ```math
 F=\begin{pmatrix}1&-\delta\cr\delta&1\end{pmatrix}.
 ```
@@ -193,7 +194,8 @@ For every matrix $g$,
 \overline{\rho(g)}\thinspace F=F\rho(g),\qquad \overline{K_0}\thinspace F=FK_0,\qquad\text{so}\quad\overline{X}\thinspace F=FX.
 ```
 The equality $X_{21}=0$ is an equality of polynomials, so it stays true when $u$ and $u^{-1}$ are exchanged: $\bar X_{21}=0$ too. The second row of the last equality then gives $\bar X_{22}=X_{11}$ and $\bar X_{22}=\delta X_{12}+X_{22}$. So $X_{11}-X_{22}=\delta X_{12}$, which says exactly that $X$ commutes with $\rho(T)$.
-3. **The germination point.** Put $h=g_2^{-1}g_1$ and
+
+**Step 3. The germination point.** Put $h=g_2^{-1}g_1$ and
 ```math
 P=h\thinspace\tilde T\thinspace h^{-1},\qquad Q=g_1\thinspace\widetilde{(g_2^{-1}Tg_2)}\thinspace g_1^{-1}.
 ```
@@ -202,12 +204,14 @@ Let $Y=\rho(g_1)K_0$ and $G=\rho(g_2)$, so $X=Y-G$. Then $XG^{-1}Y=YG^{-1}X$, be
 X\rho(P)\thinspace G^{-1}Y=XG^{-1}Y\rho(T),\qquad \rho(Q)X\thinspace G^{-1}Y=YG^{-1}X\rho(T)
 ```
 The two right sides are equal. The matrix $G^{-1}Y$ is invertible, because $\mathrm{det}\thinspace K_0=-(\delta^2+1)$ is not zero. So $X\rho(P)=\rho(Q)X$.
-4. **The family.** By step 3 of §3, the matrices
+
+**Step 4. The family.** By step 3 of §3, the matrices
 ```math
 A_n=Q^{-n}\thinspace g_1\thinspace\widetilde{P^n}\thinspace ST,\qquad B_n=Q^{-n}\thinspace g_2\thinspace P^n
 ```
 satisfy $J(A_n)=u^{-1}\Sigma(B_n)$ for every $n$.
-5. **It does not stop.** The denominator of $A_n$ and $B_n$ is $s+n\alpha-n^2m^2s^3$, for an integer $\alpha$. The coefficient of $n^2$ is not zero: if $m=0$, the determinants force $s$ to divide 2. ∎
+
+**Step 5. It does not stop.** The denominator of $A_n$ and $B_n$ is $s+n\alpha-n^2m^2s^3$, for an integer $\alpha$. The coefficient of $n^2$ is not zero: if $m=0$, the determinants force $s$ to divide 2. ∎
 
 **Example.** The coincidence $5/(-2)$ with $1/5$ gives $95/(-53)$ with $54/95$, then $445/(-258)$ with $259/445$, and so on. The coincidence $19/(-7)$ with $4/19$ gives the denominators $19$, $51965$, $227411$...
 

@@ -183,8 +183,9 @@ Si les deux polynômes ne sont égaux qu'à une unité $\pm u^k$ près, on rempl
 
 *Preuve.* Posons $g_1=A(ST)^{-1}$, $g_2=B$ et $X=\rho(g_1)K_0-\rho(g_2)$.
 
-1. **Une coïncidence est un zéro.** D'après l'étape 1 du §3, le coin inférieur gauche de $X$ est $uJ(A)-\Sigma(B)$. Il est donc nul.
-2. **Le miroir donne le reste.** Notons par une barre l'échange de $u$ et $u^{-1}$, et posons
+**Étape 1. Une coïncidence est un zéro.** D'après l'étape 1 du §3, le coin inférieur gauche de $X$ est $uJ(A)-\Sigma(B)$. Il est donc nul.
+
+**Étape 2. Le miroir donne le reste.** Notons par une barre l'échange de $u$ et $u^{-1}$, et posons
 ```math
 F=\begin{pmatrix}1&-\delta\cr\delta&1\end{pmatrix}.
 ```
@@ -193,7 +194,8 @@ Pour toute matrice $g$,
 \overline{\rho(g)}\thinspace F=F\rho(g),\qquad \overline{K_0}\thinspace F=FK_0,\qquad\text{donc}\quad\overline{X}\thinspace F=FX.
 ```
 L'égalité $X_{21}=0$ est une égalité de polynômes, donc elle reste vraie quand on échange $u$ et $u^{-1}$ : on a aussi $\bar X_{21}=0$. La deuxième ligne de la dernière égalité donne alors $\bar X_{22}=X_{11}$ et $\bar X_{22}=\delta X_{12}+X_{22}$. Donc $X_{11}-X_{22}=\delta X_{12}$, ce qui dit exactement que $X$ commute avec $\rho(T)$.
-3. **Le point de germination.** Posons $h=g_2^{-1}g_1$ et
+
+**Étape 3. Le point de germination.** Posons $h=g_2^{-1}g_1$ et
 ```math
 P=h\thinspace\tilde T\thinspace h^{-1},\qquad Q=g_1\thinspace\widetilde{(g_2^{-1}Tg_2)}\thinspace g_1^{-1}.
 ```
@@ -202,12 +204,14 @@ Soient $Y=\rho(g_1)K_0$ et $G=\rho(g_2)$, donc $X=Y-G$. Alors $XG^{-1}Y=YG^{-1}X
 X\rho(P)\thinspace G^{-1}Y=XG^{-1}Y\rho(T),\qquad \rho(Q)X\thinspace G^{-1}Y=YG^{-1}X\rho(T)
 ```
 Les deux membres de droite sont égaux. La matrice $G^{-1}Y$ est inversible, car $\mathrm{det}\thinspace K_0=-(\delta^2+1)$ n'est pas nul. Donc $X\rho(P)=\rho(Q)X$.
-4. **La famille.** D'après l'étape 3 du §3, les matrices
+
+**Étape 4. La famille.** D'après l'étape 3 du §3, les matrices
 ```math
 A_n=Q^{-n}\thinspace g_1\thinspace\widetilde{P^n}\thinspace ST,\qquad B_n=Q^{-n}\thinspace g_2\thinspace P^n
 ```
 vérifient $J(A_n)=u^{-1}\Sigma(B_n)$ pour tout $n$.
-5. **Elle ne s'arrête pas.** Le dénominateur de $A_n$ et de $B_n$ est $s+n\alpha-n^2m^2s^3$, pour un entier $\alpha$. Le coefficient de $n^2$ n'est pas nul : si $m=0$, les déterminants obligent $s$ à diviser 2. ∎
+
+**Étape 5. Elle ne s'arrête pas.** Le dénominateur de $A_n$ et de $B_n$ est $s+n\alpha-n^2m^2s^3$, pour un entier $\alpha$. Le coefficient de $n^2$ n'est pas nul : si $m=0$, les déterminants obligent $s$ à diviser 2. ∎
 
 **Exemple.** La coïncidence $5/(-2)$ avec $1/5$ donne $95/(-53)$ avec $54/95$, puis $445/(-258)$ avec $259/445$, et ainsi de suite. La coïncidence $19/(-7)$ avec $4/19$ donne les dénominateurs $19$, $51965$, $227411$...
 
