@@ -179,12 +179,16 @@ Pour toute matrice <i>g</i>,
 
 <p align="center"><img src="figures/formulas/23efc093b7.svg" width="489" alt="\overline{\rho(g)}\thinspace F=F\rho(g),\qquad \overline{K_0}\thinspace F=FK_0,\qquad\text{donc}\quad\overline{X}\thinspace F=FX."></p>
 
-Comme le coin inférieur gauche de <i>X</i> et de <i>X̄</i> est nul, on obtient <i>X</i><sub>11</sub> − <i>X</i><sub>22</sub> = <i>δX</i><sub>12</sub>, ce qui dit que <i>X</i> commute avec <i>ρ</i>(<i>T</i>).
+L'égalité <i>X</i><sub>21</sub> = 0 est une égalité de polynômes, donc elle reste vraie quand on échange <i>u</i> et <i>u</i><sup>−1</sup> : on a aussi <i>X̄</i><sub>21</sub> = 0. La deuxième ligne de la dernière égalité donne alors <i>X̄</i><sub>22</sub> = <i>X</i><sub>11</sub> et <i>X̄</i><sub>22</sub> = <i>δX</i><sub>12</sub> + <i>X</i><sub>22</sub>. Donc <i>X</i><sub>11</sub> − <i>X</i><sub>22</sub> = <i>δX</i><sub>12</sub>, ce qui dit exactement que <i>X</i> commute avec <i>ρ</i>(<i>T</i>).
 3. **Le point de germination.** Posons <i>h</i> = <i>g</i><sub>2</sub><sup>−1</sup><i>g</i><sub>1</sub> et
 
 <p align="center"><img src="figures/formulas/c384d24306.svg" width="334" alt="P=h\thinspace\tilde T\thinspace h^{-1},\qquad Q=g_1\thinspace\widetilde{(g_2^{-1}Tg_2)}\thinspace g_1^{-1}."></p>
 
-Soient <i>Y</i> = <i>ρ</i>(<i>g</i><sub>1</sub>)<i>K</i><sub>0</sub> et <i>G</i> = <i>ρ</i>(<i>g</i><sub>2</sub>), donc <i>X</i> = <i>Y</i> − <i>G</i>. Alors <i>XG</i><sup>−1</sup><i>Y</i> = <i>YG</i><sup>−1</sup><i>X</i>, car les deux valent <i>YG</i><sup>−1</sup><i>Y</i> − <i>Y</i>. Avec <i>ρ</i>(<i>g̃</i>)<i>K</i><sub>0</sub> = <i>K</i><sub>0</sub><i>ρ</i>(<i>g</i>) et <i>Xρ</i>(<i>T</i>) = <i>ρ</i>(<i>T</i>)<i>X</i>, on obtient <i>Xρ</i>(<i>P</i>) = <i>ρ</i>(<i>Q</i>)<i>X</i>.
+Soient <i>Y</i> = <i>ρ</i>(<i>g</i><sub>1</sub>)<i>K</i><sub>0</sub> et <i>G</i> = <i>ρ</i>(<i>g</i><sub>2</sub>), donc <i>X</i> = <i>Y</i> − <i>G</i>. Alors <i>XG</i><sup>−1</sup><i>Y</i> = <i>YG</i><sup>−1</sup><i>X</i>, car les deux valent <i>YG</i><sup>−1</sup><i>Y</i> − <i>Y</i>. La règle <i>ρ</i>(<i>g̃</i>)<i>K</i><sub>0</sub> = <i>K</i><sub>0</sub><i>ρ</i>(<i>g</i>) donne <i>ρ</i>(<i>P</i>)<i>G</i><sup>−1</sup><i>Y</i> = <i>G</i><sup>−1</sup><i>Yρ</i>(<i>T</i>) et <i>ρ</i>(<i>Q</i>)<i>Y</i> = <i>YG</i><sup>−1</sup><i>ρ</i>(<i>T</i>)<i>G</i>. Avec <i>Xρ</i>(<i>T</i>) = <i>ρ</i>(<i>T</i>)<i>X</i>, on obtient
+
+<p align="center"><img src="figures/formulas/294dd1ec16.svg" width="528" alt="X\rho(P)\thinspace G^{-1}Y=XG^{-1}Y\rho(T),\qquad \rho(Q)X\thinspace G^{-1}Y=YG^{-1}X\rho(T)"></p>
+
+Les deux membres de droite sont égaux. La matrice <i>G</i><sup>−1</sup><i>Y</i> est inversible, car det <i>K</i><sub>0</sub> = −(<i>δ</i><sup>2</sup> + 1) n'est pas nul. Donc <i>Xρ</i>(<i>P</i>) = <i>ρ</i>(<i>Q</i>)<i>X</i>.
 4. **La famille.** D'après l'étape 3 du §3, les matrices
 
 <p align="center"><img src="figures/formulas/31ad7679a2.svg" width="358" alt="A_n=Q^{-n}\thinspace g_1\thinspace\widetilde{P^n}\thinspace ST,\qquad B_n=Q^{-n}\thinspace g_2\thinspace P^n"></p>

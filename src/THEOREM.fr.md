@@ -201,7 +201,7 @@ Soient $Y=\rho(g_1)K_0$ et $G=\rho(g_2)$, donc $X=Y-G$. Alors $XG^{-1}Y=YG^{-1}X
 ```math
 X\rho(P)\thinspace G^{-1}Y=XG^{-1}Y\rho(T),\qquad \rho(Q)X\thinspace G^{-1}Y=YG^{-1}X\rho(T)
 ```
-Les deux membres de droite sont égaux. La matrice $G^{-1}Y$ est inversible, car $\det K_0=-(\delta^2+1)$ n'est pas nul. Donc $X\rho(P)=\rho(Q)X$.
+Les deux membres de droite sont égaux. La matrice $G^{-1}Y$ est inversible, car $\mathrm{det}\thinspace K_0=-(\delta^2+1)$ n'est pas nul. Donc $X\rho(P)=\rho(Q)X$.
 4. **La famille.** D'après l'étape 3 du §3, les matrices
 ```math
 A_n=Q^{-n}\thinspace g_1\thinspace\widetilde{P^n}\thinspace ST,\qquad B_n=Q^{-n}\thinspace g_2\thinspace P^n

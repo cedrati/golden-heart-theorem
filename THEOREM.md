@@ -179,12 +179,16 @@ For every matrix <i>g</i>,
 
 <p align="center"><img src="figures/formulas/805486b1a7.svg" width="468" alt="\overline{\rho(g)}\thinspace F=F\rho(g),\qquad \overline{K_0}\thinspace F=FK_0,\qquad\text{so}\quad\overline{X}\thinspace F=FX."></p>
 
-As the lower left entry of <i>X</i> and of <i>X̄</i> is zero, this gives <i>X</i><sub>11</sub> − <i>X</i><sub>22</sub> = <i>δX</i><sub>12</sub>, which says that <i>X</i> commutes with <i>ρ</i>(<i>T</i>).
+The equality <i>X</i><sub>21</sub> = 0 is an equality of polynomials, so it stays true when <i>u</i> and <i>u</i><sup>−1</sup> are exchanged: <i>X̄</i><sub>21</sub> = 0 too. The second row of the last equality then gives <i>X̄</i><sub>22</sub> = <i>X</i><sub>11</sub> and <i>X̄</i><sub>22</sub> = <i>δX</i><sub>12</sub> + <i>X</i><sub>22</sub>. So <i>X</i><sub>11</sub> − <i>X</i><sub>22</sub> = <i>δX</i><sub>12</sub>, which says exactly that <i>X</i> commutes with <i>ρ</i>(<i>T</i>).
 3. **The germination point.** Put <i>h</i> = <i>g</i><sub>2</sub><sup>−1</sup><i>g</i><sub>1</sub> and
 
 <p align="center"><img src="figures/formulas/c384d24306.svg" width="334" alt="P=h\thinspace\tilde T\thinspace h^{-1},\qquad Q=g_1\thinspace\widetilde{(g_2^{-1}Tg_2)}\thinspace g_1^{-1}."></p>
 
-Let <i>Y</i> = <i>ρ</i>(<i>g</i><sub>1</sub>)<i>K</i><sub>0</sub> and <i>G</i> = <i>ρ</i>(<i>g</i><sub>2</sub>), so <i>X</i> = <i>Y</i> − <i>G</i>. Then <i>XG</i><sup>−1</sup><i>Y</i> = <i>YG</i><sup>−1</sup><i>X</i>, because both are <i>YG</i><sup>−1</sup><i>Y</i> − <i>Y</i>. With <i>ρ</i>(<i>g̃</i>)<i>K</i><sub>0</sub> = <i>K</i><sub>0</sub><i>ρ</i>(<i>g</i>) and <i>Xρ</i>(<i>T</i>) = <i>ρ</i>(<i>T</i>)<i>X</i>, this gives <i>Xρ</i>(<i>P</i>) = <i>ρ</i>(<i>Q</i>)<i>X</i>.
+Let <i>Y</i> = <i>ρ</i>(<i>g</i><sub>1</sub>)<i>K</i><sub>0</sub> and <i>G</i> = <i>ρ</i>(<i>g</i><sub>2</sub>), so <i>X</i> = <i>Y</i> − <i>G</i>. Then <i>XG</i><sup>−1</sup><i>Y</i> = <i>YG</i><sup>−1</sup><i>X</i>, because both are <i>YG</i><sup>−1</sup><i>Y</i> − <i>Y</i>. The rule <i>ρ</i>(<i>g̃</i>)<i>K</i><sub>0</sub> = <i>K</i><sub>0</sub><i>ρ</i>(<i>g</i>) gives <i>ρ</i>(<i>P</i>)<i>G</i><sup>−1</sup><i>Y</i> = <i>G</i><sup>−1</sup><i>Yρ</i>(<i>T</i>) and <i>ρ</i>(<i>Q</i>)<i>Y</i> = <i>YG</i><sup>−1</sup><i>ρ</i>(<i>T</i>)<i>G</i>. With <i>Xρ</i>(<i>T</i>) = <i>ρ</i>(<i>T</i>)<i>X</i>, we get
+
+<p align="center"><img src="figures/formulas/294dd1ec16.svg" width="528" alt="X\rho(P)\thinspace G^{-1}Y=XG^{-1}Y\rho(T),\qquad \rho(Q)X\thinspace G^{-1}Y=YG^{-1}X\rho(T)"></p>
+
+The two right sides are equal. The matrix <i>G</i><sup>−1</sup><i>Y</i> is invertible, because det <i>K</i><sub>0</sub> = −(<i>δ</i><sup>2</sup> + 1) is not zero. So <i>Xρ</i>(<i>P</i>) = <i>ρ</i>(<i>Q</i>)<i>X</i>.
 4. **The family.** By step 3 of §3, the matrices
 
 <p align="center"><img src="figures/formulas/31ad7679a2.svg" width="358" alt="A_n=Q^{-n}\thinspace g_1\thinspace\widetilde{P^n}\thinspace ST,\qquad B_n=Q^{-n}\thinspace g_2\thinspace P^n"></p>
