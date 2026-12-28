@@ -115,6 +115,23 @@ theorem jbar_eq (w : Word) :
   simp only [map_add, map_mul, map_sub, NoteA.bar_U, bar_V', hD]
   linear_combination h
 
+/-- `J`, `J̄` et `Σ` ne sont pas nuls dès que le dénominateur `s = (m w)₁₀` n'est pas nul (valeur en `u = 1`) :
+la matrice `Λ` est donc inversible sur le corps des fractions. -/
+theorem nonzero (w : Word) (h : (m w).1 1 0 ≠ 0) :
+    J w ≠ 0 ∧ NoteA.bar (J w) ≠ 0 ∧ Sig w ≠ 0 := by
+  have hJ : J w ≠ 0 := by
+    intro h0; have := NoteA.evL_J w; rw [h0, map_zero] at this; exact h this.symm
+  refine ⟨hJ, ?_, ?_⟩
+  · intro h0
+    have hS := jbar_eq w
+    rw [h0] at hS
+    have := congrArg evL hS
+    rw [map_zero, map_add, map_mul, map_sub, evL_u, NoteA.evL_V, ev_rep uL evL evL_u] at this
+    simp at this; exact h this.symm
+  · intro h0
+    have : evL (Sig w) = (m w).1 1 0 := by rw [Sig, ev_rep uL evL evL_u]
+    rw [h0, map_zero] at this; exact h this.symm
+
 end LambdaCriterion
 end Obstruction
 
@@ -123,3 +140,4 @@ end Obstruction
 #print axioms Obstruction.LambdaCriterion.trace_TP
 #print axioms Obstruction.LambdaCriterion.jbar_eq
 #print axioms Obstruction.LambdaCriterion.Lam_T
+#print axioms Obstruction.LambdaCriterion.nonzero

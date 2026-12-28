@@ -6,181 +6,172 @@
 
 ## 1. The setting
 
-**The representation.** Put $\delta=u-u^{-1}$ and $N_6=\delta^2+1$. Let $S,T$ be the usual generators of $\mathrm{SL}_2(\mathbb Z)$ and
-```math
-\rho(S)=\begin{pmatrix}0&-1\cr 1&0\end{pmatrix},\quad \rho(T)=\begin{pmatrix}u&1\cr 0&u^{-1}\end{pmatrix}
-```
+**The representation.** Put <i>δ</i> = <i>u</i> − <i>u</i><sup>−1</sup> and <i>N</i><sub>6</sub> = <i>δ</i><sup>2</sup> + 1. Let <i>S</i>,<i>T</i> be the usual generators of SL<sub>2</sub>(ℤ) and
+
+<p align="center"><img src="figures/formulas/8e145d88a7.svg" width="339" alt="\rho(S)=\begin{pmatrix}0&amp;-1\cr 1&amp;0\end{pmatrix},\quad \rho(T)=\begin{pmatrix}u&amp;1\cr 0&amp;u^{-1}\end{pmatrix}"></p>
+
 and the two vectors
-```math
-e_1=\begin{pmatrix}1\cr 0\end{pmatrix},\quad w=\begin{pmatrix}1\cr -\delta\end{pmatrix}
-```
-Up to normalisation, this is the reduced Burau representation of the braid group on three strands, and the $q$-deformed modular group of Morier-Genoud and Ovsienko, with $q=u^2$.
 
-**The two polynomials.** For $\gamma$ in $\mathrm{SL}_2(\mathbb Z)$:
-- $\Sigma(\gamma)$ is the lower left entry of $\rho(\gamma)$. If the first column of $\gamma$ is $(b,s)$, it is the **quantum denominator** of $b/s$, up to a power of $u$.
-- $J(\gamma)$ is the second coordinate of $\rho(\gamma)w$. If the first column of $\gamma$ is $(a,s)$, it is the **Jones polynomial** of the rational knot $s/(-a)$, up to a unit and a change of variable (Lawrence and Rosenstein, Theorem 4.2).
+<p align="center"><img src="figures/formulas/c6acab16ba.svg" width="218" alt="e_1=\begin{pmatrix}1\cr 0\end{pmatrix},\quad w=\begin{pmatrix}1\cr -\delta\end{pmatrix}"></p>
 
-**Notation.** We use $L=ST^{-1}S^{-1}$ and a matrix $K_0$:
-```math
-L=\begin{pmatrix}1&0\cr 1&1\end{pmatrix},\quad K_0=\begin{pmatrix}\delta&1\cr 1&-\delta\end{pmatrix}
-```
-For a matrix $g$, $\tilde g$ is $g$ with its two rows exchanged and its two columns exchanged. So $\tilde T=L$.
+Up to normalisation, this is the reduced Burau representation of the braid group on three strands, and the <i>q</i>-deformed modular group of Morier-Genoud and Ovsienko, with <i>q</i> = <i>u</i><sup>2</sup>.
+
+**The two polynomials.** For <i>γ</i> in SL<sub>2</sub>(ℤ):
+- Σ(<i>γ</i>) is the lower left entry of <i>ρ</i>(<i>γ</i>). If the first column of <i>γ</i> is (<i>b</i>,<i>s</i>), it is the **quantum denominator** of <i>b</i>/<i>s</i>, up to a power of <i>u</i>.
+- <i>J</i>(<i>γ</i>) is the second coordinate of <i>ρ</i>(<i>γ</i>)<i>w</i>. If the first column of <i>γ</i> is (<i>a</i>,<i>s</i>), it is the **Jones polynomial** of the rational knot <i>s</i>/(−<i>a</i>), up to a unit and a change of variable (Lawrence and Rosenstein, Theorem 4.2).
+
+**Notation.** We use <i>L</i> = <i>ST</i><sup>−1</sup><i>S</i><sup>−1</sup> and a matrix <i>K</i><sub>0</sub>:
+
+<p align="center"><img src="figures/formulas/5b2de8a8b9.svg" width="280" alt="L=\begin{pmatrix}1&amp;0\cr 1&amp;1\end{pmatrix},\quad K_0=\begin{pmatrix}\delta&amp;1\cr 1&amp;-\delta\end{pmatrix}"></p>
+
+For a matrix <i>g</i>, <i>g̃</i> is <i>g</i> with its two rows exchanged and its two columns exchanged. So <i>T̃</i> = <i>L</i>.
 
 ## 2. The theorem
 
-Fix an integer $p$. Put $R=TL^{-p}$ and
-```math
-P=L^p\thinspace T\thinspace L^{-p},\quad P'=R\thinspace T\thinspace R^{-1}
-```
-These are two copies of $T$, centred at $1/p$ and at $(p-1)/p$.
+Fix an integer <i>p</i>. Put <i>R</i> = <i>TL</i><sup>−<i>p</i></sup> and
 
-**Allowed pairs.** They are the pairs $(g,g')$ obtained from the two starting pairs
-- $(1,1)$ (first type),
-- $(L^p,\ R)$ (second type),
+<p align="center"><img src="figures/formulas/2b82f9ccfe.svg" width="272" alt="P=L^p\thinspace T\thinspace L^{-p},\quad P'=R\thinspace T\thinspace R^{-1}"></p>
+
+These are two copies of <i>T</i>, centred at 1/<i>p</i> and at (<i>p</i> − 1)/<i>p</i>.
+
+**Allowed pairs.** They are the pairs (<i>g</i>,<i>g</i>′) obtained from the two starting pairs
+- (1,1) (first type),
+- (<i>L</i><sup><i>p</i></sup>, <i>R</i>) (second type),
 
 by three moves:
-```math
-\begin{aligned}
-(g,\ g')&\to(T^{\pm1}g,\ T^{\pm1}g')\cr
-(g,\ g')&\to(P^{\pm1}g,\ P'^{\pm1}g')\cr
-(g,\ g')&\to(g\thinspace T^n,\ g'\thinspace T^n)
-\end{aligned}
-```
 
-> **Theorem.** For every allowed pair $(g,g')$, put
-> 
-> ```math
-> \begin{aligned}
-> A&=g'^{-1}\thinspace S^{-1}\cdot L^{p-1}T\cdot\tilde g\thinspace ST\cr
-> B&=g'^{-1}\thinspace S^{-1}\cdot T^{p+1}\cdot g
-> \end{aligned}
-> ```
-> 
-> Then $J(A)=u^{-1}\thinspace\Sigma(B)$. More precisely,
-> 
-> ```math
-> \rho(A)\thinspace w=\lambda\thinspace e_1+u^{-1}\thinspace\rho(B)\thinspace e_1
-> ```
-> 
-> where the remainder is $\lambda=J(L^p)$ for the first type and $\lambda=u^{-1}J(L^{-p})$ for the second.
+<p align="center"><img src="figures/formulas/2ba1c3e4b4.svg" width="225" alt="\begin{aligned} (g,\ g')&amp;\to(T^{\pm1}g,\ T^{\pm1}g')\cr (g,\ g')&amp;\to(P^{\pm1}g,\ P'^{\pm1}g')\cr (g,\ g')&amp;\to(g\thinspace T^n,\ g'\thinspace T^n) \end{aligned}"></p>
 
-**In words.** The middle blocks $L^{p-1}T$ and $T^{p+1}$ are the **heart**: they give the pattern
-```math
-[x+p-1,\ 1,\ x]\quad\longleftrightarrow\quad[x,\ x+p+1]
-```
-where $x$ is absorbed by the moves with $T$. The matrices $g$ and $g'$ are the two **flanks**. The remainder $J(L^p)$ is, up to a unit and mirror image, the Jones polynomial of the torus link $T(2,p)$. To read $A$ and $B$ as a knot and a fraction, one multiplies them by powers of $T$ so that the lower right entries lie between $0$ and $s$; this only changes both sides by the same power of $u$.
+> **Theorem.** For every allowed pair (<i>g</i>,<i>g</i>′), put
+> 
+> 
+> <p align="center"><img src="figures/formulas/3f0a5d3a3d.svg" width="244" alt="\begin{aligned} A=g'^{-1}\thinspace S^{-1}\cdot L^{p-1}T\cdot\tilde g\thinspace ST\cr B=g'^{-1}\thinspace S^{-1}\cdot T^{p+1}\cdot g \end{aligned}"></p>
+> 
+> 
+> Then <i>J</i>(<i>A</i>) = <i>u</i><sup>−1</sup> Σ(<i>B</i>). More precisely,
+> 
+> 
+> <p align="center"><img src="figures/formulas/47f1fa66be.svg" width="248" alt="\rho(A)\thinspace w=\lambda\thinspace e_1+u^{-1}\thinspace\rho(B)\thinspace e_1"></p>
+> 
+> 
+> where the remainder is <i>λ</i> = <i>J</i>(<i>L</i><sup><i>p</i></sup>) for the first type and <i>λ</i> = <i>u</i><sup>−1</sup><i>J</i>(<i>L</i><sup>−<i>p</i></sup>) for the second.
+
+**In words.** The middle blocks <i>L</i><sup><i>p</i> − 1</sup><i>T</i> and <i>T</i><sup><i>p</i> + 1</sup> are the **heart**: they give the pattern
+
+<p align="center"><img src="figures/formulas/a1bd9fc0b4.svg" width="346" alt="[x+p-1,\ 1,\ x]\quad\longleftrightarrow\quad[x,\ x+p+1]"></p>
+
+where <i>x</i> is absorbed by the moves with <i>T</i>. The matrices <i>g</i> and <i>g</i>′ are the two **flanks**. The remainder <i>J</i>(<i>L</i><sup><i>p</i></sup>) is, up to a unit and mirror image, the Jones polynomial of the torus link <i>T</i>(2,<i>p</i>). To read <i>A</i> and <i>B</i> as a knot and a fraction, one multiplies them by powers of <i>T</i> so that the lower right entries lie between 0 and <i>s</i>; this only changes both sides by the same power of <i>u</i>.
 
 ## 3. The proof
 
-**Step 1. A twist.** For every $g$, $\rho(\tilde g)K_0=K_0\thinspace\rho(g)$. It is enough to check it on $S$ and $T$. Also $\rho(ST)w=u^{-1}K_0e_1$.
+**Step 1. A twist.** For every <i>g</i>, <i>ρ</i>(<i>g̃</i>)<i>K</i><sub>0</sub> = <i>K</i><sub>0</sub> <i>ρ</i>(<i>g</i>). It is enough to check it on <i>S</i> and <i>T</i>. Also <i>ρ</i>(<i>ST</i>)<i>w</i> = <i>u</i><sup>−1</sup><i>K</i><sub>0</sub><i>e</i><sub>1</sub>.
 
-**Step 2. The matrix $\Lambda$.** Put $X=u^p$ and
-```math
-\Lambda=\rho(S)^{-1}\bigl(\rho(L^{p-1}T)K_0-\rho(T^{p+1})\bigr).
-```
+**Step 2. The matrix Λ.** Put <i>X</i> = <i>u</i><sup><i>p</i></sup> and
+
+<p align="center"><img src="figures/formulas/2b7e6b34c7.svg" width="323" alt="\Lambda=\rho(S)^{-1}\bigl(\rho(L^{p-1}T)K_0-\rho(T^{p+1})\bigr)."></p>
+
 A direct computation gives an upper triangular matrix:
-```math
-\Lambda=\begin{pmatrix}u\thinspace\alpha&\kappa\cr 0&u^{-1}\beta\end{pmatrix}
-```
-with
-```math
-\begin{aligned}
-\alpha&=\frac{X-N_6X^{-1}}{\delta}\cr
-\beta&=\frac{N_6X-X^{-1}}{\delta}\cr
-\kappa&=\frac{Xu^{-2}-X^{-1}u^{2}}{\delta}
-\end{aligned}
-```
-At $u=1$, it becomes
-```math
-\Lambda=\begin{pmatrix}p&p-2\cr 0&p\end{pmatrix},\quad z\mapsto z+\frac{p-2}{p}
-```
 
-**Step 3. Assembly.** For **all** $g$ and $g'$, steps 1 and 2 give
-```math
-\rho(A)w-u^{-1}\rho(B)e_1=u^{-1}\rho(g')^{-1}\thinspace\Lambda\thinspace\rho(g)e_1.
-```
-So the theorem holds as soon as $\Lambda\rho(g)e_1=c\thinspace\rho(g')e_1$ for some scalar $c$, and then $\lambda=u^{-1}c$.
+<p align="center"><img src="figures/formulas/78ca639c4f.svg" width="174" alt="\Lambda=\begin{pmatrix}u\thinspace\alpha&amp;\kappa\cr 0&amp;u^{-1}\beta\end{pmatrix}"></p>
+
+with
+
+<p align="center"><img src="figures/formulas/568d3c298e.svg" width="191" alt="\begin{aligned} \alpha=\frac{X-N_6X^{-1}}{\delta}\cr \beta=\frac{N_6X-X^{-1}}{\delta}\cr \kappa=\frac{Xu^{-2}-X^{-1}u^{2}}{\delta} \end{aligned}"></p>
+
+At <i>u</i> = 1, it becomes a translation (for <i>p</i> ≠ 0):
+
+<p align="center"><img src="figures/formulas/91965d5b37.svg" width="304" alt="\Lambda=\begin{pmatrix}p&amp;p-2\cr 0&amp;p\end{pmatrix},\quad z\mapsto z+\frac{p-2}{p}"></p>
+
+**Step 3. Assembly.** For **all** <i>g</i> and <i>g</i>′, steps 1 and 2 give
+
+<p align="center"><img src="figures/formulas/eda6d1200d.svg" width="366" alt="\rho(A)w-u^{-1}\rho(B)e_1=u^{-1}\rho(g')^{-1}\thinspace\Lambda\thinspace\rho(g)e_1."></p>
+
+So the theorem holds as soon as Λ<i>ρ</i>(<i>g</i>)<i>e</i><sub>1</sub> = <i>c</i> <i>ρ</i>(<i>g</i>′)<i>e</i><sub>1</sub> for some scalar <i>c</i>, and then <i>λ</i> = <i>u</i><sup>−1</sup><i>c</i>.
 
 **Step 4. The allowed pairs satisfy this condition.**
-- *Start.* $\Lambda e_1$ is a multiple of $e_1$, and $\Lambda\rho(L^p)e_1$ is a multiple of $\rho(R)e_1$.
-- *Moves.* $\Lambda\rho(T)=\rho(T)\Lambda$ and $\Lambda\rho(P)=\rho(P')\Lambda$. So the condition is kept when $g$ and $g'$ are multiplied on the left by $T$ and $T$, or by $P$ and $P'$. Multiplying on the right by $T^n$ only multiplies $\rho(g)e_1$ and $\rho(g')e_1$ by the same power of $u$. ∎
+- *Start.* Λ<i>e</i><sub>1</sub> is a multiple of <i>e</i><sub>1</sub>, and Λ<i>ρ</i>(<i>L</i><sup><i>p</i></sup>)<i>e</i><sub>1</sub> is a multiple of <i>ρ</i>(<i>R</i>)<i>e</i><sub>1</sub>.
+- *Moves.* Λ<i>ρ</i>(<i>T</i>) = <i>ρ</i>(<i>T</i>)Λ and Λ<i>ρ</i>(<i>P</i>) = <i>ρ</i>(<i>P</i>′)Λ. So the condition is kept when <i>g</i> and <i>g</i>′ are multiplied on the left by <i>T</i> and <i>T</i>, or by <i>P</i> and <i>P</i>′. Multiplying on the right by <i>T</i><sup><i>n</i></sup> only multiplies <i>ρ</i>(<i>g</i>)<i>e</i><sub>1</sub> and <i>ρ</i>(<i>g</i>′)<i>e</i><sub>1</sub> by the same power of <i>u</i>. ∎
 
-**What $\Lambda$ is.** An **intertwiner**: the representation $\rho$, restricted to the group generated by $T$ and $P$, and restricted to the group generated by $T$ and $P'$, are the same up to the change of basis $\Lambda$. The two groups are deduced from each other by a translation of $(p-2)/p$, which is not in $\mathrm{SL}_2(\mathbb Z)$ for $p\ge3$.
+**What Λ is.** An **intertwiner**: the representation <i>ρ</i>, restricted to the group generated by <i>T</i> and <i>P</i>, and restricted to the group generated by <i>T</i> and <i>P</i>′, are the same up to the change of basis Λ. The two groups are deduced from each other by a translation of (<i>p</i> − 2)/<i>p</i>, which is not in SL<sub>2</sub>(ℤ) for <i>p</i> ≥ 3.
 
-## 4. The golden case, $p=1$
+## 4. The golden case, p = 1
 
-For $p=1$, $\Lambda=\rho(T^{-1})$. So $(g,T^{-1}g)$ is allowed for **every** $g$, and the remainder is a power of $u$: the trivial knot.
+For <i>p</i> = 1, Λ = <i>ρ</i>(<i>T</i><sup>−1</sup>). So the pair (<i>g</i>,<i>T</i><sup>−1</sup><i>g</i>) satisfies the condition of step 3 for **every** <i>g</i>, not only for the allowed pairs of §2, and the remainder is a power of <i>u</i>: the trivial knot.
 
-> **Theorem (golden case).** Let $a(a+1)-bs=1$. There is a $g$ such that, with $p=1$ and $g'=T^{-1}g$, we have
+> **Theorem (golden case).** Let <i>a</i>(<i>a</i> + 1) − <i>bs</i> = 1. There is a <i>g</i> such that, with <i>p</i> = 1 and <i>g</i>′ = <i>T</i><sup>−1</sup><i>g</i>, we have
 > 
-> ```math
-> A\thinspace T^{-1}=\begin{pmatrix}a&b\cr s&a+1\end{pmatrix}
-> ```
+> 
+> <p align="center"><img src="figures/formulas/ee3b855fc8.svg" width="197" alt="A\thinspace T^{-1}=\begin{pmatrix}a&amp;b\cr s&amp;a+1\end{pmatrix}"></p>
+> 
 
-The condition $a(a+1)\equiv1 \pmod s$ is the equation of $1/\varphi$, the inverse of the golden ratio. So the [golden theorem](https://github.com/cedrati/jones-rational-coincidences/blob/main/golden/README.md) is the case $p=1$, with nothing left out.
+Moreover, the first column of <i>B</i> is (<i>a</i> − 1,<i>s</i>): the fraction is (<i>a</i> − 1)/<i>s</i>.
 
-*Proof.* In terms of the reflection $\bar g$ (conjugation by $`\mathrm{diag}(1,-1)`$), $\tilde g=S\bar gS^{-1}$. This gives $AT^{-1}=g^{-1}(TS^{-1}TS)\bar g$. The matrix $TS^{-1}TS$ is $kU\bar k^{-1}$ with $U=ST$ and $k=T^{-1}S$, so $AT^{-1}=hU\bar h^{-1}$ with $h=g^{-1}k$. Every matrix as in the statement, of determinant 1, has this form: this is a classical fact (class number one for $\mathbb Z[\varphi]$, with a unit of norm $-1$), proved in Lean by a Euclidean descent. ∎
+The condition <i>a</i>(<i>a</i> + 1) ≡ 1 (mod <i>s</i>) is the equation of 1/<i>φ</i>, the inverse of the golden ratio. So the [golden theorem](https://github.com/cedrati/jones-rational-coincidences/blob/main/golden/README.md) is the case <i>p</i> = 1, with nothing left out.
+
+*Proof.* In terms of the reflection <i>ḡ</i> (conjugation by diag(1,−1)), <i>g̃</i> = <i>SḡS</i><sup>−1</sup>. This gives <i>AT</i><sup>−1</sup> = <i>g</i><sup>−1</sup>(<i>TS</i><sup>−1</sup><i>TS</i>)<i>ḡ</i>. The matrix <i>TS</i><sup>−1</sup><i>TS</i> is <i>kUk̄</i><sup>−1</sup> with <i>U</i> = <i>ST</i> and <i>k</i> = <i>T</i><sup>−1</sup><i>S</i>, so <i>AT</i><sup>−1</sup> = <i>hUh̄</i><sup>−1</sup> with <i>h</i> = <i>g</i><sup>−1</sup><i>k</i>. Every matrix as in the statement, of determinant 1, has this form: this is a classical fact (class number one for ℤ[<i>φ</i>], with a unit of norm −1), proved in Lean by a Euclidean descent. ∎
 
 ## 5. The rule on continued fractions
 
-We first found the allowed flanks in a table. For $p\ge3$, both flanks have the numerator $N=pM$. The right flank is $N/(M+e)$. The left one, read in the opposite direction, is $N/l$ with $N-l=M-e$.
+We first found the allowed flanks in a table. For <i>p</i> ≥ 3, both flanks have the numerator <i>N</i> = <i>pM</i>. The right flank is <i>N</i>/(<i>M</i> + <i>e</i>). The left one, read in the opposite direction, is <i>N</i>/<i>l</i> with <i>N</i> − <i>l</i> = <i>M</i> − <i>e</i>. Both fractions must be reduced.
 
-> **Rule.** The coincidence holds, for every $x$, exactly when $M/e$ is in the orbit of $1/0$ under the group $G_p$ generated by $S$ and $T^p$; that is, when $M/e$ has a signed continued fraction whose entries are all multiples of $p$.
+> **Rule.** The coincidence holds, for every <i>x</i>, exactly when <i>M</i>/<i>e</i> is in the orbit of 1/0 under the group <i>G</i><sub><i>p</i></sub> generated by <i>S</i> and <i>T</i><sup><i>p</i></sup>; that is, when <i>M</i>/<i>e</i> has a signed continued fraction whose entries are all multiples of <i>p</i>.
 
-- **It is the same condition as in §2** (**proved** on paper). The change of coordinate $z\mapsto pz-1$ sends $T$ to $T^p$ and $P$ to $L^{-p}$. The group generated by $T^p$ and $L^p$ has index 2 in $G_p$, and $S$ exchanges the two generators, up to sign. So the two orbits of §2, those of $\infty$ and of $1/p$, together form the orbit of $\infty$ under $G_p$. The relation between the two flanks, $l=M+e+(p-2)M$, is the action of $\Lambda$ at $u=1$.
-- **The reading of the flanks as $g$ and $g'$** is **computed**, not written as a proof. For $3\le p\le7$, the rule was tested on 27,737 pairs of flanks: 855 coincidences, 26,882 failures, no exception (three values of $x$, modulo a large prime). On a sample, 700 equalities were checked exactly.
-- **That there are no other flanks** is **conjectured**. Computed for all denominators up to 3,000, for $3\le p\le12$.
+- **It is the same condition as in §2** (**proved** on paper). The change of coordinate <i>z</i> ↦ <i>pz</i> − 1 sends <i>T</i> to <i>T</i><sup><i>p</i></sup> and <i>P</i> to <i>L</i><sup>−<i>p</i></sup>. The group generated by <i>T</i><sup><i>p</i></sup> and <i>L</i><sup><i>p</i></sup> has index 2 in <i>G</i><sub><i>p</i></sub>, up to sign, and <i>S</i> exchanges the two generators, up to sign. So the two orbits of §2, those of ∞ and of 1/<i>p</i>, together form the orbit of ∞ under <i>G</i><sub><i>p</i></sub>. The relation between the two flanks, <i>l</i> = <i>M</i> + <i>e</i> + (<i>p</i> − 2)<i>M</i>, is the action of Λ at <i>u</i> = 1.
+- **The reading of the flanks as <i>g</i> and <i>g</i>′** is **computed**, not written as a proof. For 3 ≤ <i>p</i> ≤ 7, the rule was tested on 27,737 pairs of flanks: 855 coincidences, 26,882 failures, no exception (three values of <i>x</i>, modulo a large prime). On a sample, 700 equalities were checked exactly.
+- **That there are no other flanks** is **conjectured**. Computed for all denominators up to 3,000, for 3 ≤ <i>p</i> ≤ 12.
 
 ## 6. When does such a matrix exist?
 
-Let $c=g\cdot\infty$ and $c'=g'\cdot\infty$ be two fractions, and $P_c=gTg^{-1}$. Write $\Sigma(c)$ and $J(c)$ for the two polynomials of $g$, and $\bar J$ for $J$ with $u$ and $u^{-1}$ exchanged (the mirror image).
+Let <i>c</i> = <i>g</i>·∞ and <i>c</i>′ = <i>g</i>′·∞ be two fractions, and <i>P</i><sub><i>c</i></sub> = <i>gTg</i><sup>−1</sup>. Write Σ(<i>c</i>) and <i>J</i>(<i>c</i>) for the two polynomials of <i>g</i>, and <i>J̄</i> for <i>J</i> with <i>u</i> and <i>u</i><sup>−1</sup> exchanged (the mirror image).
 
-> **Criterion.** There is an invertible matrix that commutes with $\rho(T)$ and carries $\rho(P_c)$ to $\rho(P_{c'})$ if and only if
+> **Criterion.** There is an invertible matrix that commutes with <i>ρ</i>(<i>T</i>) and carries <i>ρ</i>(<i>P</i><sub><i>c</i></sub>) to <i>ρ</i>(<i>P</i><sub><i>c</i>′</sub>) if and only if
 > 
-> ```math
-> J(c)\thinspace\bar J(c)=J(c')\thinspace\bar J(c')
-> ```
 > 
-> In the basis $(e_1,w)$ of eigenvectors of $\rho(T)$, it is then
+> <p align="center"><img src="figures/formulas/0c4377db20.svg" width="203" alt="J(c)\thinspace\bar J(c)=J(c')\thinspace\bar J(c')"></p>
 > 
-> ```math
-> \Lambda=\begin{pmatrix}\bar J(c')\thinspace\Sigma(c)&0\cr 0&\bar J(c)\thinspace\Sigma(c')\end{pmatrix}
-> ```
+> 
+> In the basis (<i>e</i><sub>1</sub>,<i>w</i>) of eigenvectors of <i>ρ</i>(<i>T</i>), it is then, up to a scalar factor,
+> 
+> 
+> <p align="center"><img src="figures/formulas/ca18f43cad.svg" width="267" alt="\Lambda=\begin{pmatrix}\bar J(c')\thinspace\Sigma(c)&amp;0\cr 0&amp;\bar J(c)\thinspace\Sigma(c')\end{pmatrix}"></p>
+> 
 
-*Proof.* A matrix commutes with $\rho(T)$ exactly when it is diagonal in this basis. The trace of $\rho(T)\rho(P_c)$ is $2-J(c)\bar J(c)$, which proves that the condition is necessary. For the matrix above, $\Lambda\rho(P_c)-\rho(P_{c'})\Lambda$ is $J(c)\bar J(c)-J(c')\bar J(c')$ times a matrix of rank one, which proves that it is sufficient. It is invertible because $J$, $\bar J$ and $\Sigma$ are not zero: at $u=1$, they are $\pm$ the denominator. ∎
+*Proof.* A matrix commutes with <i>ρ</i>(<i>T</i>) exactly when it is diagonal in this basis. The trace of <i>ρ</i>(<i>T</i>)<i>ρ</i>(<i>P</i><sub><i>c</i></sub>) is 2 − <i>J</i>(<i>c</i>)<i>J̄</i>(<i>c</i>), which proves that the condition is necessary. For the matrix above, Λ<i>ρ</i>(<i>P</i><sub><i>c</i></sub>) − <i>ρ</i>(<i>P</i><sub><i>c</i>′</sub>)Λ is <i>J</i>(<i>c</i>)<i>J̄</i>(<i>c</i>) − <i>J</i>(<i>c</i>′)<i>J̄</i>(<i>c</i>′) times a matrix of rank one, which proves that it is sufficient. It is invertible, over the rational functions of <i>u</i>, because <i>J</i>, <i>J̄</i> and Σ are not zero: at <i>u</i> = 1, they are the denominator, up to sign. ∎
 
-**This criterion is close to known results.** For two-bridge knots, $J\bar J$ determines the $Q$ polynomial, and conversely (Kanenobu, 1989); so the condition says "same $Q$ polynomial". See [PRIOR-WORK.md](PRIOR-WORK.md).
+**This criterion is close to known results.** For two-bridge knots, <i>JJ̄</i> determines the <i>Q</i> polynomial, and conversely (Kanenobu, 1989); so the condition says "same <i>Q</i> polynomial". See [PRIOR-WORK.md](PRIOR-WORK.md).
 
-**A matrix is not enough.** To get coincidences, one also needs a starting point, like the heart of §2. The existence of $\Lambda$ alone gives none.
+**A matrix is not enough.** To get coincidences, one also needs a starting point, like the heart of §2. The existence of Λ alone gives none.
 
 ## 7. A necessary condition for every coincidence
 
-> **Theorem.** Let $s\ne0$. If $J(\gamma)=\pm u^k\thinspace\Sigma(\gamma')$, where the first columns of $\gamma$ and $\gamma'$ are $(a,s)$ and $(b,s)$, then $s$ divides $(a-b)ab+a+b$. In other words,
+> **Theorem.** Let <i>s</i> ≠ 0. If <i>J</i>(<i>γ</i>) = ±<i>u</i><sup><i>k</i></sup> Σ(<i>γ</i>′), where the first columns of <i>γ</i> and <i>γ</i>′ are (<i>a</i>,<i>s</i>) and (<i>b</i>,<i>s</i>), then <i>s</i> divides (<i>a</i> − <i>b</i>)<i>ab</i> + <i>a</i> + <i>b</i>. In other words,
 > 
-> ```math
-> a+a^\ast\equiv b-b^\ast \pmod s
-> ```
 > 
-> where the star is the inverse modulo $s$.
+> <p align="center"><img src="figures/formulas/369f9c6c1a.svg" width="233" alt="a+a^\ast\equiv b-b^\ast \pmod s"></p>
+> 
+> 
+> where the star is the inverse modulo <i>s</i>.
 
-The left side is the trace of $\gamma$. Each polynomial carries such a number in its slope at $u=1$. The same argument gives $a+a^\ast\equiv c+c^\ast$ for two knots, and $b-b^\ast\equiv d-d^\ast$ for two fractions. It is not sufficient.
+The left side is the trace of <i>γ</i>. Each polynomial carries such a number in its slope at <i>u</i> = 1. The same argument gives <i>a</i> + <i>a</i><sup>∗</sup> ≡ <i>c</i> + <i>c</i><sup>∗</sup> for two knots, and <i>b</i> − <i>b</i><sup>∗</sup> ≡ <i>d</i> − <i>d</i><sup>∗</sup> for two fractions. It is not sufficient.
 
 ## 8. Other hearts, and open questions
 
-**The general heart** (**checked by Lean**, `seed_laurent`). Steps 3 and 4 work for any two middle blocks. So each pair of blocks gives its own matrix $\Lambda$, and its own families when this matrix is an intertwiner.
+**The general heart** (**checked by Lean**, `seed_laurent`). Steps 3 and 4 work for any two middle blocks. So each pair of blocks gives its own matrix Λ, and its own families when this matrix is an intertwiner.
 
-**A second heart, with the same $\Lambda$** (**checked by Lean**, `six_laurent`). Another pair of blocks gives exactly $(u^2+u^{-2})\Lambda$, where $\Lambda$ is the matrix of $p=3$. So it has the same allowed pairs, and its remainder is multiplied by $u^2+u^{-2}$, the polynomial of the Hopf link.
+**A second heart, with the same Λ** (**checked by Lean**, `six_laurent`). Another pair of blocks gives exactly (<i>u</i><sup>2</sup> + <i>u</i><sup>−2</sup>)Λ, where Λ is the matrix of <i>p</i> = 3. So it has the same allowed pairs, and its remainder is multiplied by <i>u</i><sup>2</sup> + <i>u</i><sup>−2</sup>, the polynomial of the Hopf link.
 
-**Three other hearts are known** (the first is the one above; the two others are **computed** only). They cover the 89 coincidences, out of 605, that the theorem does not explain in our search below 30,000:
+**Three other hearts are known** (the first is the one above; the two others are **computed** only). Below 30,000, for <i>a</i> − <i>b</i> = <i>p</i> between 3 and 9, there are 741 coincidences. The theorem gives 516 of them, and these hearts give 89 more:
 
 | Step, up to a whole number | Number of cases | Remainder |
 | --- | --- | --- |
-| 1/3, the second heart | 71 | the product of the polynomials of $T(2,2)$ and $T(2,3)$ |
+| 1/3, the second heart | 71 | the product of the polynomials of <i>T</i>(2,2) and <i>T</i>(2,3) |
 | 2/3 | 10 | not a torus link |
 | 1/2 | 8 | not a torus link |
 
+**The 136 others are not explained.** They have <i>p</i> = 7 (97 cases), 8 (16) or 9 (23), and their remainder is not a torus link. An example: the knot 89/(−27) and the fraction 20/89.
+
 **Open.**
 1. Are there other flanks for the heart of §2? We conjecture that there are none.
-2. Does every coincidence between a Jones polynomial and a quantum denominator come from a heart and an intertwiner? Below 3,000, there are 767 classes. All 518 with a torus remainder are explained. Among the 249 others, at least 115 belong to similar infinite families; the computation is in progress.
-3. Which pairs of fractions have a starting point, and not only a matrix $\Lambda$?
+2. Does every coincidence between a Jones polynomial and a quantum denominator come from a heart and an intertwiner? Below 3,000, there are 767 classes. All 518 with a torus remainder are explained. Among the 249 others, 189 belong to a class with a starting point of its own, whose matrix is an intertwiner and gives an infinite family (**computed**). For the 60 others, we found no intertwiner, in a bounded search.
+3. Which pairs of fractions have a starting point, and not only a matrix Λ?
 4. Is there a topological reason, on the knots themselves?

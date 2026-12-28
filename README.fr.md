@@ -1,15 +1,13 @@
 <p align="center"><img src="figures/banner.svg" alt="Un dessin au crayon en noir et blanc : un cœur rempli de points placés à l'angle d'or, traversé par une tresse" width="100%"></p>
 
-<p align="center"><b><a href="THEOREM.fr.md">Le théorème</a></b> · <b><a href="lean/README.md">Lean</a></b> · <b><a href="PRIOR-WORK.md">Travaux antérieurs</a></b> · <b><a href="research/README.md">Notes</a></b> · <b><a href="README.md">English</a></b></p>
+<p align="center"><b><a href="THEOREM.fr.md">Le théorème</a></b> (<a href="THEOREM.fr.pdf">PDF</a>) · <b><a href="lean/README.md">Lean</a></b> · <b><a href="PRIOR-WORK.md">Travaux antérieurs</a></b> · <b><a href="research/README.md">Notes</a></b> · <b><a href="README.md">English</a></b></p>
 
 # Le théorème du cœur d'or
 
 *Translations fractionnaires quantiques, et coïncidences entre polynômes de Jones et fractions quantiques.*
 Olivier Cedrati et Claude (Anthropic), décembre 2026.
 
-```math
-J(A)=u^{-1}\,\Sigma(B)
-```
+<p align="center"><img src="figures/formulas/9a3d152f23.svg" width="164" alt="J(A)=u^{-1}\,\Sigma(B)"></p>
 
 **En une phrase.** Un nœud rationnel a un polynôme (Jones), une fraction en a un autre (son dénominateur quantique). Un seul théorème, vérifié par Lean, construit des familles infinies où les deux sont le même, et le nombre d'or en est le cas le plus simple.
 
@@ -18,56 +16,56 @@ J(A)=u^{-1}\,\Sigma(B)
 | | |
 | --- | --- |
 | **Le théorème** | [Énoncé et preuve](THEOREM.fr.md), [**vérifié par Lean**](lean/README.md) |
-| **Le cas doré** | Pour $p=1$, le théorème donne **toutes** les coïncidences dorées, et Lean le vérifie |
-| **L'objet clé** | Une matrice $\Lambda$ qui agit comme un pas de $(p-2)/p$, là où le groupe n'a que des pas entiers |
+| **Le cas doré** | Pour <i>p</i> = 1, le théorème donne **toutes** les coïncidences dorées, et Lean le vérifie |
+| **L'objet clé** | Une matrice Λ qui agit comme un pas de (<i>p</i> − 2)/<i>p</i>, là où le groupe n'a que des pas entiers |
 | **Relectures** | Par des IA seulement. **Aucun humain ne l'a encore relu** |
 | **Nouveauté** | Le critère du §4 ci-dessous est proche de résultats connus (Kanenobu, 1989). Nous n'avons pas trouvé le théorème principal dans une [recherche limitée](PRIOR-WORK.md). Cela ne prouve pas qu'il est nouveau |
 | **Pas vérifié par Lean** | Que notre expression matricielle est le polynôme de Jones : c'est un théorème de Lawrence et Rosenstein, que nous citons |
 
 ## 1. Le cœur
 
-On écrit un nœud et une fraction en fractions continues. Dans beaucoup de coïncidences, le même **cœur** apparaît, avec un nombre libre $x$ :
+On écrit un nœud et une fraction en fractions continues. Dans beaucoup de coïncidences, le même **cœur** apparaît, avec un nombre libre <i>x</i> :
 
-- côté nœud : $[\ldots,\ x+p-1,\ 1,\ x,\ \ldots]$
-- côté fraction : $[\ldots,\ x,\ x+p+1,\ \ldots]$
+- côté nœud : […, <i>x</i> + <i>p</i> − 1, 1, <i>x</i>, …]
+- côté fraction : […, <i>x</i>, <i>x</i> + <i>p</i> + 1, …]
 
-Autour de lui, il y a deux **bords**, les mêmes des deux côtés. Le cœur ne change jamais. La question est : **quels bords sont permis ?** Le théorème donne une réponse infinie : une paire de bords marche dès qu'une matrice $\Lambda$ envoie l'un sur l'autre.
+Autour de lui, il y a deux **bords**, les mêmes des deux côtés. Le cœur ne change jamais. La question est : **quels bords sont permis ?** Le théorème donne une réponse infinie : une paire de bords marche dès qu'une matrice Λ envoie l'un sur l'autre.
 
-**Exemple, $p=3$, $x=1$.** $[2,1,\mathbf{3,1,1},3]=89/32$ et $[2,1,\mathbf{1,5},3]=89/35$. Les coefficients sont $1,3,6,9,12,14,14,12,9,5,3,1$ des deux côtés.
+**Exemple, <i>p</i> = 3, <i>x</i> = 1.** [2,1,<b>3,1,1</b>,3] = 89/32 et [2,1,<b>1,5</b>,3] = 89/35. Les coefficients sont 1,3,6,9,12,14,14,12,9,5,3,1 des deux côtés.
 
 ## 2. Pourquoi : un pas que le groupe ne possède pas
 
 <p align="center"><img src="figures/shift_fr.svg" alt="En haut : la matrice T avance par pas entiers, de 0 à 1 puis 2. En bas : la matrice Lambda, pour p = 3, envoie 1/3 sur 2/3 et 4/3 sur 5/3." width="860"></p>
 
-Le groupe modulaire déplace la droite par pas entiers, $z\mapsto z+1$. La matrice $\Lambda$ est une version quantique de $z\mapsto z+\frac{p-2}{p}$, qui n'est pas dans le groupe quand $p\ge3$. Elle ne respecte pas tout le groupe, seulement une partie : elle transporte un sous-groupe sur un autre. Chaque élément de ce sous-groupe donne alors une coïncidence.
+Le groupe modulaire déplace la droite par pas entiers, <i>z</i> ↦ <i>z</i> + 1. La matrice Λ est une version quantique de <i>z</i> ↦ <i>z</i> + (<i>p</i> − 2)/<i>p</i>, qui n'est pas dans le groupe quand <i>p</i> ≥ 3. Elle ne respecte pas tout le groupe, seulement une partie : elle transporte un sous-groupe sur un autre. Chaque élément de ce sous-groupe donne alors une coïncidence.
 
 ## 3. Comment se construisent les bons bords
 
-<p align="center"><img src="figures/flanks_fr.svg" alt="Un arbre pour p = 3. Il part de 1/0 et n'utilise que des multiples de 3 : 3/1, 6/1, 9/1, puis 8/3 = 3 - 1/3 et 10/3 = 3 + 1/3. Les numérateurs des bords sont 3, 9, 18, 27, 24, 30. La fraction 5/1 est interdite." width="860"></p>
+<p align="center"><img src="figures/flanks_fr.svg" alt="Un arbre pour p = 3. Il part de 1/0 et n'utilise que des multiples de 3 : 3/1, 6/1, 9/1, puis 8/3 = 3 - 1/3 et 10/3 = 3 + 1/3. Les numérateurs des bords sont 3, 9, 18, 27, 24, 30. La fraction 5/3 est interdite." width="860"></p>
 
-Les deux bords ont le même numérateur $pM$. Le dénominateur vaut $M+e$ à droite et $M-e$ à gauche, lu dans l'autre sens. Les bords sont permis quand $M/e$ se construit **uniquement avec des multiples de $p$**, en fraction continue signée. Nous avons d'abord trouvé cette règle dans une table d'exemples ; c'est la même condition que celle donnée par $\Lambda$ ([détails et statut](THEOREM.fr.md#5-la-règle-sur-les-fractions-continues)).
+Les deux bords ont le même numérateur <i>pM</i>. Le dénominateur vaut <i>M</i> + <i>e</i> à droite. À gauche, lu dans l'autre sens, il vaut <i>pM</i> − (<i>M</i> − <i>e</i>) : le même nombre <i>e</i>, avec le signe opposé. Les bords sont permis quand <i>M</i>/<i>e</i> se construit **uniquement avec des multiples de <i>p</i>**, en fraction continue signée. Nous avons d'abord trouvé cette règle dans une table d'exemples ; c'est la même condition que celle donnée par Λ ([détails et statut](THEOREM.fr.md#5-la-règle-sur-les-fractions-continues)).
 
 ## 4. La place du nombre d'or
 
 <p align="center"><img src="figures/map_fr.svg" alt="Trois cases. p = 1 : pas entier, nœud trivial, le nombre d'or. p = 2 : pas nul, entrelacs de Hopf. p au moins 3 : pas fractionnaire, entrelacs torique T(2,p), familles F1 à F9 et au-delà." width="860"></p>
 
-Pour $p=1$, le pas vaut $-1$, un nombre entier, et $\Lambda$ est simplement la matrice $T^{-1}$. Le théorème donne alors le [théorème doré](https://github.com/cedrati/jones-rational-coincidences/blob/main/golden/README.fr.md) : les coïncidences où $a^2+a\equiv1 \pmod s$, l'équation du nombre d'or. **Il les donne toutes.**
+Pour <i>p</i> = 1, le pas vaut −1, un nombre entier, et Λ est simplement la matrice <i>T</i><sup>−1</sup>. Le théorème donne alors le [théorème doré](https://github.com/cedrati/jones-rational-coincidences/blob/main/golden/README.fr.md) : les coïncidences où <i>a</i><sup>2</sup> + <i>a</i> ≡ 1 (mod <i>s</i>), l'équation du nombre d'or. **Il les donne toutes.**
 
-**Quand une telle matrice existe-t-elle ?** Pour deux fractions $c$ et $c'$ de même dénominateur, une matrice comme $\Lambda$ existe exactement quand $J\bar J$ est le même pour les deux nœuds, où $\bar J$ est le polynôme de l'image miroir. Les jumeaux de Jones, comme la [paire 943](https://github.com/cedrati/jones-rational-coincidences), vérifient cette condition : leur matrice agit comme un pas de $23/943=1/41$.
+**Quand une telle matrice existe-t-elle ?** Pour deux fractions <i>c</i> et <i>c</i>′ de même dénominateur, une matrice comme Λ existe exactement quand <i>JJ̄</i> est le même pour les deux nœuds, où <i>J̄</i> est le polynôme de l'image miroir. Les jumeaux de Jones, comme la [paire 943](https://github.com/cedrati/jones-rational-coincidences), vérifient cette condition : leur matrice agit comme un pas de 23/943 = 1/41.
 
 ## 5. Ce qui est prouvé, et ce qui ne l'est pas
 
 | Énoncé | Statut |
 | --- | --- |
-| Le théorème du cœur, pour tout entier $p$ et toute paire de bords construite depuis les deux points de départ | **Vérifié par Lean** |
-| Le reste est le polynôme de Jones de l'entrelacs torique $T(2,p)$, à une unité et au miroir près | La formule est **vérifiée par Lean** ; y lire un entrelacs torique est classique |
-| $p=1$ donne toutes les coïncidences dorées | **Vérifié par Lean** |
-| Une matrice $\Lambda$ existe si et seulement si $J\bar J$ est le même | **Vérifié par Lean** |
-| Si le polynôme de Jones de $s/(-a)$ est le dénominateur quantique de $b/s$, à une unité près, alors $a+a^\ast\equiv b-b^\ast \pmod s$ | **Vérifié par Lean** |
-| La règle des multiples de $p$ | Équivalence des deux groupes **prouvée** sur papier ; lecture des bords **calculée**, aucune exception sur 27 737 paires |
+| Le théorème du cœur, pour tout entier <i>p</i> et toute paire de bords construite depuis les deux points de départ | **Vérifié par Lean** |
+| Le reste est le polynôme de Jones de l'entrelacs torique <i>T</i>(2,<i>p</i>), à une unité et au miroir près | La formule est **vérifiée par Lean** ; y lire un entrelacs torique est classique |
+| <i>p</i> = 1 donne toutes les coïncidences dorées | **Vérifié par Lean** |
+| Une matrice comme Λ existe si et seulement si <i>JJ̄</i> est le même | **Vérifié par Lean** |
+| Si le polynôme de Jones de <i>s</i>/(−<i>a</i>) est le dénominateur quantique de <i>b</i>/<i>s</i>, à une unité près, alors <i>a</i> + <i>a</i><sup>∗</sup> ≡ <i>b</i> − <i>b</i><sup>∗</sup> (mod <i>s</i>) | **Vérifié par Lean** |
+| La règle des multiples de <i>p</i> | Équivalence des deux groupes **prouvée** sur papier ; lecture des bords **calculée**, aucune exception sur 27 737 paires |
 | Il n'y a pas d'autres bords pour ce cœur | **Conjecturé** ; calculé jusqu'au dénominateur 3 000 |
-| Coïncidences avec $s$ sous 30 000 et $3\le p\le9$, dans notre recherche : 516 sur 605 viennent du théorème, et 71 de plus d'un second cœur qui utilise la même $\Lambda$ | **Calculé** ; les deux constructions sont **vérifiées par Lean**. Les 18 autres ont d'autres cœurs |
-| En dessous de 3 000 : les 518 classes à reste torique sont toutes expliquées ; au moins 115 des 249 autres appartiennent à des familles infinies semblables | **Calculé**, encore en cours |
+| Coïncidences avec <i>s</i> sous 30 000 et <i>a</i> − <i>b</i> = <i>p</i> entre 3 et 9 : il y en a 741. Le théorème en donne 516, qui sont toutes celles à reste torique. Un second cœur, avec la même Λ, en donne 71 de plus | **Calculé** ; les deux constructions sont **vérifiées par Lean**. Parmi les 154 autres, 18 ont deux autres cœurs, et **136 ne sont pas expliquées** |
+| En dessous de 3 000 : les 518 classes à reste torique sont toutes expliquées ; 189 des 249 autres relèvent d'un autre cœur, avec sa propre famille infinie ; pour 60, nous n'en avons trouvé aucun | **Calculé** |
 
 ## 6. Pour aller plus loin
 

@@ -1,0 +1,22 @@
+# Working notes
+
+> These are the raw notes and programs behind the theorem, written by Claude agents under the direction of Olivier Cedrati on 28 December 2026. The reports are in French and have been read by AI only. Errors and negative results are kept. The published statements are in [THEOREM.md](../THEOREM.md).
+
+| Folder | Content |
+| --- | --- |
+| [`1-slope-and-core/`](1-slope-and-core/) | The search up to 30,000 (`sol.c`, `run.py`), the extraction of the hearts (`core.py`), the table of the flanks (`table.py`), the test of the rule with multiples of $p$ (`rule.py`) and the exact certificates (`cert.py`) |
+| [`2-heart/`](2-heart/REPORT.md) | The theorem: proof, counts, other hearts, and a list of every statement with its status |
+| [`3-lambda/`](3-lambda/NOTE.md) | The criterion with $J\bar J$ and the explicit matrix |
+| [`4-bibliography/`](4-bibliography/REPORT.md) | The literature search |
+
+The steps before the theorem are in [jones-rational-coincidences](https://github.com/cedrati/jones-rational-coincidences/tree/main/research): the golden family, the families F1 to F5, and the census below 3,000.
+
+**The programs** are kept as they were used. Their paths point to the working environment, and some of them read data files that are not archived here.
+
+## Mistakes made on the way
+
+- The congruence of §7 was first announced as a property of torus remainders. It holds for **every** coincidence.
+- The golden family was first attached to the step $0$. It is the step $-1$.
+- A series with denominators 2101, 2401, 2501 was taken for a new family. It was F4 with $n=9$, already proved.
+- The search below 30,000 only kept the cases with $s\equiv\pm1$ modulo $p$. This filter hid 136 coincidences, found by the last audit: there are 741, not 605.
+- The rule on the flanks was first thought to depend only on the numerators. The denominators matter.

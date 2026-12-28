@@ -2,7 +2,7 @@
 
 > **Archive, 28 décembre 2026.** Rapport de travail d'un agent Claude. Les fichiers Lean `Coeur.lean` et `Coeur2.lean` s'appellent ici [`Heart.lean`](../../lean/Heart.lean) et [`HeartExtras.lean`](../../lean/HeartExtras.lean).
 > - La surjectivité de la famille dorée, annoncée ci-dessous « sur papier », est maintenant vérifiée par Lean : [`GoldenAll.lean`](../../lean/GoldenAll.lean).
-> - `CENSUS_INF` marque un calcul encore en cours (recensement complet sous 3 000). Un comptage partiel donne au moins 115 des 249 classes non toriques.
+> - Le total « 605 » ci-dessous ne compte que les cas où s ≡ ±1 modulo p. Sans ce filtre, il y a 741 coïncidences ; les 136 de plus ne sont pas expliquées.
 > - Les chemins `/home/claude/…` désignent l'environnement de travail.
 
 Labels : **PROUVÉ** (preuve écrite), **LEAN** (vérifié : code de sortie 0, `#print axioms` = propext,
@@ -49,9 +49,10 @@ Dossier : `/home/claude/note58_coeur/` (scripts `*.py`, Lean dans `lean/`). Réd
 * **Défaut (PROUVÉ, LEAN `defect_J`)** : type ∞ : λ = τ̄ = J(Lᵖ) ; type 1/p : λ = −u⁻¹τ = u⁻¹J(L⁻ᵖ).
   δτ = u^{p+1}−u^{p−1}+u^{p−3}−u^{−p−1} (Jones de T(2,p) à unité/miroir près, cf. F3_laurent). Il ne dépend que
   du type, parce que les entrelacements sont exacts (sans scalaire).
-* Forme intrinsèque (note 59 du coordinateur, relue) : dans la base propre (e₁, w₋) de ρ(T), Λ est diagonale ;
-  un entrelaceur T→T, P_c→P_{c'} existe ssi J J̄(c) = J J̄(c') (tr ρ(TP_c) = 2 − J(c)J̄(c)). Vérifié sur la formule :
-  ici c = 1/p, c' = (p−1)/p, J(c) ~ J(L^{p})… (non refait en Lean).
+* Forme intrinsèque (note 59, relue) : Λ commute à ρ(T), donc est diagonale dans la base propre (e₁, w₋) de ρ(T)
+  (ρ(T)w₋ = u⁻¹w₋), de valeurs propres uτ̄ et u⁻¹τ (PROUVÉ). Le critère général « un entrelaceur T→T, P_c→P_{c'} existe
+  ssi JJ̄(c) = JJ̄(c') » (Prop. 1 : tr ρ(TP_c) = 2 − J(c)J̄(c), relue et contrôlée, Lean du coordinateur Critere.lean)
+  s'applique ici avec c = 1/p, c' = (p−1)/p.
 
 ## 2. Théorème « cœur + flancs compatibles » et comptages (tâche 2)
 
@@ -102,7 +103,9 @@ commute à ρ(T) (critère PROUVÉ : (α,γ;0,β) commute à ρ(T) ⟺ α−β =
 Axiomes [propext, Classical.choice, Quot.sound] pour : til_K0, core_matrix, core_vec, Lam_P, adm_lam, core_laurent,
 core_any, core_vec_gen, defect_inf, defect_cusp, Lam_one, golden_core, defect_J, seed_vec, seed_adm, seed_laurent,
 seed_two, seed_six, two_laurent, six_laurent.
-Non fait : F6/F8/F9 comme instances explicites ; la congruence (prise en charge par le coordinateur).
+Non fait : F6/F8/F9 comme instances explicites ; graines m=3 (9) et m=4 (1,1,7) ; la congruence (coordinateur).
+Note : census_inf.pkl provient d'un essai N ≤ 30 sans pas (obsolète) ; census_inf_out.txt vide (run N ≤ 8·pas tué par la limite) ;
+les chiffres du recensement viennent de census_inf3_out.txt.
 
 ## 5. Vérification indépendante (tâche 5)
 
@@ -147,7 +150,15 @@ Instances LEAN :
 Définition non vide de « expliqué » : la ligne appartient à une classe E dont la graine minimale (g = g' = 1) entrelace
 EXACTEMENT au moins une parabolique P_c → P_{c'} (c pointe de dénominateur ≥ 1, c' = c + t/m), de sorte que la paire de
 base a une orbite infinie de coïncidences sous ⟨T, P_c⟩ (théorème de la graine). Résultats (census_inf.py) :
-CENSUS_INF
+* 1007 classes E ; 338 ont une graine qui entrelace exactement une parabolique de dénominateur N ≤ 3·(m/pgcd(m,t))
+  (test exact modulo 2⁶¹−1 en deux points) : les 14 classes toriques et 324 classes non toriques ; 669 classes non
+  toriques sans telle parabolique dans cette borne (la recherche N ≤ 8·pas a dépassé la limite de temps, non conclue).
+* Lignes : 3640/3640 toriques et 1116/2532 non toriques sont dans une classe à famille infinie ; 1416 non toriques non (borne).
+* Clés de nœuds (767) : les 518 clés à ligne torique ; **189 des 249 clés non toriques** ont une ligne dans une classe à
+  famille infinie ; 60 n'en ont pas dans la borne de recherche.
+  (Statut : CALCULÉ ; « famille infinie » découle alors du théorème de la graine LEAN, l'entrelacement étant vérifié
+  numériquement et non formalisé classe par classe. Appartenir à une telle classe ne prouve pas que la ligne elle-même est
+  dans l'orbite engendrée : pour les classes à ≥ 2 membres, voir ci-dessous.)
 Classes à ≥ 2 membres (à miroir/inverse près ; 113 classes) : la classe est-elle engendrée depuis son membre minimal par
 les paraboliques admissibles de dénominateur ≤ 250 (classgen.py) ? toriques : 6 entièrement, 8 partiellement ;
 non toriques : 44 entièrement, 45 partiellement (borne N ≤ 250 insuffisante dans plusieurs cas : la classe (1,2,2), connue
