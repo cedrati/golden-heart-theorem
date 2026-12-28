@@ -1,4 +1,4 @@
-<p align="center"><img src="figures/banner_fr.svg" alt="Le théorème du cœur d'or. Un cœur doré rempli de points placés à l'angle d'or ; une tresse bleue entre à gauche, le polynôme de Jones d'un nœud, et une tresse orange sort à droite, le dénominateur quantique d'une fraction." width="100%"></p>
+<p align="center"><img src="figures/banner.svg" alt="Un dessin au crayon en noir et blanc : un cœur rempli de points placés à l'angle d'or, traversé par une tresse" width="100%"></p>
 
 <p align="center"><b><a href="THEOREM.fr.md">Le théorème</a></b> · <b><a href="lean/README.md">Lean</a></b> · <b><a href="PRIOR-WORK.md">Travaux antérieurs</a></b> · <b><a href="research/README.md">Notes</a></b> · <b><a href="README.md">English</a></b></p>
 
@@ -79,7 +79,7 @@ Pour $p=1$, le pas vaut $-1$, un nombre entier, et $\Lambda$ est simplement la m
 
 **Comment il a été trouvé.** Olivier Cedrati a dirigé le travail et a rappelé le motif du cœur au moment où la recherche partait vers de plus gros calculs. Claude a fait les calculs, les preuves et les fichiers Lean. ChatGPT a relu les résultats et soulevé des objections ; plusieurs ont changé le travail.
 
-**La bannière** est une image du sujet : les points du cœur sont placés à l'angle d'or, comme les graines d'un tournesol ([programme](figures/make_banner.py)).
+**La bannière** est une image du sujet. Les points du cœur sont placés à l'angle d'or, comme les graines d'un tournesol. Une tresse entre d'un côté, c'est le nœud, et ressort de l'autre, c'est la fraction ([programme](figures/make_banner.py)).
 
 **Une erreur ?** Ouvrez une « issue », en français ou en anglais. **Contact :** [olivier@cedrati.fr](mailto:olivier@cedrati.fr)
 

@@ -1,4 +1,4 @@
-<p align="center"><img src="figures/banner.svg" alt="The Golden Heart Theorem. A golden heart filled with dots placed at the golden angle; a blue braid enters on the left, the Jones polynomial of a knot, and an orange braid leaves on the right, the quantum denominator of a fraction." width="100%"></p>
+<p align="center"><img src="figures/banner.svg" alt="A pencil drawing in black and white: a heart filled with dots placed at the golden angle, crossed by a braid" width="100%"></p>
 
 <p align="center"><b><a href="THEOREM.md">The theorem</a></b> · <b><a href="lean/README.md">Lean</a></b> · <b><a href="PRIOR-WORK.md">Prior work</a></b> · <b><a href="research/README.md">Notes</a></b> · <b><a href="README.fr.md">Français</a></b></p>
 
@@ -79,7 +79,7 @@ For $p=1$ the step is $-1$, a whole number, and $\Lambda$ is just the matrix $T^
 
 **How it was found.** Olivier Cedrati directed the work and brought back the pattern of the heart when the search was drifting to larger computations. Claude did the computations, the proofs and the Lean files. ChatGPT read the results and raised objections, several of which changed the work.
 
-**The banner** is a picture of the subject: the dots in the heart are placed at the golden angle, like the seeds of a sunflower ([program](figures/make_banner.py)).
+**The banner** is a picture of the subject. The dots in the heart are placed at the golden angle, like the seeds of a sunflower. A braid enters on one side as a knot and leaves on the other as a fraction ([program](figures/make_banner.py)).
 
 **Found a mistake?** Please open an issue, in English or French. **Contact:** [olivier@cedrati.fr](mailto:olivier@cedrati.fr)
 
