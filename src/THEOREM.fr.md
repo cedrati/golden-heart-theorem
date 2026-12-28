@@ -192,12 +192,16 @@ Pour toute matrice $g$,
 ```math
 \overline{\rho(g)}\thinspace F=F\rho(g),\qquad \overline{K_0}\thinspace F=FK_0,\qquad\text{donc}\quad\overline{X}\thinspace F=FX.
 ```
-Comme le coin inférieur gauche de $X$ et de $\bar X$ est nul, on obtient $X_{11}-X_{22}=\delta X_{12}$, ce qui dit que $X$ commute avec $\rho(T)$.
+L'égalité $X_{21}=0$ est une égalité de polynômes, donc elle reste vraie quand on échange $u$ et $u^{-1}$ : on a aussi $\bar X_{21}=0$. La deuxième ligne de la dernière égalité donne alors $\bar X_{22}=X_{11}$ et $\bar X_{22}=\delta X_{12}+X_{22}$. Donc $X_{11}-X_{22}=\delta X_{12}$, ce qui dit exactement que $X$ commute avec $\rho(T)$.
 3. **Le point de germination.** Posons $h=g_2^{-1}g_1$ et
 ```math
 P=h\thinspace\tilde T\thinspace h^{-1},\qquad Q=g_1\thinspace\widetilde{(g_2^{-1}Tg_2)}\thinspace g_1^{-1}.
 ```
-Soient $Y=\rho(g_1)K_0$ et $G=\rho(g_2)$, donc $X=Y-G$. Alors $XG^{-1}Y=YG^{-1}X$, car les deux valent $YG^{-1}Y-Y$. Avec $\rho(\tilde g)K_0=K_0\rho(g)$ et $X\rho(T)=\rho(T)X$, on obtient $X\rho(P)=\rho(Q)X$.
+Soient $Y=\rho(g_1)K_0$ et $G=\rho(g_2)$, donc $X=Y-G$. Alors $XG^{-1}Y=YG^{-1}X$, car les deux valent $YG^{-1}Y-Y$. La règle $\rho(\tilde g)K_0=K_0\rho(g)$ donne $\rho(P)G^{-1}Y=G^{-1}Y\rho(T)$ et $\rho(Q)Y=YG^{-1}\rho(T)G$. Avec $X\rho(T)=\rho(T)X$, on obtient
+```math
+X\rho(P)\thinspace G^{-1}Y=XG^{-1}Y\rho(T),\qquad \rho(Q)X\thinspace G^{-1}Y=YG^{-1}X\rho(T)
+```
+Les deux membres de droite sont égaux. La matrice $G^{-1}Y$ est inversible, car $\det K_0=-(\delta^2+1)$ n'est pas nul. Donc $X\rho(P)=\rho(Q)X$.
 4. **La famille.** D'après l'étape 3 du §3, les matrices
 ```math
 A_n=Q^{-n}\thinspace g_1\thinspace\widetilde{P^n}\thinspace ST,\qquad B_n=Q^{-n}\thinspace g_2\thinspace P^n
