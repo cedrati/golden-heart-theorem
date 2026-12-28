@@ -2,7 +2,7 @@
 
 *[Version française](THEOREM.fr.md)* · *Olivier Cedrati and Claude (Anthropic), 28 December 2026.*
 
-**Status:** the theorem of §2, the golden case (§4), the criterion (§6), the congruence (§7) and the families of §8 are **checked by Lean** ([files](lean/README.md)). What is only computed or conjectured is marked. Read by AI only.
+**Status:** the theorem of §2, the golden case (§4), the criterion (§6), the congruence (§7) and the theorem of §8 are **checked by Lean** ([files](lean/README.md)). What is only computed or conjectured is marked. Read by AI only.
 
 ## 1. The setting
 
@@ -154,7 +154,51 @@ Let <i>c</i> = <i>g</i>·∞ and <i>c</i>′ = <i>g</i>′·∞ be two fract
 
 The left side is the trace of <i>γ</i>. Each polynomial carries such a number in its slope at <i>u</i> = 1. The same argument gives <i>a</i> + <i>a</i><sup>∗</sup> ≡ <i>c</i> + <i>c</i><sup>∗</sup> for two knots, and <i>b</i> − <i>b</i><sup>∗</sup> ≡ <i>d</i> − <i>d</i><sup>∗</sup> for two fractions. It is not sufficient.
 
-## 8. Other hearts, and open questions
+## 8. Every coincidence starts an infinite family
+
+This was a conjecture, stated after the searches of §9. It is now a theorem, **checked by Lean** (`Germination.lean`).
+
+> **Theorem (germination).** Let <i>A</i> and <i>B</i> be two integer matrices of determinant 1 such that
+> 
+> 
+> <p align="center"><img src="figures/formulas/6b1c19ba19.svg" width="169" alt="J(A)=u^{-1}\thinspace\Sigma(B),"></p>
+> 
+> 
+> with first columns (<i>a</i>,<i>s</i>) and (<i>b</i>,<i>s</i>), and |<i>s</i>| &gt; 2. Then (<i>A</i>,<i>B</i>) is the first term of an infinite family of coincidences, with infinitely many denominators. The family is carried by a matrix <i>X</i> that commutes with <i>ρ</i>(<i>T</i>). At <i>u</i> = 1, <i>X</i> is the translation by <i>t</i>/<i>m</i>, where <i>m</i> = <i>a</i> − <i>b</i> ≠ 0 and <i>t</i> is an integer.
+
+If the two polynomials are only equal up to a unit ±<i>u</i><sup><i>k</i></sup>, replace <i>B</i> by ±<i>T</i><sup><i>j</i></sup><i>B</i> for a suitable <i>j</i>: the fraction only changes by an integer.
+
+*Proof.* Put <i>g</i><sub>1</sub> = <i>A</i>(<i>ST</i>)<sup>−1</sup>, <i>g</i><sub>2</sub> = <i>B</i> and <i>X</i> = <i>ρ</i>(<i>g</i><sub>1</sub>)<i>K</i><sub>0</sub> − <i>ρ</i>(<i>g</i><sub>2</sub>).
+
+1. **A coincidence is a zero.** By step 1 of §3, the lower left entry of <i>X</i> is <i>uJ</i>(<i>A</i>) − Σ(<i>B</i>). So it is zero.
+2. **The mirror gives the rest.** Write a bar for the exchange of <i>u</i> and <i>u</i><sup>−1</sup>, and put
+
+<p align="center"><img src="figures/formulas/d9ecb4e8bb.svg" width="147" alt="F=\begin{pmatrix}1&amp;-\delta\cr\delta&amp;1\end{pmatrix}."></p>
+
+For every matrix <i>g</i>,
+
+<p align="center"><img src="figures/formulas/805486b1a7.svg" width="468" alt="\overline{\rho(g)}\thinspace F=F\rho(g),\qquad \overline{K_0}\thinspace F=FK_0,\qquad\text{so}\quad\overline{X}\thinspace F=FX."></p>
+
+As the lower left entry of <i>X</i> and of <i>X̄</i> is zero, this gives <i>X</i><sub>11</sub> − <i>X</i><sub>22</sub> = <i>δX</i><sub>12</sub>, which says that <i>X</i> commutes with <i>ρ</i>(<i>T</i>).
+3. **The germination point.** Put <i>h</i> = <i>g</i><sub>2</sub><sup>−1</sup><i>g</i><sub>1</sub> and
+
+<p align="center"><img src="figures/formulas/c384d24306.svg" width="334" alt="P=h\thinspace\tilde T\thinspace h^{-1},\qquad Q=g_1\thinspace\widetilde{(g_2^{-1}Tg_2)}\thinspace g_1^{-1}."></p>
+
+Let <i>Y</i> = <i>ρ</i>(<i>g</i><sub>1</sub>)<i>K</i><sub>0</sub> and <i>G</i> = <i>ρ</i>(<i>g</i><sub>2</sub>), so <i>X</i> = <i>Y</i> − <i>G</i>. Then <i>XG</i><sup>−1</sup><i>Y</i> = <i>YG</i><sup>−1</sup><i>X</i>, because both are <i>YG</i><sup>−1</sup><i>Y</i> − <i>Y</i>. With <i>ρ</i>(<i>g̃</i>)<i>K</i><sub>0</sub> = <i>K</i><sub>0</sub><i>ρ</i>(<i>g</i>) and <i>Xρ</i>(<i>T</i>) = <i>ρ</i>(<i>T</i>)<i>X</i>, this gives <i>Xρ</i>(<i>P</i>) = <i>ρ</i>(<i>Q</i>)<i>X</i>.
+4. **The family.** By step 3 of §3, the matrices
+
+<p align="center"><img src="figures/formulas/31ad7679a2.svg" width="358" alt="A_n=Q^{-n}\thinspace g_1\thinspace\widetilde{P^n}\thinspace ST,\qquad B_n=Q^{-n}\thinspace g_2\thinspace P^n"></p>
+
+satisfy <i>J</i>(<i>A</i><sub><i>n</i></sub>) = <i>u</i><sup>−1</sup>Σ(<i>B</i><sub><i>n</i></sub>) for every <i>n</i>.
+5. **It does not stop.** The denominator of <i>A</i><sub><i>n</i></sub> and <i>B</i><sub><i>n</i></sub> is <i>s</i> + <i>nα</i> − <i>n</i><sup>2</sup><i>m</i><sup>2</sup><i>s</i><sup>3</sup>, for an integer <i>α</i>. The coefficient of <i>n</i><sup>2</sup> is not zero: if <i>m</i> = 0, the determinants force <i>s</i> to divide 2. ∎
+
+**Example.** The coincidence 5/(−2) with 1/5 gives 95/(−53) with 54/95, then 445/(−258) with 259/445, and so on. The coincidence 19/(−7) with 4/19 gives the denominators 19, 51965, 227411...
+
+**The germination point is explicit.** <i>P</i> fixes the fraction <i>h</i>·0, whose denominator is exactly |<i>m</i>| <i>s</i>. A search had found, for 767 coincidences, a point with a denominator linked to <i>s</i> and to the step. For 755 of them, the denominator found is |<i>m</i>| <i>s</i> (**computed**). The 12 others have a smaller one.
+
+**What the theorem does not say.** It starts from a coincidence, and does not say where the first ones come from. It does not say that the family contains every coincidence with the same matrix <i>X</i>.
+
+## 9. Other hearts, and open questions
 
 **The general heart** (**checked by Lean**, `seed_laurent`). Steps 3 and 4 work for any two middle blocks. So each pair of blocks gives its own matrix Λ, and its own families when this matrix is an intertwiner.
 
@@ -174,7 +218,7 @@ The left side is the trace of <i>γ</i>. Each polynomial carries such a number i
 
 **The last four were found last.** An example is the knot 89/(−27) with the fraction 20/89; it comes from the pair 19/(−11) and 4/19. For each of these hearts, the group generated by <i>T</i> and a few intertwined copies of <i>T</i>, applied to a small number of starting points, gives back every case (**computed**).
 
-**Every known coincidence starts an infinite family** (**checked by Lean**, `EveryFamily.lean`). Take a coincidence, with its two matrices <i>g</i><sub>1</sub>, <i>g</i><sub>2</sub> and <i>X</i> = <i>ρ</i>(<i>g</i><sub>1</sub>)<i>K</i><sub>0</sub> − <i>ρ</i>(<i>g</i><sub>2</sub>). If two integer matrices <i>p</i>, <i>q</i> satisfy <i>Xρ</i>(<i>p</i>) = <i>ρ</i>(<i>q</i>)<i>X</i>, then the pairs (<i>p</i><sup><i>n</i></sup>,<i>q</i><sup><i>n</i></sup>) give a coincidence for every <i>n</i>. A small program checks this equality with exact polynomials, and Lean proves that the program is correct (`family_of_good`). It was run on two lists:
+**Before the theorem of §8**, the same statement was checked case by case (**checked by Lean**, `EveryFamily.lean`). Take a coincidence, with its two matrices <i>g</i><sub>1</sub>, <i>g</i><sub>2</sub> and <i>X</i> = <i>ρ</i>(<i>g</i><sub>1</sub>)<i>K</i><sub>0</sub> − <i>ρ</i>(<i>g</i><sub>2</sub>). If two integer matrices <i>p</i>, <i>q</i> satisfy <i>Xρ</i>(<i>p</i>) = <i>ρ</i>(<i>q</i>)<i>X</i>, then the pairs (<i>p</i><sup><i>n</i></sup>,<i>q</i><sup><i>n</i></sup>) give a coincidence for every <i>n</i>. A small program checks this equality with exact polynomials, and Lean proves that the program is correct (`family_of_good`). It was run on two lists:
 
 | List | Coincidences | What Lean proves for each one |
 | --- | --- | --- |
@@ -183,12 +227,8 @@ The left side is the trace of <i>γ</i>. Each polynomial carries such a number i
 
 Lean does not say that the lists are complete. This comes from the searches (**computed**).
 
-> **Conjecture.** Every coincidence between a Jones polynomial and a quantum denominator belongs to an infinite family, carried by an intertwiner that acts as a rational translation.
-
 **Open.**
 1. Are there other flanks for the heart of §2? We conjecture that there are none.
-2. Does every coincidence between a Jones polynomial and a quantum denominator come from a heart and an intertwiner? Below 3,000, there are 767 classes. All 518 with a torus remainder are explained. The 249 others have a starting point of their own and an infinite family (**checked by Lean** for each one). A proof for every <i>s</i> is missing.
-
-**A pattern** (**computed**, 767 classes out of 767). The point <i>c</i> where the intertwining holds can always be found with denominator <i>s</i> <i>q</i> or 2<i>s</i> <i>q</i>, where <i>s</i> is the denominator of the starting pair and <i>q</i> that of the translation. For 395 classes, <i>c</i> is the fraction <i>b</i>/<i>s</i> of the starting pair itself, moved by a multiple of 1/<i>m</i>. We do not know why; it could be the way to a proof of the conjecture.
+2. Where do the first coincidences come from? The matrices <i>X</i> fall into classes; we know many of them, but cannot describe them all.
 3. Which pairs of fractions have a starting point, and not only a matrix Λ?
 4. Is there a topological reason, on the knots themselves?

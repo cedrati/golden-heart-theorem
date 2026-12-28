@@ -22,6 +22,7 @@ GoldenAll.lean  exit 0  errors 0
 Seed.lean  exit 0  errors 0
 LambdaCriterion.lean  exit 0  errors 0
 Census.lean  exit 0  errors 0
+Germination.lean  exit 0  errors 0
 Below3000_1.lean  exit 0  errors 0
 Below3000_2.lean  exit 0  errors 0
 Below3000_3.lean  exit 0  errors 0
@@ -63,6 +64,14 @@ NewHearts.lean  exit 0  errors 0
 'Obstruction.LambdaCriterion.Lam_T' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Obstruction.LambdaCriterion.nonzero' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Obstruction.Census.family_of_good' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Obstruction.Germination.flip_rep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Obstruction.Germination.intertwiner' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Obstruction.Germination.germ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Obstruction.Germination.all_pairs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Obstruction.Germination.X_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Obstruction.Germination.den_formula' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Obstruction.Germination.every_coincidence' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Obstruction.Germination.every_coincidence_unit' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Obstruction.Census.table3000_families' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Obstruction.Census.table3000_length' does not depend on any axioms
 'Obstruction.Census.table3000_sorted' depends on axioms: [propext, Classical.choice]
@@ -107,6 +116,7 @@ c9a2b02d6eb4ee32c2a54a5a5c76a733112f13b8ebb10cc10962aa123324e3f3  Heart.lean
 110d937b736a40e247b6ed9e6ef14b4abefd209252af6225259de786a6511134  Seed.lean
 894677b6b98ca5f9e27b0f162bcb8abc99a6bc7c024e45e24cd257ff7477b757  LambdaCriterion.lean
 23fc9adf2d9bbeda511d706fe369ee06fc537be52677fdce30062914b923f1ab  Census.lean
+aeedcc44833edf03fafff0df00b0da152525a8f19e74c32aa0b49848c2dc0a9f  Germination.lean
 dede5106cdd0d2aa0bb5632765150ca11f8fe48e96904a46bac39b79bf05301e  Below3000_1.lean
 ab5fdc4a4b063aa18a51c0eb2fa9e23aa1d767c8a8f4df9d16366f64e1c74ae6  Below3000_2.lean
 cd5b1f9deb46ee4f5415c42f08c164a3dea95a8e72a62a03c26ada2174672b8c  Below3000_3.lean

@@ -2,7 +2,7 @@
 
 *[English version](THEOREM.md)* · *Olivier Cedrati et Claude (Anthropic), 28 décembre 2026.*
 
-**Statut :** le théorème du §2, le cas doré (§4), le critère (§6), la congruence (§7) et les familles du §8 sont **vérifiés par Lean** ([fichiers](lean/README.md)). Ce qui est seulement calculé ou conjecturé est signalé. Relu par des IA seulement.
+**Statut :** le théorème du §2, le cas doré (§4), le critère (§6), la congruence (§7) et le théorème du §8 sont **vérifiés par Lean** ([fichiers](lean/README.md)). Ce qui est seulement calculé ou conjecturé est signalé. Relu par des IA seulement.
 
 ## 1. Le cadre
 
@@ -154,7 +154,51 @@ Soient <i>c</i> = <i>g</i>·∞ et <i>c</i>′ = <i>g</i>′·∞ deux fract
 
 Le côté gauche est la trace de <i>γ</i>. Chaque polynôme porte un tel nombre dans sa pente en <i>u</i> = 1. Le même argument donne <i>a</i> + <i>a</i><sup>∗</sup> ≡ <i>c</i> + <i>c</i><sup>∗</sup> pour deux nœuds, et <i>b</i> − <i>b</i><sup>∗</sup> ≡ <i>d</i> − <i>d</i><sup>∗</sup> pour deux fractions. La condition n'est pas suffisante.
 
-## 8. D'autres cœurs, et des questions ouvertes
+## 8. Toute coïncidence est le début d'une famille infinie
+
+C'était une conjecture, énoncée après les recherches du §9. C'est maintenant un théorème, **vérifié par Lean** (`Germination.lean`).
+
+> **Théorème (germination).** Soient <i>A</i> et <i>B</i> deux matrices entières de déterminant 1 telles que
+> 
+> 
+> <p align="center"><img src="figures/formulas/6b1c19ba19.svg" width="169" alt="J(A)=u^{-1}\thinspace\Sigma(B),"></p>
+> 
+> 
+> de premières colonnes (<i>a</i>,<i>s</i>) et (<i>b</i>,<i>s</i>), avec |<i>s</i>| &gt; 2. Alors (<i>A</i>,<i>B</i>) est le premier terme d'une famille infinie de coïncidences, avec une infinité de dénominateurs. La famille est portée par une matrice <i>X</i> qui commute avec <i>ρ</i>(<i>T</i>). En <i>u</i> = 1, <i>X</i> est la translation de <i>t</i>/<i>m</i>, où <i>m</i> = <i>a</i> − <i>b</i> ≠ 0 et <i>t</i> est un entier.
+
+Si les deux polynômes ne sont égaux qu'à une unité ±<i>u</i><sup><i>k</i></sup> près, on remplace <i>B</i> par ±<i>T</i><sup><i>j</i></sup><i>B</i> pour un <i>j</i> convenable : la fraction ne change que d'un entier.
+
+*Preuve.* Posons <i>g</i><sub>1</sub> = <i>A</i>(<i>ST</i>)<sup>−1</sup>, <i>g</i><sub>2</sub> = <i>B</i> et <i>X</i> = <i>ρ</i>(<i>g</i><sub>1</sub>)<i>K</i><sub>0</sub> − <i>ρ</i>(<i>g</i><sub>2</sub>).
+
+1. **Une coïncidence est un zéro.** D'après l'étape 1 du §3, le coin inférieur gauche de <i>X</i> est <i>uJ</i>(<i>A</i>) − Σ(<i>B</i>). Il est donc nul.
+2. **Le miroir donne le reste.** Notons par une barre l'échange de <i>u</i> et <i>u</i><sup>−1</sup>, et posons
+
+<p align="center"><img src="figures/formulas/d9ecb4e8bb.svg" width="147" alt="F=\begin{pmatrix}1&amp;-\delta\cr\delta&amp;1\end{pmatrix}."></p>
+
+Pour toute matrice <i>g</i>,
+
+<p align="center"><img src="figures/formulas/23efc093b7.svg" width="489" alt="\overline{\rho(g)}\thinspace F=F\rho(g),\qquad \overline{K_0}\thinspace F=FK_0,\qquad\text{donc}\quad\overline{X}\thinspace F=FX."></p>
+
+Comme le coin inférieur gauche de <i>X</i> et de <i>X̄</i> est nul, on obtient <i>X</i><sub>11</sub> − <i>X</i><sub>22</sub> = <i>δX</i><sub>12</sub>, ce qui dit que <i>X</i> commute avec <i>ρ</i>(<i>T</i>).
+3. **Le point de germination.** Posons <i>h</i> = <i>g</i><sub>2</sub><sup>−1</sup><i>g</i><sub>1</sub> et
+
+<p align="center"><img src="figures/formulas/c384d24306.svg" width="334" alt="P=h\thinspace\tilde T\thinspace h^{-1},\qquad Q=g_1\thinspace\widetilde{(g_2^{-1}Tg_2)}\thinspace g_1^{-1}."></p>
+
+Soient <i>Y</i> = <i>ρ</i>(<i>g</i><sub>1</sub>)<i>K</i><sub>0</sub> et <i>G</i> = <i>ρ</i>(<i>g</i><sub>2</sub>), donc <i>X</i> = <i>Y</i> − <i>G</i>. Alors <i>XG</i><sup>−1</sup><i>Y</i> = <i>YG</i><sup>−1</sup><i>X</i>, car les deux valent <i>YG</i><sup>−1</sup><i>Y</i> − <i>Y</i>. Avec <i>ρ</i>(<i>g̃</i>)<i>K</i><sub>0</sub> = <i>K</i><sub>0</sub><i>ρ</i>(<i>g</i>) et <i>Xρ</i>(<i>T</i>) = <i>ρ</i>(<i>T</i>)<i>X</i>, on obtient <i>Xρ</i>(<i>P</i>) = <i>ρ</i>(<i>Q</i>)<i>X</i>.
+4. **La famille.** D'après l'étape 3 du §3, les matrices
+
+<p align="center"><img src="figures/formulas/31ad7679a2.svg" width="358" alt="A_n=Q^{-n}\thinspace g_1\thinspace\widetilde{P^n}\thinspace ST,\qquad B_n=Q^{-n}\thinspace g_2\thinspace P^n"></p>
+
+vérifient <i>J</i>(<i>A</i><sub><i>n</i></sub>) = <i>u</i><sup>−1</sup>Σ(<i>B</i><sub><i>n</i></sub>) pour tout <i>n</i>.
+5. **Elle ne s'arrête pas.** Le dénominateur de <i>A</i><sub><i>n</i></sub> et de <i>B</i><sub><i>n</i></sub> est <i>s</i> + <i>nα</i> − <i>n</i><sup>2</sup><i>m</i><sup>2</sup><i>s</i><sup>3</sup>, pour un entier <i>α</i>. Le coefficient de <i>n</i><sup>2</sup> n'est pas nul : si <i>m</i> = 0, les déterminants obligent <i>s</i> à diviser 2. ∎
+
+**Exemple.** La coïncidence 5/(−2) avec 1/5 donne 95/(−53) avec 54/95, puis 445/(−258) avec 259/445, et ainsi de suite. La coïncidence 19/(−7) avec 4/19 donne les dénominateurs 19, 51965, 227411...
+
+**Le point de germination est explicite.** <i>P</i> fixe la fraction <i>h</i>·0, dont le dénominateur est exactement |<i>m</i>| <i>s</i>. Une recherche avait trouvé, pour 767 coïncidences, un point dont le dénominateur était lié à <i>s</i> et au pas. Pour 755 d'entre elles, le dénominateur trouvé est |<i>m</i>| <i>s</i> (**calculé**). Les 12 autres en ont un plus petit.
+
+**Ce que le théorème ne dit pas.** Il part d'une coïncidence, et ne dit pas d'où viennent les premières. Il ne dit pas que la famille contient toutes les coïncidences qui ont la même matrice <i>X</i>.
+
+## 9. Autres cœurs, et questions ouvertes
 
 **Le cœur général** (**vérifié par Lean**, `seed_laurent`). Les étapes 3 et 4 marchent pour deux blocs du milieu quelconques. Chaque paire de blocs donne donc sa propre matrice Λ, et ses propres familles quand cette matrice est un entrelaceur.
 
@@ -174,7 +218,7 @@ Le côté gauche est la trace de <i>γ</i>. Chaque polynôme porte un tel nombre
 
 **Les quatre derniers ont été trouvés en dernier.** Un exemple est le nœud 89/(−27) avec la fraction 20/89 ; il vient de la paire 19/(−11) et 4/19. Pour chacun de ces cœurs, le groupe engendré par <i>T</i> et quelques copies entrelacées de <i>T</i>, appliqué à un petit nombre de points de départ, redonne tous les cas (**calculé**).
 
-**Chaque coïncidence connue est le début d'une famille infinie** (**vérifié par Lean**, `EveryFamily.lean`). Prenons une coïncidence, avec ses deux matrices <i>g</i><sub>1</sub>, <i>g</i><sub>2</sub> et <i>X</i> = <i>ρ</i>(<i>g</i><sub>1</sub>)<i>K</i><sub>0</sub> − <i>ρ</i>(<i>g</i><sub>2</sub>). Si deux matrices entières <i>p</i>, <i>q</i> vérifient <i>Xρ</i>(<i>p</i>) = <i>ρ</i>(<i>q</i>)<i>X</i>, alors les paires (<i>p</i><sup><i>n</i></sup>,<i>q</i><sup><i>n</i></sup>) donnent une coïncidence pour chaque <i>n</i>. Un petit programme vérifie cette égalité avec des polynômes exacts, et Lean prouve que ce programme est correct (`family_of_good`). Il a été appliqué à deux listes :
+**Avant le théorème du §8**, le même énoncé a été vérifié cas par cas (**vérifié par Lean**, `EveryFamily.lean`). Prenons une coïncidence, avec ses deux matrices <i>g</i><sub>1</sub>, <i>g</i><sub>2</sub> et <i>X</i> = <i>ρ</i>(<i>g</i><sub>1</sub>)<i>K</i><sub>0</sub> − <i>ρ</i>(<i>g</i><sub>2</sub>). Si deux matrices entières <i>p</i>, <i>q</i> vérifient <i>Xρ</i>(<i>p</i>) = <i>ρ</i>(<i>q</i>)<i>X</i>, alors les paires (<i>p</i><sup><i>n</i></sup>,<i>q</i><sup><i>n</i></sup>) donnent une coïncidence pour chaque <i>n</i>. Un petit programme vérifie cette égalité avec des polynômes exacts, et Lean prouve que ce programme est correct (`family_of_good`). Il a été appliqué à deux listes :
 
 | Liste | Coïncidences | Ce que Lean prouve pour chacune |
 | --- | --- | --- |
@@ -183,12 +227,8 @@ Le côté gauche est la trace de <i>γ</i>. Chaque polynôme porte un tel nombre
 
 Lean ne dit pas que ces listes sont complètes. Cela vient des recherches (**calculé**).
 
-> **Conjecture.** Toute coïncidence entre un polynôme de Jones et un dénominateur quantique appartient à une famille infinie, portée par un entrelaceur qui agit comme une translation rationnelle.
-
 **Ouvert.**
 1. Y a-t-il d'autres bords pour le cœur du §2 ? Nous conjecturons que non.
-2. Toute coïncidence entre un polynôme de Jones et un dénominateur quantique vient-elle d'un cœur et d'un entrelaceur ? En dessous de 3 000, il y a 767 classes. Les 518 à reste torique sont toutes expliquées. Les 249 autres ont leur propre point de départ et une famille infinie (**vérifié par Lean** pour chacune). Il manque une preuve pour tout <i>s</i>.
-
-**Un motif** (**calculé**, 767 classes sur 767). Le point <i>c</i> où l'entrelacement a lieu peut toujours être trouvé avec le dénominateur <i>s</i> <i>q</i> ou 2<i>s</i> <i>q</i>, où <i>s</i> est le dénominateur de la paire de départ et <i>q</i> celui de la translation. Pour 395 classes, <i>c</i> est la fraction <i>b</i>/<i>s</i> de la paire de départ elle-même, décalée d'un multiple de 1/<i>m</i>. Nous ne savons pas pourquoi ; ce pourrait être le chemin vers une preuve de la conjecture.
+2. D'où viennent les premières coïncidences ? Les matrices <i>X</i> se rangent en classes ; nous en connaissons beaucoup, sans savoir les décrire toutes.
 3. Quelles paires de fractions ont un point de départ, et pas seulement une matrice Λ ?
 4. Y a-t-il une raison topologique, sur les nœuds eux-mêmes ?

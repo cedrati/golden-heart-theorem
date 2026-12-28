@@ -12,6 +12,7 @@
 | [`7-every-class/`](7-every-class/results.txt) | All 767 classes below 3,000, tested at the denominators <i>s</i> <i>q</i> and 2<i>s</i> <i>q</i>: an intertwined point is found for each one (`search_s_times_step.c`), and checked by another program (`verify_all.py`) |
 | [`6-the-136/`](6-the-136/) | The 136 cases below 30,000 that had no explanation: they come from four hearts (`prep.py` finds them, `cov.py` and `cov9.py` generate every case back) |
 | [`8-lean-tables/`](8-lean-tables/) | The programs that write the data for Lean: `scan.py` and `scan2.py` find the two parabolics of each coincidence, `emit.py` and `mkfinal.py` write the tables, `gen.py` and `mk.py` write `NewHearts.lean` |
+| [`9-germination/`](9-germination/) | The test of the explicit point <i>h</i>·0 on 1,508 coincidences modulo two large primes (`test_formula.py`), and an independent check with exact polynomials (`exact_check.py`), before and after the Lean proof |
 
 The steps before the theorem are in [jones-rational-coincidences](https://github.com/cedrati/jones-rational-coincidences/tree/main/research): the golden family, the families F1 to F5, and the census below 3,000.
 

@@ -7,7 +7,7 @@ Olivier Cedrati et Claude (Anthropic), décembre 2026.
 
 <p align="center"><img src="figures/formulas/9a3d152f23.svg" width="164" alt="J(A)=u^{-1}\,\Sigma(B)"></p>
 
-**En une phrase.** Un nœud rationnel a un polynôme (Jones), une fraction en a un autre (son dénominateur quantique). Un seul théorème, vérifié par Lean, construit des familles infinies où les deux sont le même, et le nombre d'or en est le cas le plus simple.
+**En une phrase.** Un nœud rationnel a un polynôme (Jones), une fraction en a un autre (son dénominateur quantique). Un seul théorème, vérifié par Lean, construit des familles infinies où les deux sont le même, et le nombre d'or en est le cas le plus simple. Un second théorème dit que c'est général : **toute** coïncidence de ce genre est le début d'une famille infinie.
 
 <p align="center"><img src="figures/heart_fr.svg" alt="Un cœur au centre contient le motif central : x+2, 1, x pour le nœud et x, x+4 pour la fraction. Le bord gauche est 2, 1 et le bord droit est 3, sur les deux lignes. En dessous, un exemple : le polynôme de Jones du nœud 89/(-32) et le dénominateur quantique de 35/89 ont les mêmes coefficients." width="860"></p>
 
@@ -61,7 +61,7 @@ Pour <i>p</i> = 1, le pas vaut −1, un nombre entier, et Λ est simplement la
 | Une matrice comme Λ existe si et seulement si <i>JJ̄</i> est le même | **Vérifié par Lean** |
 | Si le polynôme de Jones de <i>s</i>/(−<i>a</i>) est le dénominateur quantique de <i>b</i>/<i>s</i>, à une unité près, alors <i>a</i> + <i>a</i><sup>∗</sup> ≡ <i>b</i> − <i>b</i><sup>∗</sup> (mod <i>s</i>) | **Vérifié par Lean** |
 | La règle des multiples de <i>p</i> | Équivalence des deux groupes **prouvée** sur papier ; lecture des bords **calculée**, aucune exception sur 27 737 paires |
-| Toute coïncidence entre un nœud et une fraction appartient à une famille infinie de ce genre | **Conjecturé**. Aucune exception connue. Pour deux listes de coïncidences connues, **Lean vérifie** que chacune est le début d'une famille infinie : 767 avec <i>s</i> sous 3 000, et 741 avec <i>s</i> sous 30 000 et <i>a</i> − <i>b</i> entre 3 et 9. Que ces listes soient complètes est **calculé** |
+| **Toute** coïncidence entre un nœud et une fraction, de dénominateur supérieur à 2, est le début d'une famille infinie, portée par une matrice qui agit comme une translation rationnelle | **Vérifié par Lean**, pour tous les dénominateurs ([preuve](THEOREM.fr.md#8-toute-coïncidence-est-le-début-dune-famille-infinie)). C'était notre conjecture |
 | Il n'y a pas d'autres bords pour ce cœur | **Conjecturé** ; calculé jusqu'au dénominateur 3 000 |
 | Coïncidences avec <i>s</i> sous 30 000 et <i>a</i> − <i>b</i> = <i>p</i> entre 3 et 9 : il y en a 741. Le théorème en donne 516, qui sont toutes celles à reste torique. Un second cœur, avec la même Λ, en donne 71 de plus | **Calculé** ; les deux constructions sont **vérifiées par Lean**. Les 154 autres viennent de six autres cœurs du même genre, dont les familles sont aussi **vérifiées par Lean** : **aucune ne reste sans explication** dans ce domaine |
 | En dessous de 3 000 : les 518 classes à reste torique sont toutes expliquées ; les 249 autres relèvent toutes d'un autre cœur, avec sa propre famille infinie | **Calculé** ; la famille infinie de chacune est **vérifiée par Lean** |

@@ -2,7 +2,7 @@
 
 *[English version](THEOREM.md)* · *Olivier Cedrati et Claude (Anthropic), 28 décembre 2026.*
 
-**Statut :** le théorème du §2, le cas doré (§4), le critère (§6), la congruence (§7) et les familles du §8 sont **vérifiés par Lean** ([fichiers](lean/README.md)). Ce qui est seulement calculé ou conjecturé est signalé. Relu par des IA seulement.
+**Statut :** le théorème du §2, le cas doré (§4), le critère (§6), la congruence (§7) et le théorème du §8 sont **vérifiés par Lean** ([fichiers](lean/README.md)). Ce qui est seulement calculé ou conjecturé est signalé. Relu par des IA seulement.
 
 ## 1. Le cadre
 
@@ -167,7 +167,51 @@ Soient $c=g\cdot\infty$ et $c'=g'\cdot\infty$ deux fractions, et $P_c=gTg^{-1}$.
 
 Le côté gauche est la trace de $\gamma$. Chaque polynôme porte un tel nombre dans sa pente en $u=1$. Le même argument donne $a+a^\ast\equiv c+c^\ast$ pour deux nœuds, et $b-b^\ast\equiv d-d^\ast$ pour deux fractions. La condition n'est pas suffisante.
 
-## 8. D'autres cœurs, et des questions ouvertes
+## 8. Toute coïncidence est le début d'une famille infinie
+
+C'était une conjecture, énoncée après les recherches du §9. C'est maintenant un théorème, **vérifié par Lean** (`Germination.lean`).
+
+> **Théorème (germination).** Soient $A$ et $B$ deux matrices entières de déterminant 1 telles que
+> 
+> ```math
+> J(A)=u^{-1}\thinspace\Sigma(B),
+> ```
+> 
+> de premières colonnes $(a,s)$ et $(b,s)$, avec $|s|>2$. Alors $(A,B)$ est le premier terme d'une famille infinie de coïncidences, avec une infinité de dénominateurs. La famille est portée par une matrice $X$ qui commute avec $\rho(T)$. En $u=1$, $X$ est la translation de $t/m$, où $m=a-b\ne0$ et $t$ est un entier.
+
+Si les deux polynômes ne sont égaux qu'à une unité $\pm u^k$ près, on remplace $B$ par $\pm T^jB$ pour un $j$ convenable : la fraction ne change que d'un entier.
+
+*Preuve.* Posons $g_1=A(ST)^{-1}$, $g_2=B$ et $X=\rho(g_1)K_0-\rho(g_2)$.
+
+1. **Une coïncidence est un zéro.** D'après l'étape 1 du §3, le coin inférieur gauche de $X$ est $uJ(A)-\Sigma(B)$. Il est donc nul.
+2. **Le miroir donne le reste.** Notons par une barre l'échange de $u$ et $u^{-1}$, et posons
+```math
+F=\begin{pmatrix}1&-\delta\cr\delta&1\end{pmatrix}.
+```
+Pour toute matrice $g$,
+```math
+\overline{\rho(g)}\thinspace F=F\rho(g),\qquad \overline{K_0}\thinspace F=FK_0,\qquad\text{donc}\quad\overline{X}\thinspace F=FX.
+```
+Comme le coin inférieur gauche de $X$ et de $\bar X$ est nul, on obtient $X_{11}-X_{22}=\delta X_{12}$, ce qui dit que $X$ commute avec $\rho(T)$.
+3. **Le point de germination.** Posons $h=g_2^{-1}g_1$ et
+```math
+P=h\thinspace\tilde T\thinspace h^{-1},\qquad Q=g_1\thinspace\widetilde{(g_2^{-1}Tg_2)}\thinspace g_1^{-1}.
+```
+Soient $Y=\rho(g_1)K_0$ et $G=\rho(g_2)$, donc $X=Y-G$. Alors $XG^{-1}Y=YG^{-1}X$, car les deux valent $YG^{-1}Y-Y$. Avec $\rho(\tilde g)K_0=K_0\rho(g)$ et $X\rho(T)=\rho(T)X$, on obtient $X\rho(P)=\rho(Q)X$.
+4. **La famille.** D'après l'étape 3 du §3, les matrices
+```math
+A_n=Q^{-n}\thinspace g_1\thinspace\widetilde{P^n}\thinspace ST,\qquad B_n=Q^{-n}\thinspace g_2\thinspace P^n
+```
+vérifient $J(A_n)=u^{-1}\Sigma(B_n)$ pour tout $n$.
+5. **Elle ne s'arrête pas.** Le dénominateur de $A_n$ et de $B_n$ est $s+n\alpha-n^2m^2s^3$, pour un entier $\alpha$. Le coefficient de $n^2$ n'est pas nul : si $m=0$, les déterminants obligent $s$ à diviser 2. ∎
+
+**Exemple.** La coïncidence $5/(-2)$ avec $1/5$ donne $95/(-53)$ avec $54/95$, puis $445/(-258)$ avec $259/445$, et ainsi de suite. La coïncidence $19/(-7)$ avec $4/19$ donne les dénominateurs $19$, $51965$, $227411$...
+
+**Le point de germination est explicite.** $P$ fixe la fraction $h\cdot0$, dont le dénominateur est exactement $|m|\thinspace s$. Une recherche avait trouvé, pour 767 coïncidences, un point dont le dénominateur était lié à $s$ et au pas. Pour 755 d'entre elles, le dénominateur trouvé est $|m|\thinspace s$ (**calculé**). Les 12 autres en ont un plus petit.
+
+**Ce que le théorème ne dit pas.** Il part d'une coïncidence, et ne dit pas d'où viennent les premières. Il ne dit pas que la famille contient toutes les coïncidences qui ont la même matrice $X$.
+
+## 9. Autres cœurs, et questions ouvertes
 
 **Le cœur général** (**vérifié par Lean**, `seed_laurent`). Les étapes 3 et 4 marchent pour deux blocs du milieu quelconques. Chaque paire de blocs donne donc sa propre matrice $\Lambda$, et ses propres familles quand cette matrice est un entrelaceur.
 
@@ -187,7 +231,7 @@ Le côté gauche est la trace de $\gamma$. Chaque polynôme porte un tel nombre 
 
 **Les quatre derniers ont été trouvés en dernier.** Un exemple est le nœud $89/(-27)$ avec la fraction $20/89$ ; il vient de la paire $19/(-11)$ et $4/19$. Pour chacun de ces cœurs, le groupe engendré par $T$ et quelques copies entrelacées de $T$, appliqué à un petit nombre de points de départ, redonne tous les cas (**calculé**).
 
-**Chaque coïncidence connue est le début d'une famille infinie** (**vérifié par Lean**, `EveryFamily.lean`). Prenons une coïncidence, avec ses deux matrices $g_1$, $g_2$ et $X=\rho(g_1)K_0-\rho(g_2)$. Si deux matrices entières $p$, $q$ vérifient $X\rho(p)=\rho(q)X$, alors les paires $(p^n,q^n)$ donnent une coïncidence pour chaque $n$. Un petit programme vérifie cette égalité avec des polynômes exacts, et Lean prouve que ce programme est correct (`family_of_good`). Il a été appliqué à deux listes :
+**Avant le théorème du §8**, le même énoncé a été vérifié cas par cas (**vérifié par Lean**, `EveryFamily.lean`). Prenons une coïncidence, avec ses deux matrices $g_1$, $g_2$ et $X=\rho(g_1)K_0-\rho(g_2)$. Si deux matrices entières $p$, $q$ vérifient $X\rho(p)=\rho(q)X$, alors les paires $(p^n,q^n)$ donnent une coïncidence pour chaque $n$. Un petit programme vérifie cette égalité avec des polynômes exacts, et Lean prouve que ce programme est correct (`family_of_good`). Il a été appliqué à deux listes :
 
 | Liste | Coïncidences | Ce que Lean prouve pour chacune |
 | --- | --- | --- |
@@ -196,12 +240,8 @@ Le côté gauche est la trace de $\gamma$. Chaque polynôme porte un tel nombre 
 
 Lean ne dit pas que ces listes sont complètes. Cela vient des recherches (**calculé**).
 
-> **Conjecture.** Toute coïncidence entre un polynôme de Jones et un dénominateur quantique appartient à une famille infinie, portée par un entrelaceur qui agit comme une translation rationnelle.
-
 **Ouvert.**
 1. Y a-t-il d'autres bords pour le cœur du §2 ? Nous conjecturons que non.
-2. Toute coïncidence entre un polynôme de Jones et un dénominateur quantique vient-elle d'un cœur et d'un entrelaceur ? En dessous de 3 000, il y a 767 classes. Les 518 à reste torique sont toutes expliquées. Les 249 autres ont leur propre point de départ et une famille infinie (**vérifié par Lean** pour chacune). Il manque une preuve pour tout $s$.
-
-**Un motif** (**calculé**, 767 classes sur 767). Le point $c$ où l'entrelacement a lieu peut toujours être trouvé avec le dénominateur $s\thinspace q$ ou $2s\thinspace q$, où $s$ est le dénominateur de la paire de départ et $q$ celui de la translation. Pour 395 classes, $c$ est la fraction $b/s$ de la paire de départ elle-même, décalée d'un multiple de $1/m$. Nous ne savons pas pourquoi ; ce pourrait être le chemin vers une preuve de la conjecture.
+2. D'où viennent les premières coïncidences ? Les matrices $X$ se rangent en classes ; nous en connaissons beaucoup, sans savoir les décrire toutes.
 3. Quelles paires de fractions ont un point de départ, et pas seulement une matrice $\Lambda$ ?
 4. Y a-t-il une raison topologique, sur les nœuds eux-mêmes ?

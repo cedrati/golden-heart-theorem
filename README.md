@@ -7,7 +7,7 @@ Olivier Cedrati and Claude (Anthropic), December 2026.
 
 <p align="center"><img src="figures/formulas/9a3d152f23.svg" width="164" alt="J(A)=u^{-1}\,\Sigma(B)"></p>
 
-**In one sentence.** A rational knot has a polynomial (Jones), a fraction has another one (its quantum denominator). One theorem, checked by Lean, builds infinite families where the two are the same, and the golden ratio is its simplest case.
+**In one sentence.** A rational knot has a polynomial (Jones), a fraction has another one (its quantum denominator). One theorem, checked by Lean, builds infinite families where the two are the same, and the golden ratio is its simplest case. A second theorem says that this is general: **every** such coincidence starts an infinite family.
 
 <p align="center"><img src="figures/heart.svg" alt="A heart in the middle holds the central pattern: x+2, 1, x for the knot and x, x+4 for the fraction. The left flank is 2, 1 and the right flank is 3, on both rows. Below, an example: the Jones polynomial of the knot 89/(-32) and the quantum denominator of 35/89 have the same coefficients." width="860"></p>
 
@@ -61,7 +61,7 @@ For <i>p</i> = 1 the step is −1, a whole number, and Λ is just the matrix <
 | A matrix like Λ exists if and only if <i>JJ̄</i> is the same | **Checked by Lean** |
 | If the Jones polynomial of <i>s</i>/(−<i>a</i>) is the quantum denominator of <i>b</i>/<i>s</i>, up to a unit, then <i>a</i> + <i>a</i><sup>∗</sup> ≡ <i>b</i> − <i>b</i><sup>∗</sup> (mod <i>s</i>) | **Checked by Lean** |
 | The rule with multiples of <i>p</i> | Equivalence of the two groups **proved** on paper; reading of the flanks **computed**, no exception in 27,737 pairs |
-| Every coincidence between a knot and a fraction belongs to an infinite family of this kind | **Conjectured**. No exception is known. For two lists of known coincidences, **Lean checks** that each one starts an infinite family: 767 with <i>s</i> &lt; 3,000, and 741 with <i>s</i> &lt; 30,000 and <i>a</i> − <i>b</i> between 3 and 9. That the lists are complete is **computed** |
+| **Every** coincidence between a knot and a fraction, of denominator above 2, starts an infinite family, carried by a matrix that acts as a rational translation | **Checked by Lean**, for every denominator ([proof](THEOREM.md#8-every-coincidence-starts-an-infinite-family)). This was our conjecture |
 | There are no other flanks for this heart | **Conjectured**; computed up to denominator 3,000 |
 | Coincidences with <i>s</i> &lt; 30,000 and <i>a</i> − <i>b</i> = <i>p</i> between 3 and 9: there are 741. The theorem gives 516 of them, which are all those with a torus remainder. A second heart, with the same Λ, gives 71 more | **Computed**; both constructions are **checked by Lean**. The 154 others come from six more hearts of the same kind, whose families are **checked by Lean** too, so **none is left unexplained** in this range |
 | Below <i>s</i> = 3,000: all 518 classes with a torus remainder are explained; the 249 others all start from another heart with its own infinite family | **Computed**; the infinite family of each one is **checked by Lean** |
