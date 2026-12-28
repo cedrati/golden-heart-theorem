@@ -70,7 +70,7 @@ For $p=1$, $\Lambda=\rho(T^{-1})$. So $(g,T^{-1}g)$ is allowed for **every** $g$
 
 The condition $a(a+1)\equiv1 \pmod s$ is the equation of $1/\varphi$, the inverse of the golden ratio. So the [golden theorem](https://github.com/cedrati/jones-rational-coincidences/blob/main/golden/README.md) is the case $p=1$, with nothing left out.
 
-*Proof.* In terms of the reflection $\bar g$ (conjugation by $\mathrm{diag}(1,-1)$), $\tilde g=S\bar gS^{-1}$. This gives $AT^{-1}=g^{-1}(TS^{-1}TS)\bar g$. The matrix $TS^{-1}TS$ is $kU\bar k^{-1}$ with $U=ST$ and $k=T^{-1}S$, so $AT^{-1}=hU\bar h^{-1}$ with $h=g^{-1}k$. Every matrix $`\begin{pmatrix}a&b\cr s&a+1\end{pmatrix}`$ of determinant 1 has this form: this is a classical fact (class number one for $\mathbb Z[\varphi]$, with a unit of norm $-1$), proved in Lean by a Euclidean descent. ∎
+*Proof.* In terms of the reflection $\bar g$ (conjugation by $`\mathrm{diag}(1,-1)`$), $\tilde g=S\bar gS^{-1}$. This gives $AT^{-1}=g^{-1}(TS^{-1}TS)\bar g$. The matrix $TS^{-1}TS$ is $kU\bar k^{-1}$ with $U=ST$ and $k=T^{-1}S$, so $AT^{-1}=hU\bar h^{-1}$ with $h=g^{-1}k$. Every matrix $`\begin{pmatrix}a&b\cr s&a+1\end{pmatrix}`$ of determinant 1 has this form: this is a classical fact (class number one for $\mathbb Z[\varphi]$, with a unit of norm $-1$), proved in Lean by a Euclidean descent. ∎
 
 ## 5. The rule on continued fractions
 

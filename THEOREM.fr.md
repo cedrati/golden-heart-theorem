@@ -70,7 +70,7 @@ Pour $p=1$, $\Lambda=\rho(T^{-1})$. Donc $(g,T^{-1}g)$ est permise pour **tout**
 
 La condition $a(a+1)\equiv1 \pmod s$ est l'équation de $1/\varphi$, l'inverse du nombre d'or. Le [théorème doré](https://github.com/cedrati/jones-rational-coincidences/blob/main/golden/README.fr.md) est donc le cas $p=1$, sans rien oublier.
 
-*Preuve.* Avec la réflexion $\bar g$ (la conjugaison par $\mathrm{diag}(1,-1)$), on a $\tilde g=S\bar gS^{-1}$. Cela donne $AT^{-1}=g^{-1}(TS^{-1}TS)\bar g$. La matrice $TS^{-1}TS$ est $kU\bar k^{-1}$ avec $U=ST$ et $k=T^{-1}S$, donc $AT^{-1}=hU\bar h^{-1}$ avec $h=g^{-1}k$. Toute matrice $`\begin{pmatrix}a&b\cr s&a+1\end{pmatrix}`$ de déterminant 1 a cette forme : c'est un fait classique (nombre de classes un pour $\mathbb Z[\varphi]$, avec une unité de norme $-1$), prouvé en Lean par une descente d'Euclide. ∎
+*Preuve.* Avec la réflexion $\bar g$ (la conjugaison par $`\mathrm{diag}(1,-1)`$), on a $\tilde g=S\bar gS^{-1}$. Cela donne $AT^{-1}=g^{-1}(TS^{-1}TS)\bar g$. La matrice $TS^{-1}TS$ est $kU\bar k^{-1}$ avec $U=ST$ et $k=T^{-1}S$, donc $AT^{-1}=hU\bar h^{-1}$ avec $h=g^{-1}k$. Toute matrice $`\begin{pmatrix}a&b\cr s&a+1\end{pmatrix}`$ de déterminant 1 a cette forme : c'est un fait classique (nombre de classes un pour $\mathbb Z[\varphi]$, avec une unité de norme $-1$), prouvé en Lean par une descente d'Euclide. ∎
 
 ## 5. La règle sur les fractions continues
 

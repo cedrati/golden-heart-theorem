@@ -7,7 +7,7 @@ Twenty files, compiled from an empty folder with Lean 4.37.0 and Mathlib. No `so
 | File | Main statements |
 | --- | --- |
 | [`Heart.lean`](Heart.lean) | **The theorem.** `Adm` (the allowed pairs), `core_matrix` (the matrix $\Lambda$), `til_K0` (the twist), `Lam_T` and `Lam_P` (the intertwining), `adm_lam`, `core_laurent` ($J(A)=u^{-1}\Sigma(B)$ and the remainder), `core_any` (for any words with the same matrices) |
-| [`HeartExtras.lean`](HeartExtras.lean) | `defect_J` (the remainder is $J(L^p)$ or $u^{-1}J(L^{-p})$), `Lam_one` ($\Lambda=\rho(T^{-1})$ for $p=1$), `golden_core`, `core_vec_gen` (any heart) |
+| [`HeartExtras.lean`](HeartExtras.lean) | `defect_J` (the remainder is $J(L^p)$ or $`u^{-1}J(L^{-p})`$), `Lam_one` ($\Lambda=\rho(T^{-1})$ for $p=1$), `golden_core`, `core_vec_gen` (any heart) |
 | [`GoldenAll.lean`](GoldenAll.lean) | `golden_all`: every golden matrix comes from the theorem with $p=1$ |
 | [`Seed.lean`](Seed.lean) | The general form, for any starting point: `seed_vec`, `seed_adm`, `seed_laurent`. Two examples: `two_laurent` ($p=2$, any $g$) and `six_laurent` (the second heart, with $\Lambda$ of $p=3$ times the polynomial of the Hopf link) |
 | [`LambdaCriterion.lean`](LambdaCriterion.lean) | `criterion`, `necessary`, `trace_TP` (the trace is $2-J\bar J$), `jbar_eq` ($\bar J$ is $J$ with $u$ and $u^{-1}$ exchanged) |
