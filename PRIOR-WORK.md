@@ -21,7 +21,9 @@
 
 ## The closest neighbours
 
-Jouteur, Paris-Romaskevich and Thomas study the symmetries and the geometry of <i>q</i>-rationals, and announce work on related groups. The present results are in their field, and could be known to them.
+Jouteur, Paris-Romaskevich and Thomas study the symmetries and the geometry of <i>q</i>-rationals, and announce work on related groups. The present results are in their field, and could be known to them. Their paper on the uniqueness of <i>q</i>-rationals does not study when two different fractions, or two rational knots, share their polynomials.
+
+Morier-Genoud, Ovsienko and Veselov link <i>q</i>-rationals with the Burau representation of <i>B</i><sub>3</sub>, which is our <i>ρ</i>. They prove that its specialisation at a complex number <i>t</i> is faithful outside the annulus 3 − 2√2 ≤ |*t*| ≤ 3 + 2√2, and conjecture a smaller annulus. This is the open question closest to the two open classes of §9: all the zeros of their half <i>x</i> lie inside this annulus, between 0.84 and 1.19, where tools such as ping-pong do not apply. (This is also true of every class that gives coincidences, so it does not separate them.)
 
 ## References
 
@@ -35,5 +37,6 @@ Jouteur, Paris-Romaskevich and Thomas study the symmetries and the geometry of <
 - T. Kogiso, K. Miyamoto, X. Ren, M. Wakui, K. Yanagawa, *Arithmetic on q-deformed rational numbers*, 2025. [arXiv:2403.08446](https://arxiv.org/abs/2403.08446)
 - R. Lawrence, O. Rosenstein, *Jones rational coincidences*, 2021. [arXiv:2105.13897](https://arxiv.org/abs/2105.13897)
 - S. Morier-Genoud, V. Ovsienko, *q-deformed rationals and q-continued fractions*, 2020. [arXiv:1812.00170](https://arxiv.org/abs/1812.00170)
+- S. Morier-Genoud, V. Ovsienko, A. Veselov, *Burau representation of braid groups and q-rationals*, Int. Math. Res. Not. 2024(10). [arXiv:2309.04240](https://arxiv.org/abs/2309.04240)
 - D. Mullins, *The generalized Casson invariant for 2-fold branched covers of S³ and the Jones polynomial*, Topology 32, 1993.
 - C. Squier, *The Burau representation is unitary*, Proc. AMS 90(2), 1984.

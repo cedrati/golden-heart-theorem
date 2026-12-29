@@ -23,7 +23,7 @@
 
 Jouteur, Paris-Romaskevich and Thomas study the symmetries and the geometry of $q$-rationals, and announce work on related groups. The present results are in their field, and could be known to them. Their paper on the uniqueness of $q$-rationals does not study when two different fractions, or two rational knots, share their polynomials.
 
-Morier-Genoud, Ovsienko and Veselov link $q$-rationals with the Burau representation of $B_3$, which is our $\rho$. They prove that its specialisation at a complex number $t$ is faithful outside the annulus $3-2\sqrt2\le|t|\le3+2\sqrt2$, and conjecture a smaller annulus. This is the open question closest to the two open classes of §9: all the zeros of their half $x$ lie inside this annulus, between 0.84 and 1.19, where tools such as ping-pong do not apply. (This is also true of every class that gives coincidences, so it does not separate them.)
+Morier-Genoud, Ovsienko and Veselov link $q$-rationals with the Burau representation of $B_3$, which is our $\rho$. They prove that its specialisation at a complex number $t$ is faithful outside the annulus 3 − 2√2 ≤ |*t*| ≤ 3 + 2√2, and conjecture a smaller annulus. This is the open question closest to the two open classes of §9: all the zeros of their half $x$ lie inside this annulus, between 0.84 and 1.19, where tools such as ping-pong do not apply. (This is also true of every class that gives coincidences, so it does not separate them.)
 
 ## References
 
