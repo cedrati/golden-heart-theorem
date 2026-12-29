@@ -280,6 +280,8 @@ So replacing the pair (<i>c</i>,<i>c</i>′) by (<i>E</i>·<i>c</i>,<i>E</i>·<i
 
 **Parity** ([research/11-parallel-agents/E2](research/11-parallel-agents/E2/REPORT.md)). If the sum of the word is even (<i>E</i> mod 2 is an involution), then <i>d</i><sub>2</sub>(<i>c</i>) is odd for every admissible <i>c</i>, so the class gives no coincidence: this covers 571 of the 1,309 classes at once (**written proof**, whose finite core is **checked by Lean**). The twins have an odd sum and <i>E</i> ≡ <i>I</i> mod 2, and no 2-adic invariant of <i>E</i> can exclude them (**written proof**).
 
+**A far search** ([research/11-parallel-agents/S2](research/11-parallel-agents/S2/REPORT.md)). Parametrising the candidates by the common determinant <i>n</i> of the two knots, and computing <i>d</i><sub>2</sub> exactly in <i>O</i>(log <i>n</i>), there is no zero of <i>d</i><sub>2</sub>, hence no coincidence, for the two open classes up to <i>n</i> = 10<sup>11</sup>: 516,767,887 candidates each (**computed**; the method finds again every known coincidence of the fertile classes tried). Two completeness assumptions are only computed: that every candidate lies in the form class of agent T, and that <i>n</i> is prime to <i>a</i> − <i>b</i>. The values of <i>d</i><sub>2</sub> fall on discrete levels, all multiples of 240; level 0 never appears and |<i>d</i><sub>2</sub>| ≥ 1680 throughout, while every fertile class reaches level 0.
+
 **Open.**
 1. Are there other flanks for the heart of §2? We conjecture that there are none.
 2. Where do the first coincidences come from? Two necessary conditions are known (above), and the exact form of the question (`Converse.lean`). Whether the two conditions are sufficient is open; the two classes of <i>a</i> − <i>b</i> = 28 are the test.
