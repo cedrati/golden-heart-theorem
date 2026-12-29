@@ -213,6 +213,8 @@ vérifient $J(A_n)=u^{-1}\Sigma(B_n)$ pour tout $n$.
 
 **Étape 5. Elle ne s'arrête pas.** Le dénominateur de $A_n$ et de $B_n$ est $s+n\alpha-n^2m^2s^3$, pour un entier $\alpha$. Le coefficient de $n^2$ n'est pas nul : si $m=0$, les déterminants obligent $s$ à diviser 2. ∎
 
+**Des nœuds, pas seulement des dénominateurs** (**vérifié par Lean**, `Knots.lean`). Un dénominateur pair donne un entrelacs à deux composantes. Si $s$ est impair, les termes de rang pair gardent un dénominateur impair, $s+2n\alpha-4n^2m^2s^3$, et prennent une infinité de valeurs. Comme $|s|$ est le déterminant du nœud rationnel $s/(-a)$ (un invariant classique), la famille contient une infinité de nœuds rationnels distincts, et une infinité de fractions distinctes.
+
 **Exemple.** La coïncidence $5/(-2)$ avec $1/5$ donne $95/(-53)$ avec $54/95$, puis $445/(-258)$ avec $259/445$, et ainsi de suite. La coïncidence $19/(-7)$ avec $4/19$ donne les dénominateurs $19$, $51965$, $227411$...
 
 **Le point de germination est explicite.** $P$ fixe la fraction $h\cdot0$, dont le dénominateur est exactement $|m|\thinspace s$. Une recherche avait trouvé, pour 767 coïncidences, un point dont le dénominateur était lié à $s$ et au pas. Pour 755 d'entre elles, le dénominateur trouvé est $|m|\thinspace s$ (**calculé**). Les 12 autres en ont un plus petit.

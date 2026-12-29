@@ -213,6 +213,8 @@ satisfy $J(A_n)=u^{-1}\Sigma(B_n)$ for every $n$.
 
 **Step 5. It does not stop.** The denominator of $A_n$ and $B_n$ is $s+n\alpha-n^2m^2s^3$, for an integer $\alpha$. The coefficient of $n^2$ is not zero: if $m=0$, the determinants force $s$ to divide 2. ∎
 
+**Knots, not only denominators** (**checked by Lean**, `Knots.lean`). An even denominator gives a link with two components. If $s$ is odd, the terms of even rank keep an odd denominator, $s+2n\alpha-4n^2m^2s^3$, and take infinitely many values. Since $|s|$ is the determinant of the rational knot $s/(-a)$ (a classical invariant), the family contains infinitely many distinct rational knots, and infinitely many distinct fractions.
+
 **Example.** The coincidence $5/(-2)$ with $1/5$ gives $95/(-53)$ with $54/95$, then $445/(-258)$ with $259/445$, and so on. The coincidence $19/(-7)$ with $4/19$ gives the denominators $19$, $51965$, $227411$...
 
 **The germination point is explicit.** $P$ fixes the fraction $h\cdot0$, whose denominator is exactly $|m|\thinspace s$. A search had found, for 767 coincidences, a point with a denominator linked to $s$ and to the step. For 755 of them, the denominator found is $|m|\thinspace s$ (**computed**). The 12 others have a smaller one.

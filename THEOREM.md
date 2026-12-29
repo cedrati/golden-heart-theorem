@@ -200,6 +200,8 @@ satisfy <i>J</i>(<i>A</i><sub><i>n</i></sub>) = <i>u</i><sup>−1</sup>Σ(<i>B
 
 **Step 5. It does not stop.** The denominator of <i>A</i><sub><i>n</i></sub> and <i>B</i><sub><i>n</i></sub> is <i>s</i> + <i>nα</i> − <i>n</i><sup>2</sup><i>m</i><sup>2</sup><i>s</i><sup>3</sup>, for an integer <i>α</i>. The coefficient of <i>n</i><sup>2</sup> is not zero: if <i>m</i> = 0, the determinants force <i>s</i> to divide 2. ∎
 
+**Knots, not only denominators** (**checked by Lean**, `Knots.lean`). An even denominator gives a link with two components. If <i>s</i> is odd, the terms of even rank keep an odd denominator, <i>s</i> + 2<i>nα</i> − 4<i>n</i><sup>2</sup><i>m</i><sup>2</sup><i>s</i><sup>3</sup>, and take infinitely many values. Since |<i>s</i>| is the determinant of the rational knot <i>s</i>/(−<i>a</i>) (a classical invariant), the family contains infinitely many distinct rational knots, and infinitely many distinct fractions.
+
 **Example.** The coincidence 5/(−2) with 1/5 gives 95/(−53) with 54/95, then 445/(−258) with 259/445, and so on. The coincidence 19/(−7) with 4/19 gives the denominators 19, 51965, 227411...
 
 **The germination point is explicit.** <i>P</i> fixes the fraction <i>h</i>·0, whose denominator is exactly |<i>m</i>| <i>s</i>. A search had found, for 767 coincidences, a point with a denominator linked to <i>s</i> and to the step. For 755 of them, the denominator found is |<i>m</i>| <i>s</i> (**computed**). The 12 others have a smaller one.

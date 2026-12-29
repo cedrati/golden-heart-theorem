@@ -200,6 +200,8 @@ vérifient <i>J</i>(<i>A</i><sub><i>n</i></sub>) = <i>u</i><sup>−1</sup>Σ(<
 
 **Étape 5. Elle ne s'arrête pas.** Le dénominateur de <i>A</i><sub><i>n</i></sub> et de <i>B</i><sub><i>n</i></sub> est <i>s</i> + <i>nα</i> − <i>n</i><sup>2</sup><i>m</i><sup>2</sup><i>s</i><sup>3</sup>, pour un entier <i>α</i>. Le coefficient de <i>n</i><sup>2</sup> n'est pas nul : si <i>m</i> = 0, les déterminants obligent <i>s</i> à diviser 2. ∎
 
+**Des nœuds, pas seulement des dénominateurs** (**vérifié par Lean**, `Knots.lean`). Un dénominateur pair donne un entrelacs à deux composantes. Si <i>s</i> est impair, les termes de rang pair gardent un dénominateur impair, <i>s</i> + 2<i>nα</i> − 4<i>n</i><sup>2</sup><i>m</i><sup>2</sup><i>s</i><sup>3</sup>, et prennent une infinité de valeurs. Comme |<i>s</i>| est le déterminant du nœud rationnel <i>s</i>/(−<i>a</i>) (un invariant classique), la famille contient une infinité de nœuds rationnels distincts, et une infinité de fractions distinctes.
+
 **Exemple.** La coïncidence 5/(−2) avec 1/5 donne 95/(−53) avec 54/95, puis 445/(−258) avec 259/445, et ainsi de suite. La coïncidence 19/(−7) avec 4/19 donne les dénominateurs 19, 51965, 227411...
 
 **Le point de germination est explicite.** <i>P</i> fixe la fraction <i>h</i>·0, dont le dénominateur est exactement |<i>m</i>| <i>s</i>. Une recherche avait trouvé, pour 767 coïncidences, un point dont le dénominateur était lié à <i>s</i> et au pas. Pour 755 d'entre elles, le dénominateur trouvé est |<i>m</i>| <i>s</i> (**calculé**). Les 12 autres en ont un plus petit.
