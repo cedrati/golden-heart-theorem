@@ -1,0 +1,2 @@
+(1, 9, 11, 2, 2) strip reps 25 admissible layer-1 tested 9183 zeros 0
+(1, 2, 2, 11, 9) strip reps 25 admissible layer-1 tested 9796 zeros 0

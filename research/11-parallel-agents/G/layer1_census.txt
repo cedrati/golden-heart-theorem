@@ -1,0 +1,42 @@
+11	1 2 2 2 6	adm_strip=1	layer1_tested=5952	soils=2	-2/11->3/1 cf=[-1, 1, 4, 2]|[3]; -2/11->3/1 cf=[-1, 1, 4, 2]|[3]
+11	1 6 2 2 2	adm_strip=1	layer1_tested=5952	soils=2	-2/1->13/11 cf=[-2]|[1, 5, 2]; -2/1->13/11 cf=[-2]|[1, 5, 2]
+15	1 1 1 7 9	adm_strip=2	layer1_tested=2344	soils=0	
+15	1 1 1 9 7	adm_strip=1	layer1_tested=2344	soils=0	
+17	1 1 1 1 3 2 6	adm_strip=1	layer1_tested=4651	soils=1	-7/44->-3/1 cf=[-1, 1, 5, 3, 2]|[-3]
+17	1 1 1 1 6 2 3	adm_strip=1	layer1_tested=4649	soils=1	-37/128->-3/7 cf=[-1, 1, 2, 2, 5, 1, 2]|[-1, 1, 1, 3]
+18	1 1 1 2 2 2 6	adm_strip=1	layer1_tested=4889	soils=0	
+18	1 1 1 6 2 2 2	adm_strip=1	layer1_tested=4892	soils=0	
+21	1 6 1 6 7	adm_strip=0	layer1_tested=2121	soils=1	-5/11->65/56 cf=[-1, 1, 1, 5]|[1, 6, 4, 2]
+21	1 6 1 7 6	adm_strip=0	layer1_tested=2288	soils=0	
+24	1 1 2 1 6 3 3	adm_strip=1	layer1_tested=1501	soils=0	
+24	1 1 2 3 4 1 5	adm_strip=1	layer1_tested=1333	soils=0	
+24	1 1 3 3 6 1 2	adm_strip=2	layer1_tested=1335	soils=0	
+24	1 1 5 1 4 3 2	adm_strip=1	layer1_tested=1334	soils=0	
+25	1 1 1 1 2 3 2 1 3	adm_strip=0	layer1_tested=2496	soils=0	
+25	1 1 1 1 2 8 5	adm_strip=2	layer1_tested=2881	soils=0	
+25	1 1 1 1 3 1 2 3 2	adm_strip=0	layer1_tested=2496	soils=0	
+25	1 1 1 1 5 8 2	adm_strip=1	layer1_tested=3072	soils=1	-29/62->3/5 cf=[-1, 1, 1, 7, 4]|[0, 1, 1, 2]
+25	1 1 1 2 2 3 1 1 3	adm_strip=0	layer1_tested=2496	soils=2	-71/253->-3/10 cf=[-1, 1, 2, 1, 1, 3, 2, 4]|[-1, 1, 2, 3]; -71/253->-3/10 cf=[-1, 1, 2, 1, 1, 3, 2, 4]|[-1, 1, 2, 3]
+25	1 1 1 3 1 1 3 2 2	adm_strip=0	layer1_tested=2496	soils=2	-11/27->1/2 cf=[-1, 1, 1, 2, 5]|[0, 2]; -11/27->1/2 cf=[-1, 1, 1, 2, 5]|[0, 2]
+25	1 2 1 2 2 3 6	adm_strip=1	layer1_tested=2688	soils=0	
+25	1 2 1 6 3 2 2	adm_strip=1	layer1_tested=2691	soils=0	
+27	1 1 1 1 2 2 2 2 3	adm_strip=0	layer1_tested=1628	soils=0	
+27	1 1 1 1 3 2 2 2 2	adm_strip=0	layer1_tested=1629	soils=0	
+28	1 1 1 2 1 2 1 2 6	adm_strip=0	layer1_tested=2206	soils=2	-2/11->7/4 cf=[-1, 1, 4, 2]|[1, 1, 3]; -2/11->7/4 cf=[-1, 1, 4, 2]|[1, 1, 3]
+28	1 1 1 6 2 1 2 1 2	adm_strip=0	layer1_tested=1837	soils=2	-2/1->37/24 cf=[-2]|[1, 1, 1, 5, 2]; -2/1->37/24 cf=[-2]|[1, 1, 1, 5, 2]
+29	1 1 1 2 1 5 1 2 3	adm_strip=0	layer1_tested=3398	soils=2	-94/315->-3/11 cf=[-1, 1, 2, 2, 1, 5, 1, 1, 2]|[-1, 1, 2, 1, 2]; -94/315->-3/11 cf=[-1, 1, 2, 2, 1, 5, 1, 1, 2]|[-1, 1, 2, 1, 2]
+29	1 1 1 3 2 1 5 1 2	adm_strip=0	layer1_tested=3396	soils=2	-19/54->-2/1 cf=[-1, 1, 1, 1, 5, 3]|[-2]; -19/54->-2/1 cf=[-1, 1, 1, 1, 5, 3]|[-2]
+31	1 1 1 1 1 1 1 2 2 2 2	adm_strip=0	layer1_tested=2807	soils=0	
+31	1 1 3 1 6 4 3	adm_strip=1	layer1_tested=3370	soils=0	
+31	1 1 3 4 6 1 3	adm_strip=2	layer1_tested=3371	soils=0	
+31	1 1 3 5 1 5 3	adm_strip=0	layer1_tested=3559	soils=1	-122/387->-3/13 cf=[-1, 1, 2, 5, 1, 4, 4]|[-1, 1, 3, 3]
+31	1 2 2 7 3 1 3	adm_strip=1	layer1_tested=3372	soils=1	-112/421->-3/14 cf=[-1, 1, 2, 1, 3, 6, 1, 3]|[-1, 1, 3, 1, 2]
+31	1 3 1 3 7 2 2	adm_strip=1	layer1_tested=3372	soils=1	-64/157->11/2 cf=[-1, 1, 1, 2, 4, 1, 5]|[5, 2]
+31	3 3 3 5 5	adm_strip=0	layer1_tested=3564	soils=2	-2/1->53/16 cf=[-2]|[3, 3, 5]; -2/1->53/16 cf=[-2]|[3, 3, 5]
+32	1 2 2 4 6 1 3	adm_strip=2	layer1_tested=2062	soils=0	
+32	1 3 1 6 4 2 2	adm_strip=1	layer1_tested=2435	soils=0	
+33	1 1 1 1 1 1 1 1 2 1 1 1 2	adm_strip=0	layer1_tested=1105	soils=2	-14/37->1/2 cf=[-1, 1, 1, 1, 1, 1, 4]|[0, 2]; -14/37->1/2 cf=[-1, 1, 1, 1, 1, 1, 4]|[0, 2]
+33	1 1 1 3 3 6 4	adm_strip=1	layer1_tested=1318	soils=1	-29/120->-5/1 cf=[-1, 1, 3, 7, 4]|[-5]
+33	1 1 1 4 6 3 3	adm_strip=1	layer1_tested=1427	soils=1	-376/1247->-11/38 cf=[-1, 1, 2, 3, 6, 3, 1, 4]|[-1, 1, 2, 2, 5]
+33	1 2 1 5 1 6 5	adm_strip=0	layer1_tested=1324	soils=0	
+33	1 2 1 5 6 1 5	adm_strip=0	layer1_tested=1540	soils=1	-21/121->11/4 cf=[-1, 1, 4, 1, 3, 5]|[2, 1, 3]

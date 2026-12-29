@@ -1,0 +1,8 @@
+('GIVES', 'adm=0', 'nopair', '-') 18
+('GIVES', 'adm>0', 'pair', '-') 24
+('GIVES', 'adm>0', 'pair', 'd2zero') 124
+('NONE', 'adm=0', 'nopair', '-') 673
+('NONE', 'adm>0', 'nopair', '-') 226
+('NONE', 'adm>0', 'pair', '-') 242
+('OPEN', 'adm=0', 'nopair', '-') 2
+[('2', '4', 'NONE', [{'c': (-1, 3), 'cp': (-1, 1), 'd2': -3, 'cp_in_strip': True}]), ('4', '16', 'NONE', [{'c': (-1, 13), 'cp': (-1, 3), 'd2': 105, 'cp_in_strip': True}]), ('4', '1 1 1 1 2', 'NONE', [{'c': (-1, 2), 'cp': (1, 0), 'd2': -3, 'cp_in_strip': True}]), ('5', '25', 'NONE', [{'c': (-1, 21), 'cp': (-1, 4), 'd2': 672, 'cp_in_strip': True}]), ('6', '36', 'NONE', [{'c': (-1, 31), 'cp': (-1, 5), 'd2': 2625, 'cp_in_strip': True}]), ('6', '1 1 17', 'NONE', [{'c': (-1, 15), 'cp': (-1, 2), 'd2': 288, 'cp_in_strip': True}]), ('6', '1 1 2 2 2', 'NONE', [{'c': (-2, 5), 'cp': (0, 1), 'd2': 3, 'cp_in_strip': True}]), ('7', '49', 'NONE', [{'c': (-1, 43), 'cp': (-1, 6), 'd2': 7872, 'cp_in_strip': True}]), ('8', '64', 'NONE', [{'c': (-1, 57), 'cp': (-1, 7), 'd2': 19845, 'cp_in_strip': True}]), ('8', '1 1 31', 'NONE', [{'c': (-1, 28), 'cp': (-1, 3), 'd2': 2400, 'cp_in_strip': True}])]

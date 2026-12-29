@@ -1,0 +1,12 @@
+('GIVES', 'nonrev', 'adm0') 14
+('GIVES', 'nonrev', 'adm>0') 86
+('GIVES', 'rev', 'adm0') 4
+('GIVES', 'rev', 'adm>0') 62
+('NONE', 'nonrev', 'adm0') 657
+('NONE', 'nonrev', 'adm>0') 335
+('NONE', 'rev', 'adm0') 16
+('NONE', 'rev', 'adm>0') 133
+('OPEN', 'nonrev', 'adm0') 2
+(1, 9, 11, 2, 2) reversible False two palindromes None sum 25 len 5
+(2, 2, 5, 5, 5) reversible True two palindromes ((2, 2), (5, 5, 5)) sum 19 len 5
+(1, 2, 2, 11, 9) reversible False two palindromes None sum 25 len 5

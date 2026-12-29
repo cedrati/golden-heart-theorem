@@ -104,3 +104,13 @@ Four agents (**Q**, **Q-lean**, **LQ**, **K**); main results checked again by th
 - **Negative** (**written argument** and **computed**): neither the order, nor the genus, nor being principal, nor the content predicts GIVES, NONE or OPEN over the 1,309 classes. The twins have the same order and genus as the fertile class (1,1,1,2,1,2,1,2,6).
 - **A genus obstruction, partial** (**written proof**, from the formula of agents K and P): if *d*<sub>2</sub> = 0 then 5 divides 12*n*(*n*² − 1); so in a class where the genus character χ<sub>5</sub> is −1, every zero has 5 | *n*. It does **not** apply to the twins (χ<sub>5</sub> = +1), and no other modulus tried forbids a zero for them.
 - **Scale** (**computed**): the twins have no zero on their 1,036 admissible pairs (*n*, *Y*) with *n* ≤ 200,000. This is only moderate evidence: the fertile class (1,1,1,7,9) (*m* = 15) has its first coincidence at *n* = 56,281, its 270th pair.
+
+## Agent G: the Farey strip of the axis of *E*
+
+[`G/`](G/REPORT.md). The strip is the set of vertices of the Farey triangles crossed by the axis of *E* (the convergents and intermediate fractions of the fixed point [*w̄*]); it is stable under *E* and finite modulo *E* (**written proof**), so testing it is a finite exact computation.
+
+- Rule B, "the first soil is an admissible vertex of the strip, and so is its partner", holds for 124 of the 166 fertile classes (**computed**). For the cousin (2,2,5,5,5), the soil 5/2 = [2;2] and its partner [2;2,5,5] are prefixes of the word.
+- **The twins and their mirror have no admissible vertex in their strip at all**, for every rotation of the word (**computed**, exact; checked again by the main session). So rule B gives no candidate.
+- **But this is not a proof**: 18 fertile classes also have no admissible vertex in their strip (for instance (3,3,3,5,5) and (1,1,1,2,1,2,1,2,6)), and their soils lie at Farey distance 1 or 2 from the strip. The first layer around the twins' strip (about 19,000 admissible points, |*k*| ≤ 10⁴) has no zero of *d*<sub>2</sub> (**computed**).
+- Reversing the word transposes *E*; the twins are not reversible (their class and the mirror's are inverse), the cousin is, but 100 fertile classes are not reversible either (**computed**): no conclusion.
+- Next step: bound the Farey distance of the soils to the strip for the 18 "off-strip" fertile classes; a bounded rule (layer 2) would give a finite test for the twins (**conjecture**).
