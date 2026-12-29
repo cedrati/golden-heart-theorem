@@ -1,0 +1,40 @@
+== neutral: v2(m)
+   1 {'GIVES': 30, 'NONE': 74}
+   2 {'GIVES': 19, 'NONE': 77, 'OPEN': 2}
+   3 {'NONE': 75, 'GIVES': 14}
+   4 {'NONE': 8, 'GIVES': 4}
+   5 {'NONE': 53, 'GIVES': 11}
+== neutral: k = v2(content(E-I))
+   1 {'GIVES': 78, 'NONE': 287, 'OPEN': 2}
+== neutral: (k, charpoly of (E-I)/2^k mod 2)
+   (1, (1, 0)) {'GIVES': 48, 'NONE': 213, 'OPEN': 2}
+   (1, (1, 1)) {'GIVES': 30, 'NONE': 74}
+== neutral: E mod 4 up to GL2 conjugacy
+   (1, 0, 0, 3) {'GIVES': 48, 'NONE': 213, 'OPEN': 2}
+   (1, 2, 2, 3) {'GIVES': 30, 'NONE': 74}
+== neutral: E mod 8 up to GL2 conjugacy
+   (1, 0, 0, 7) {'GIVES': 48, 'NONE': 213, 'OPEN': 2}
+   (1, 2, 6, 3) {'GIVES': 30, 'NONE': 74}
+== neutral: v2(gcd d2 over 40 pts)
+   4 {'GIVES': 63, 'NONE': 256, 'OPEN': 2}
+   5 {'NONE': 31, 'GIVES': 14}
+   99 {'GIVES': 1}
+== neutral: (v2m, v2g)
+   (1, 4) {'GIVES': 15, 'NONE': 43}
+   (1, 5) {'NONE': 31, 'GIVES': 14}
+   (1, 99) {'GIVES': 1}
+   (2, 4) {'GIVES': 19, 'NONE': 77, 'OPEN': 2}
+   (3, 4) {'NONE': 75, 'GIVES': 14}
+   (4, 4) {'NONE': 8, 'GIVES': 4}
+   (5, 4) {'NONE': 53, 'GIVES': 11}
+== ord3: v2(gcd d2)
+   4 {'GIVES': 87, 'NONE': 283}
+   99 {'GIVES': 1}
+== inv: v2(m)
+   1 {'NONE': 308}
+   2 {'NONE': 98}
+   3 {'NONE': 89}
+   4 {'NONE': 12}
+   5 {'NONE': 64}
+OPEN [1, 9, 11, 2, 2] m 28 k 1 cp (1, 0) v2m 2 gcd d2 240 c4 (1, 0, 0, 3) c8 (1, 0, 0, 7) odd8 (0, 1, 2, 3, 4, 5, 6, 7)
+OPEN [1, 2, 2, 11, 9] m 28 k 1 cp (1, 0) v2m 2 gcd d2 240 c4 (1, 0, 0, 3) c8 (1, 0, 0, 7) odd8 (0, 1, 2, 3, 4, 5, 6, 7)

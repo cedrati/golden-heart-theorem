@@ -1,0 +1,4 @@
+classes per type Counter({('inv', 0, 0): 571, ('ord3', 1, 1): 371, ('id', 1, 0): 367})
+min points per class 40
+(type, d2 mod 4) counts [(('id', 0), 14680), (('inv', 1), 11295), (('inv', 3), 11545), (('ord3', 0), 14840)]
+violations 0 []
