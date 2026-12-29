@@ -14,6 +14,7 @@
 | [`8-lean-tables/`](8-lean-tables/) | The programs that write the data for Lean: `scan.py` and `scan2.py` find the two parabolics of each coincidence, `emit.py` and `mkfinal.py` write the tables, `gen.py` and `mk.py` write `NewHearts.lean` |
 | [`9-germination/`](9-germination/) | The test of the explicit point $h\cdot0$ on 1,508 coincidences modulo two large primes (`test_formula.py`), and an independent check with exact polynomials (`exact_check.py`), before and after the Lean proof. `check_germ.py` runs alone: it finds the 220 coincidences below 120 again, with exact polynomials, and checks the three equalities of the proof for each one; they fail for 300 pairs that are not coincidences |
 | [`10-first-seeds/`](10-first-seeds/README.md) | Which classes give the first coincidences, for $a-b$ from 1 to 34: the programs, the predictions, and a [plain table](10-first-seeds/classes.tsv) of the 1,309 classes with the reason for each exclusion |
+| [`11-parallel-agents/`](11-parallel-agents/README.md) | Six agents on the two open classes: the integer *d*<sub>2</sub>(*c*) that a coincidence forces to vanish, the field of degree 13, the structure of the starting points, the test at the centre, an audit of the framework, and the literature |
 
 The steps before the theorem are in [jones-rational-coincidences](https://github.com/cedrati/jones-rational-coincidences/tree/main/research): the golden family, the families F1 to F5, and the census below 3,000.
 

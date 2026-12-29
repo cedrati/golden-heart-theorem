@@ -1,0 +1,10 @@
+(1, 9, 11, 2, 2) K 3 B 7 profondeur 20 candidats admissibles 2155 zeros mod p [] 12s
+(9, 11, 2, 2, 1) K 3 B 7 profondeur 20 candidats admissibles 2178 zeros mod p [] 12s
+(11, 2, 2, 1, 9) K 3 B 7 profondeur 20 candidats admissibles 1989 zeros mod p [] 14s
+(2, 2, 1, 9, 11) K 3 B 7 profondeur 20 candidats admissibles 2208 zeros mod p [] 18s
+(2, 1, 9, 11, 2) K 3 B 7 profondeur 20 candidats admissibles 2218 zeros mod p [] 22s
+(1, 2, 2, 11, 9) K 3 B 7 profondeur 20 candidats admissibles 2228 zeros mod p [] 18s
+(2, 2, 11, 9, 1) K 3 B 7 profondeur 20 candidats admissibles 2254 zeros mod p [] 15s
+(2, 11, 9, 1, 2) K 3 B 7 profondeur 20 candidats admissibles 2100 zeros mod p [] 14s
+(11, 9, 1, 2, 2) K 3 B 7 profondeur 20 candidats admissibles 1914 zeros mod p [] 10s
+(9, 1, 2, 2, 11) K 3 B 7 profondeur 20 candidats admissibles 2069 zeros mod p [] 12s

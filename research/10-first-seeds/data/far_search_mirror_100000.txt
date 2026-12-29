@@ -1,0 +1,6 @@
+# rotation, e, N (N=-1: nothing found), number of candidates tested; starting points from 20,000 to 100,000, word (1,2,2,11,9)
+0 0 -1 312641043
+1 0 -1 312659107
+2 0 -1 312646313
+3 0 -1 312663969
+4 0 -1 312646324
