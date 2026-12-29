@@ -17,6 +17,7 @@ Six Claude agents worked in parallel on the two open classes of *a* − *b* = 28
 
 - every value of *d*<sub>2</sub>(*c*) is a multiple of 240;
 - the smallest absolute value is 1,680 = 7 · 240, and it comes back again and again (*c* = 17/15, −5/17, −73/181, −43/219, −97/397, 491/453, …); the values 240, 480, …, 1,440 never occur;
+- the factor 240 is not special to the open class: over 24 other classes, fertile and sterile alike, the gcd of the values of *d*<sub>2</sub> is 3, 15, 48, 96 or 240 depending on the class (`C/d2_gcd_classes.py`); so it says nothing about a link with the Eisenstein series *E*<sub>4</sub> or the lattice *E*<sub>8</sub>;
 - *d*<sub>2</sub>/240 is congruent to 0, 1 or −1 modulo 7, never to ±2 or ±3; this does not exclude 0;
 - so a bound of the form \|*d*<sub>2</sub>(*c*)\| ≥ *C* · *N*, proposed by ChatGPT, is false: \|*d*<sub>2</sub>\|/*N* goes down to 1.7 for *N* < 1,000 and has no positive lower bound.
 
