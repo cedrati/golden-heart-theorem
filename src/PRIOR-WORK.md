@@ -25,6 +25,8 @@ Jouteur, Paris-Romaskevich and Thomas study the symmetries and the geometry of $
 
 Morier-Genoud, Ovsienko and Veselov link $q$-rationals with the Burau representation of $B_3$, which is our $\rho$. They prove that its specialisation at a complex number $t$ is faithful outside the annulus 3 − 2√2 ≤ |*t*| ≤ 3 + 2√2, and conjecture a smaller annulus. This is the open question closest to the two open classes of §9: all the zeros of their half $x$ lie inside this annulus, between 0.84 and 1.19, where tools such as ping-pong do not apply. (This is also true of every class that gives coincidences, so it does not separate them.)
 
+Our quantum vectors **are** the $q$-rationals of Morier-Genoud and Ovsienko, with $q=u^2$: $\rho(g)e_1$ is proportional to $([g\cdot\infty]_q\,u,\;1)$ (**checked by Lean**, `QRational.lean`). Ovsienko's *q-deformed cross-ratio* (2026) is the closest recent work to the integer $d_2$ of §9. He shows that matrices of determinant $-1$ exchange $q$ and $q^{-1}$ and change the sign of the odd coefficients, which is the same phenomenon as our mirror (`Mirror.lean`), and his second-order coefficient of $[x]_{e^h}$ contains Apostol's weight-4 Dedekind sum $s_3$, as our $d_2$ does. He gives no bound and no nonvanishing result for these coefficients. A Hecke relation for Apostol's sums (Knopp; Parson and Rosen, as quoted by Fukuhara) may explain the factor $196=14^2$ in the Hecke-type form of $d_2$, and Girstmair studies equalities between classical Dedekind sums, a possible model. A literature search by an agent ([research/11-parallel-agents/LQ](research/11-parallel-agents/LQ/REPORT.md)) found no statement that $d_2$ never vanishes, nor any proof or disproof of the conjecture of Lawrence and Rosenstein.
+
 ## References
 
 - M. Eisermann, C. Lamm, *A refined Jones polynomial for symmetric unions*, Osaka J. Math. 48, 2011. [arXiv:0802.2283](https://arxiv.org/abs/0802.2283)
@@ -40,3 +42,6 @@ Morier-Genoud, Ovsienko and Veselov link $q$-rationals with the Burau representa
 - S. Morier-Genoud, V. Ovsienko, A. Veselov, *Burau representation of braid groups and q-rationals*, Int. Math. Res. Not. 2024(10). [arXiv:2309.04240](https://arxiv.org/abs/2309.04240)
 - D. Mullins, *The generalized Casson invariant for 2-fold branched covers of S³ and the Jones polynomial*, Topology 32, 1993.
 - C. Squier, *The Burau representation is unitary*, Proc. AMS 90(2), 1984.
+- V. Ovsienko, *The q-deformed cross-ratio: modular invariants and Coxeter friezes*, 2026. [arXiv:2609.10999](https://arxiv.org/abs/2609.10999)
+- S. Fukuhara, *Hecke operators on weighted Dedekind symbols*, 2004 (quotes the Hecke relations of Knopp and of Parson–Rosen). [arXiv:math/0412090](https://arxiv.org/abs/math/0412090)
+- K. Girstmair, *On the equality of Dedekind sums*, 2021. [arXiv:2102.06374](https://arxiv.org/abs/2102.06374)

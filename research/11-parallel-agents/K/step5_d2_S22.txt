@@ -1,0 +1,5 @@
+(1, 3, 3) c 177 desaccords 0 sols avec d2=0 17
+(1, 2, 2) c 176 desaccords 0 sols avec d2=0 48
+(3, 3, 3) c 173 desaccords 0 sols avec d2=0 58
+(1, 1, 7) c 174 desaccords 0 sols avec d2=0 4
+jumelles 60 c (N<=60): desaccords avec D_c : 0  avec |d2| du pkl : 0
