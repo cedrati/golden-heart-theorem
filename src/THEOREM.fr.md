@@ -280,7 +280,7 @@ h\ \text{est l'ADN d'une coïncidence}\iff M e_1=z\thinspace v_c\ \text{pour une
 
 La coïncidence est alors $g_2=g^{-1}$, $g_1=g^{-1}h$, et $z=\bar x$. Deux faits le permettent : une coïncidence est exactement un coin nul ($J(g_1ST)-u^{-1}\Sigma(g_2)=u^{-1}X_{21}$), et $\rho$ ne dépend que de la matrice entière (`Presentation.lean`). Changer $h$ dans sa classe conjugue $M$ par un $\rho(g)$. Donc **une classe donne des coïncidences si et seulement si $Mv_c$ est un multiple de $v_{c'}$ pour deux fractions $c$ et $c'$**. En $u=1$, $c'$ est fixé par $c$ ; c'est exactement ce que testent les recherches, une fraction $c$ à la fois. Ce qui manque pour la suffisance, c'est une raison pour laquelle une telle fraction existe quand les deux conditions sont remplies.
 
-Un test aux racines de l'unité d'ordre $2n$ pour $n\le5$ n'ajoute rien. Les programmes sont dans [research/10-first-seeds](research/10-first-seeds/).
+Les tests en des points n'ajoutent rien : aux racines de l'unité d'ordre $2n$ pour $n\le5$, et exactement dans les corps finis $\mathbb F_l$ pour $l\le71$. Ils n'excluent même pas les 16 classes que seuls les idéaux excluent ; une obstruction pour les deux classes ouvertes, s'il y en a une, doit donc être du même genre, globale. Les programmes sont dans [research/10-first-seeds](research/10-first-seeds/).
 
 **Ouvert.**
 1. Y a-t-il d'autres bords pour le cœur du §2 ? Nous conjecturons que non.

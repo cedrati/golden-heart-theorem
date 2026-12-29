@@ -22,6 +22,7 @@ For a class that is excluded, the necessary condition is a Lean theorem; the eva
 | `predict.py` | wrote `predictions_27_34.pkl` before the search |
 | `cert.py`, `cert2.py`, `cert4.py`, `table.py` | the certificates of exclusion, and `classes.tsv` |
 | `obs.py` | a test at roots of unity, which excludes nothing |
+| `ff.py`, `ff2.py`, `ff3.py` | an exact test in finite fields $\mathbb F_l$, $l\le 71$: all pairs $(v_c, v_{Rc})$ modulo $l$, with $R=(E-1)/(a-b)$, as orbits of a finite-index group. It excludes neither the two open classes nor the classes that only the ideals exclude; for large $l$ every pair is reached, so such a test sees nothing |
 | `certify_exact.py` | builds one coincidence for each class from the starting points found, and checks it exactly; writes `coincidences.tsv` |
 
 The programs are kept as they were used; their paths point to the working environment.
