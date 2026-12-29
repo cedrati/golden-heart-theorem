@@ -286,8 +286,7 @@ Les tests en des points n'ajoutent rien : aux racines de l'unité d'ordre $2n$ p
 
 **Une cible précise** (six agents, [research/11-parallel-agents](research/11-parallel-agents/README.md)). Pour un $c$ admissible, le déterminant croisé $D_c(u)=\mathrm{det}(Mv_c,v_{c'})$ s'annule toujours à l'ordre 2 en $u=1$ ; le coefficient suivant est un entier $d_2(c)$, une somme de type Dedekind–Rademacher, et une coïncidence force $d_2(c)=0$. Pour la classe ouverte, $d_2(c)\ne0$ pour les 43 578 valeurs admissibles de $c$ jusqu'au dénominateur 1 000 (**calculé**). Ses valeurs sont toutes des multiples de 240, et leur plus petite valeur absolue est 1 680, atteinte à répétition. Il suffirait donc de prouver que $d_2(c)$ ne s'annule jamais, par exemple que $|d_2(c)|\ge1680$. C'est une question diophantienne précise, encore ouverte.
 
-**Le miroir de $E$** (**vérifié par Lean**, `Mirror.lean`, théorème `mirror_D`). Le point $E\cdot c$ est la fraction du mot $h\tilde g S$, car $\tilde g=WgW$. Pour tous les mots $h,g,g'$ et tout $u$ avec $1+\delta^2
-e0$,
+**Le miroir de $E$** (**vérifié par Lean**, `Mirror.lean`, théorème `mirror_D`). Le point $E\cdot c$ est la fraction du mot $h\tilde g S$, car $\tilde g=WgW$. Pour tous les mots $h,g,g'$ et tout $u$ avec 1 + δ² ≠ 0,
 $$\mathrm{det}\big(Mv_{h\tilde gS},\,v_{h\tilde g'S}\big)(u)=-\,\mathrm{det}\big(Mv_g,\,v_{g'}\big)(u^{-1}).$$
 Remplacer le couple $(c,c')$ par $(E\cdot c,E\cdot c')$ renverse donc le polynôme $D_c$ (miroir $u\leftrightarrow u^{-1}$), au signe et à la puissance de $u$ près, qui viennent du choix des mots. La preuve n'utilise que le miroir $F$ du théorème de germination, la relation de jumelage $
 ho(\tilde g)K_0=K_0
