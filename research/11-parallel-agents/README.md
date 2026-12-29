@@ -23,4 +23,12 @@ Six Claude agents worked in parallel on the two open classes of *a* − *b* = 28
 
 The natural conjecture is rather \|*d*<sub>2</sub>(*c*)\| ≥ 1,680 for every admissible *c* of the open classes, which would prove that they are sterile. The fractions where the value 1,680 is reached look like a family, which would be the place to start.
 
+A first step in that direction (`C/d2_orbits.py`, output in `C/d2_orbits.txt`, **computed**, not proved):
+
+- \|*d*<sub>2</sub>\| does not change when *c* is replaced by *E* · *c*, with *E* = *hW* = (−575, −232, −518, −209): for 3,000 random admissible *c*, *E* · *c* is again admissible and *d*<sub>2</sub>(*E* · *c*) = ±*d*<sub>2</sub>(*c*) every time (same sign 1,650 times, opposite sign 1,350 times);
+- so the value 1,680 does come back along each orbit of *E*: 17/15 and −73/181 are in the same orbit, and so are −5/17 and 1,069/963;
+- but this does not explain everything: the 11 points with \|*d*<sub>2</sub>\| = 1,680 and *N* ≤ 1,000 fall into 9 different orbits. Another symmetry, or a real family, is still to be found.
+
+The question therefore becomes: on the orbits of *E*, does \|*d*<sub>2</sub>\| stay at least 1,680? A proof that \|*d*<sub>2</sub>\| is invariant under *E* would be the first lemma.
+
 Checked again by the main session: the double zero of *D*<sub>*c*</sub> at *u* = 1 for 12 random admissible *c* of the open class, and the fibre point −1137/6229.
