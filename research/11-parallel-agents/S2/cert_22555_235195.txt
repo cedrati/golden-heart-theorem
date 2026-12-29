@@ -1,0 +1,3 @@
+c = 4195/1706 : n=235195 Y=139439  D_c==0 : True ; Sigma(B)==u*J(A) : True
+c = -275/1458 : n=235195 Y=139439  D_c==0 : True ; Sigma(B)==u*J(A) : True
+solutions trouvees 2 certifiees (D_c=0) 2

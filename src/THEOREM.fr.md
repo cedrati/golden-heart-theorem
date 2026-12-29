@@ -296,6 +296,8 @@ Remplacer le couple $(c,c')$ par $(E\cdot c,E\cdot c')$ renverse donc le polynô
 
 **Parité** ([research/11-parallel-agents/E2](research/11-parallel-agents/E2/REPORT.md)). Si la somme du mot est paire ($E$ mod 2 est une involution), alors $d_2(c)$ est impair pour tout $c$ admissible, donc la classe ne donne aucune coïncidence : cela couvre d'un coup 571 des 1 309 classes (**preuve écrite**, dont le noyau fini est **vérifié par Lean**). Les jumelles ont une somme impaire et $E\equiv I$ mod 2, et aucun invariant 2-adique de $E$ ne peut les exclure (**preuve écrite**).
 
+**Une recherche lointaine** ([research/11-parallel-agents/S2](research/11-parallel-agents/S2/REPORT.md)). En paramétrant les candidats par le déterminant commun $n$ des deux nœuds, et en calculant $d_2$ exactement en $O(\log n)$, il n'y a aucun zéro de $d_2$, donc aucune coïncidence, pour les deux classes ouvertes jusqu'à $n=10^{11}$ : 516 767 887 candidats chacune (**calculé** ; la méthode retrouve toutes les coïncidences connues des classes fertiles essayées). Deux hypothèses de complétude ne sont que calculées : que tout candidat est dans la classe de formes de l'agent T, et que $n$ est premier avec $a-b$. Les valeurs de $d_2$ tombent sur des niveaux discrets, tous multiples de 240 ; le niveau 0 n'apparaît jamais et $|d_2|\ge1680$ partout, alors que toutes les classes fertiles atteignent le niveau 0.
+
 **Ouvert.**
 1. Y a-t-il d'autres bords pour le cœur du §2 ? Nous conjecturons que non.
 2. D'où viennent les premières coïncidences ? Deux conditions nécessaires sont connues (ci-dessus), ainsi que la forme exacte de la question (`Converse.lean`). Savoir si les deux conditions suffisent reste ouvert ; les deux classes de l'écart 28 sont le test.
