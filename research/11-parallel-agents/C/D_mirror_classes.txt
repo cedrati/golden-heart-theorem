@@ -1,0 +1,7 @@
+1 1 GIVES {(False, '+rev'): 9, (True, '+rev'): 6}
+2 1 1 1 GIVES {(False, '+rev'): 7, (True, '+rev'): 8}
+3 9 GIVES {(True, '-rev'): 5, (False, '+rev'): 6, (False, '-rev'): 4}
+6 1 1 17 NONE {(False, '+rev'): 8, (True, '-rev'): 7}
+6 1 2 11 NONE {(True, '-rev'): 7, (False, '+rev'): 8}
+6 1 3 8 NONE {(False, '+rev'): 8, (True, '-rev'): 7}
+28 1 2 2 11 9 OPEN {(False, '+rev'): 7, (True, '-rev'): 8}

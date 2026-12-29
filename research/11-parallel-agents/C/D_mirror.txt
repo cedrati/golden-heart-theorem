@@ -1,0 +1,3 @@
+124 admissible c with denominator up to 71
+77 ('flipped', '- reversed')
+47 ('not flipped', '+ reversed')
