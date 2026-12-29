@@ -37,3 +37,5 @@ Counter({('', True): 18})
 28 (1, 1, 1, 5, 1, 1, 20) negative t=-13/7 EXCLU 16758
 28 (1, 1, 13, 2, 13) negative t=-13/7 EXCLU 16464
 28 (2, 5, 3, 3, 6) ideal ok 8820
+28 (1, 2, 1, 2, 6, 2, 4) negative t=-13/7 EXCLU 17052
+Counter({('negative', False): 9, ('ideal', True): 1})
