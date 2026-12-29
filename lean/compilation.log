@@ -89,6 +89,7 @@ NewHearts.lean  exit 0  errors 0
 'Obstruction.Mirror.mirror_DL' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Obstruction.Mirror.factor_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Obstruction.Mirror.mirror_d2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Obstruction.Mirror.parabolic_D' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Obstruction.Census.table3000_families' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Obstruction.Census.table3000_length' does not depend on any axioms
 'Obstruction.Census.table3000_sorted' depends on axioms: [propext, Classical.choice]
@@ -139,7 +140,7 @@ ea6604c9ff9ef1c766dc270fbf4d713dd38cc1f80f0c11bad1bd5a4306a99aba  Seeds.lean
 2492b98d82d1dd03fa7b937d890059e979396ea15a93635113beb35d3ae73a05  Sterile.lean
 335844378a853f1c5b7556180556e63251854a9772daf320c59aa048d2c0939c  Converse.lean
 1c1abe3cc85bf9630184ea887909c826f92734f74ce70c80a85ebe0dcc13f2f5  Knots.lean
-3c577e43f937eb67c8e617cb46f598972d81c7d9b2ac5f07fe9bf8f95eebfab6  Mirror.lean
+91cce0aad50e79ba90372275bc29cd752fab7460fde8eb4b56719f41baaefd56  Mirror.lean
 dede5106cdd0d2aa0bb5632765150ca11f8fe48e96904a46bac39b79bf05301e  Below3000_1.lean
 ab5fdc4a4b063aa18a51c0eb2fa9e23aa1d767c8a8f4df9d16366f64e1c74ae6  Below3000_2.lean
 cd5b1f9deb46ee4f5415c42f08c164a3dea95a8e72a62a03c26ada2174672b8c  Below3000_3.lean

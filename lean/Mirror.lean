@@ -163,6 +163,63 @@ theorem mirror_d2 (h g g' : Word) (Q : LP) (hQ : DL h g g' = (U - 1) ^ 2 * Q) :
 
 end Laurent
 
+/-! ## La loi parabolique, au niveau des polynômes -/
+
+section Parabolic
+variable {K : Type*} [Field K]
+
+/-- Une conjuguée de matrice triangulaire : `G T G⁻¹ v = r v + ((p − r) x₁ + q x₂) G e₁`, avec `(x₁, x₂) = G⁻¹ v`,
+`x₁ = det(v, G e₂)`, `x₂ = det(G e₁, v)`. -/
+theorem conj_tri (G : Matrix (Fin 2) (Fin 2) K) (hG : G.det = 1) (p q r : K) (v : Fin 2 → K) :
+    (G * !![p, q; 0, r] * G.adjugate) *ᵥ v
+      = r • v + ((p - r) * det2 v (G *ᵥ ![0, 1]) + q * det2 (G *ᵥ ![1, 0]) v) • (G *ᵥ ![1, 0]) := by
+  rw [Matrix.det_fin_two] at hG
+  ext i; fin_cases i
+  · simp [det2, Matrix.mulVec, dotProduct, Fin.sum_univ_two, Matrix.mul_apply, Matrix.adjugate_fin_two]
+    linear_combination (r * v 0) * hG
+  · simp [det2, Matrix.mulVec, dotProduct, Fin.sum_univ_two, Matrix.mul_apply, Matrix.adjugate_fin_two]
+    linear_combination (r * v 1) * hG
+
+theorem det2_add_smul (x y a b : Fin 2 → K) (r s α β : K) :
+    det2 (r • x + α • a) (s • y + β • b) = r * s * det2 x y + r * β * det2 x b + α * s * det2 a y + α * β * det2 a b := by
+  simp [det2]; ring
+
+theorem det2_mulVec_add (X : Matrix (Fin 2) (Fin 2) K) (r α : K) (x a : Fin 2 → K) :
+    X *ᵥ (r • x + α • a) = r • (X *ᵥ x) + α • (X *ᵥ a) := by
+  rw [Matrix.mulVec_add, Matrix.mulVec_smul, Matrix.mulVec_smul]
+
+variable (u : Kˣ)
+
+/-- `α_k(v) = (uᵏ − u⁻ᵏ) det(v, w₀) + [k] det(v₀, v)`, avec `v₀ = ρ(g₀) e₁`, `w₀ = ρ(g₀) e₂`. -/
+noncomputable def alph (k : ℤ) (g₀ : Word) (v : Fin 2 → K) : K :=
+  ((u : K) ^ k - (u : K) ^ (-k)) * det2 v ((rep u g₀).1 *ᵥ ![0, 1])
+    + ((u : K) ^ k - (u : K) ^ (-k)) / ((u : K) - (u : K)⁻¹) * det2 ((rep u g₀).1 *ᵥ ![1, 0]) v
+
+/-- `ρ(g₀ Tᵏ g₀⁻¹) v = u⁻ᵏ v + α_k(v) v₀`. -/
+theorem rep_par (hd : (u : K) - (u : K)⁻¹ ≠ 0) (k : ℤ) (g₀ : Word) (v : Fin 2 → K) :
+    (rep u (g₀ * wT ^ k * g₀⁻¹)).1 *ᵥ v = (u : K) ^ (-k) • v + alph u k g₀ v • ((rep u g₀).1 *ᵥ ![1, 0]) := by
+  have hinv : (rep u g₀⁻¹).1 = ((rep u g₀).1).adjugate := by
+    rw [map_inv, Matrix.SpecialLinearGroup.coe_inv]
+  rw [rep_mul, rep_mul, rep_Tz u hd, hinv, conj_tri _ (rep u g₀).2]
+  simp only [alph]
+
+/-- **La loi parabolique, au niveau des polynômes.** Pour `P = g₀ Tᵏ g₀⁻¹` (qui fixe `c₀ = g₀ · ∞`) et
+`P' = g₀' Tᵏ g₀'⁻¹` (qui fixe le partenaire `c₀'`) :
+`D(P c, P' c') = u⁻²ᵏ D(c, c') + u⁻ᵏ (α' det(M v_c, v₀') + α det(M v₀, v_c')) + α α' D(c₀, c₀')`. -/
+theorem parabolic_D (hd : (u : K) - (u : K)⁻¹ ≠ 0) (k : ℤ) (h g g' g₀ g₀' : Word) :
+    DF u h (g₀ * wT ^ k * g₀⁻¹ * g) (g₀' * wT ^ k * g₀'⁻¹ * g')
+      = (u : K) ^ (-k) * (u : K) ^ (-k) * DF u h g g'
+        + (u : K) ^ (-k) * alph u k g₀' ((rep u g').1 *ᵥ ![1, 0])
+            * det2 (MF u h *ᵥ ((rep u g).1 *ᵥ ![1, 0])) ((rep u g₀').1 *ᵥ ![1, 0])
+        + alph u k g₀ ((rep u g).1 *ᵥ ![1, 0]) * (u : K) ^ (-k)
+            * det2 (MF u h *ᵥ ((rep u g₀).1 *ᵥ ![1, 0])) ((rep u g').1 *ᵥ ![1, 0])
+        + alph u k g₀ ((rep u g).1 *ᵥ ![1, 0]) * alph u k g₀' ((rep u g').1 *ᵥ ![1, 0]) * DF u h g₀ g₀' := by
+  unfold DF
+  rw [rep_mul u _ g, rep_mul u _ g', ← Matrix.mulVec_mulVec, ← Matrix.mulVec_mulVec, rep_par u hd, rep_par u hd,
+    det2_mulVec_add, det2_add_smul]
+
+end Parabolic
+
 end Mirror
 end Obstruction
 
@@ -170,3 +227,4 @@ end Obstruction
 #print axioms Obstruction.Mirror.mirror_DL
 #print axioms Obstruction.Mirror.factor_unique
 #print axioms Obstruction.Mirror.mirror_d2
+#print axioms Obstruction.Mirror.parabolic_D
