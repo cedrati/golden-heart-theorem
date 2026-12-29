@@ -21,7 +21,10 @@ for q in range(1, 3):
     for s in (1, -1):
         Dd = (B[0]*q)**2 + 4*(B[1]*B[2]*q*q + s); r = math.isqrt(Dd) if Dd >= 0 else -1
         print('  q = %d, det %+d: %s' % (q, s, 'solution' if r >= 0 and r*r == Dd else 'none'))
-print('  q = 1 has no solution and q = 2 gives +-E or +-E^-1: E is not a proper power, the symmetries are +-E^k')
+print('  q = 1 has no solution and q = 2 gives +-E or +-E^-1.')
+print('  Why this is enough: if F = p I + q B and F^k = +-E, then the B-coordinate of F^k is q times an integer')
+print('  (a Lucas sequence in tr F and det F), and the B-coordinate of E is 2. So q divides 2, and q = +-1 is impossible')
+print('  (the form is unchanged under (p, q) -> (-p, -q)). So F = +-E^(+-1): E is not a proper power, the symmetries are +-E^k.')
 t = E[0]+E[3]; xs = sorted([((E[0]-E[3]) + s*math.sqrt(t*t+4))/(2*E[2]) for s in (1, -1)])
 C = Counter(('inside' if xs[0] < e/N < xs[1] else 'outside', '+' if d > 0 else '-') for d, e, N, _ in V)
 print('3. fixed points of E: %.6f, %.6f; signs of d2:' % tuple(xs), dict(C))

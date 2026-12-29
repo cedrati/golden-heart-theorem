@@ -27,5 +27,8 @@
   q = 1, det -1: none
   q = 2, det +1: none
   q = 2, det -1: solution
-  q = 1 has no solution and q = 2 gives +-E or +-E^-1: E is not a proper power, the symmetries are +-E^k
+  q = 1 has no solution and q = 2 gives +-E or +-E^-1.
+  Why this is enough: if F = p I + q B and F^k = +-E, then the B-coordinate of F^k is q times an integer
+  (a Lucas sequence in tr F and det F), and the B-coordinate of E is 2. So q divides 2, and q = +-1 is impossible
+  (the form is unchanged under (p, q) -> (-p, -q)). So F = +-E^(+-1): E is not a proper power, the symmetries are +-E^k.
 3. fixed points of E: -0.403477, 1.110041; signs of d2: {('outside', '-'): 29468, ('inside', '+'): 6096, ('inside', '-'): 2114, ('outside', '+'): 5900}

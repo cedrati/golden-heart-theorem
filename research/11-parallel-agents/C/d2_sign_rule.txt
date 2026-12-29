@@ -1,0 +1,3 @@
+846 ('flipped', 'd2 same')
+654 ('not flipped', 'd2 opposite')
+rule holds
