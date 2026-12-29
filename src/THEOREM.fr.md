@@ -273,6 +273,13 @@ Pour $a-b$ de 1 à 26, les deux conditions donnent exactement les classes qui on
 
 **Pourquoi une classe est exclue.** Le plus souvent, la raison est élémentaire (**vérifié par Lean** sous forme générale, `Sterile.lean`). Pour $u$ sur le cercle unité, $\mathrm{det}\thinspace M=|x|^2$, donc il ne peut pas être négatif : cela exclut 1 095 des 1 141 classes. Dans un corps fini où $u^{-1}$ est le conjugué de $u$, si $\mathrm{det}\thinspace M=0$, alors $x$, $\bar x$ et $y$ s'annulent ensemble, donc $M=0$ : cela en exclut 8 de plus, et 22 autres avec le même argument sur $u^2$ (cette variante est seulement écrite ici, pas dans Lean). Les 16 autres demandent la comparaison des idéaux. La raison pour chaque classe est dans une [table en texte simple](research/10-first-seeds/classes.tsv).
 
+**La forme exacte de la question** (**vérifié par Lean**, `Converse.lean`). Notons $v_c=\rho(g)e_1$ le vecteur quantique de la fraction $c=g\cdot\infty$. Alors :
+```math
+h\ \text{est l'ADN d'une coïncidence}\iff M e_1=z\thinspace v_c\ \text{pour une fraction }c\text{ et un polynôme de Laurent }z
+```
+
+La coïncidence est alors $g_2=g^{-1}$, $g_1=g^{-1}h$, et $z=\bar x$. Deux faits le permettent : une coïncidence est exactement un coin nul ($J(g_1ST)-u^{-1}\Sigma(g_2)=u^{-1}X_{21}$), et $\rho$ ne dépend que de la matrice entière (`Presentation.lean`). Changer $h$ dans sa classe conjugue $M$ par un $\rho(g)$. Donc **une classe donne des coïncidences si et seulement si $Mv_c$ est un multiple de $v_{c'}$ pour deux fractions $c$ et $c'$**. En $u=1$, $c'$ est fixé par $c$ ; c'est exactement ce que testent les recherches, une fraction $c$ à la fois. Ce qui manque pour la suffisance, c'est une raison pour laquelle une telle fraction existe quand les deux conditions sont remplies.
+
 Un test aux racines de l'unité d'ordre $2n$ pour $n\le5$ n'ajoute rien. Les programmes sont dans [research/10-first-seeds](research/10-first-seeds/).
 
 **Ouvert.**

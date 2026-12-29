@@ -273,6 +273,13 @@ For $a-b$ from 1 to 26, the two conditions are exactly the classes that give coi
 
 **Why a class is excluded.** Most reasons are elementary (**checked by Lean** as general statements, `Sterile.lean`). For $u$ on the unit circle, $\mathrm{det}\thinspace M=|x|^2$, so it cannot be negative: this excludes 1,095 of the 1,141 classes. In a finite field where $u^{-1}$ is the conjugate of $u$, if $\mathrm{det}\thinspace M=0$, then $x$, $\bar x$ and $y$ vanish together, so $M=0$: this excludes 8 more, and 22 more with the same argument on $u^2$ (that variant is written here only, not in Lean). The 16 others need the comparison of ideals. The reason for each class is in a [plain table](research/10-first-seeds/classes.tsv).
 
+**The exact form of the question** (**checked by Lean**, `Converse.lean`). Write $v_c=\rho(g)e_1$ for the quantum vector of the fraction $c=g\cdot\infty$. Then:
+```math
+h\ \text{is the DNA of a coincidence}\iff M e_1=z\thinspace v_c\ \text{for a fraction }c\text{ and a Laurent polynomial }z
+```
+
+The coincidence is then $g_2=g^{-1}$, $g_1=g^{-1}h$, and $z=\bar x$. Two facts make this work: a coincidence is exactly a zero corner ($J(g_1ST)-u^{-1}\Sigma(g_2)=u^{-1}X_{21}$), and $\rho$ depends only on the integer matrix (`Presentation.lean`). Changing $h$ inside its class conjugates $M$ by some $\rho(g)$. So **a class gives coincidences if and only if $Mv_c$ is a multiple of $v_{c'}$ for two fractions $c$ and $c'$**. At $u=1$, $c'$ is fixed by $c$; this is exactly what the searches test, one fraction $c$ at a time. What is missing for sufficiency is a reason why such a fraction exists when the two conditions hold.
+
 A test at the roots of unity of order $2n$ for $n\le5$ adds nothing. The programs are in [research/10-first-seeds](research/10-first-seeds/).
 
 **Open.**

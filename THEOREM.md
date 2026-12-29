@@ -258,6 +258,12 @@ For <i>a</i> − <i>b</i> from 1 to 26, the two conditions are exactly the cla
 
 **Why a class is excluded.** Most reasons are elementary (**checked by Lean** as general statements, `Sterile.lean`). For <i>u</i> on the unit circle, det <i>M</i> = |<i>x</i>|<sup>2</sup>, so it cannot be negative: this excludes 1,095 of the 1,141 classes. In a finite field where <i>u</i><sup>−1</sup> is the conjugate of <i>u</i>, if det <i>M</i> = 0, then <i>x</i>, <i>x̄</i> and <i>y</i> vanish together, so <i>M</i> = 0: this excludes 8 more, and 22 more with the same argument on <i>u</i><sup>2</sup> (that variant is written here only, not in Lean). The 16 others need the comparison of ideals. The reason for each class is in a [plain table](research/10-first-seeds/classes.tsv).
 
+**The exact form of the question** (**checked by Lean**, `Converse.lean`). Write <i>v</i><sub><i>c</i></sub> = <i>ρ</i>(<i>g</i>)<i>e</i><sub>1</sub> for the quantum vector of the fraction <i>c</i> = <i>g</i>·∞. Then:
+
+<p align="center"><img src="figures/formulas/f23da1e66a.svg" width="748" alt="h\ \text{is the DNA of a coincidence}\iff M e_1=z\thinspace v_c\ \text{for a fraction }c\text{ and a Laurent polynomial }z"></p>
+
+The coincidence is then <i>g</i><sub>2</sub> = <i>g</i><sup>−1</sup>, <i>g</i><sub>1</sub> = <i>g</i><sup>−1</sup><i>h</i>, and <i>z</i> = <i>x̄</i>. Two facts make this work: a coincidence is exactly a zero corner (<i>J</i>(<i>g</i><sub>1</sub><i>ST</i>) − <i>u</i><sup>−1</sup>Σ(<i>g</i><sub>2</sub>) = <i>u</i><sup>−1</sup><i>X</i><sub>21</sub>), and <i>ρ</i> depends only on the integer matrix (`Presentation.lean`). Changing <i>h</i> inside its class conjugates <i>M</i> by some <i>ρ</i>(<i>g</i>). So **a class gives coincidences if and only if <i>Mv</i><sub><i>c</i></sub> is a multiple of <i>v</i><sub><i>c</i>′</sub> for two fractions <i>c</i> and <i>c</i>′**. At <i>u</i> = 1, <i>c</i>′ is fixed by <i>c</i>; this is exactly what the searches test, one fraction <i>c</i> at a time. What is missing for sufficiency is a reason why such a fraction exists when the two conditions hold.
+
 A test at the roots of unity of order 2<i>n</i> for <i>n</i> ≤ 5 adds nothing. The programs are in [research/10-first-seeds](research/10-first-seeds/).
 
 **Open.**

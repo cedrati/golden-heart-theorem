@@ -258,6 +258,12 @@ Pour <i>a</i> − <i>b</i> de 1 à 26, les deux conditions donnent exactement 
 
 **Pourquoi une classe est exclue.** Le plus souvent, la raison est élémentaire (**vérifié par Lean** sous forme générale, `Sterile.lean`). Pour <i>u</i> sur le cercle unité, det <i>M</i> = |<i>x</i>|<sup>2</sup>, donc il ne peut pas être négatif : cela exclut 1 095 des 1 141 classes. Dans un corps fini où <i>u</i><sup>−1</sup> est le conjugué de <i>u</i>, si det <i>M</i> = 0, alors <i>x</i>, <i>x̄</i> et <i>y</i> s'annulent ensemble, donc <i>M</i> = 0 : cela en exclut 8 de plus, et 22 autres avec le même argument sur <i>u</i><sup>2</sup> (cette variante est seulement écrite ici, pas dans Lean). Les 16 autres demandent la comparaison des idéaux. La raison pour chaque classe est dans une [table en texte simple](research/10-first-seeds/classes.tsv).
 
+**La forme exacte de la question** (**vérifié par Lean**, `Converse.lean`). Notons <i>v</i><sub><i>c</i></sub> = <i>ρ</i>(<i>g</i>)<i>e</i><sub>1</sub> le vecteur quantique de la fraction <i>c</i> = <i>g</i>·∞. Alors :
+
+<p align="center"><img src="figures/formulas/e674d35f5c.svg" width="804" alt="h\ \text{est l'ADN d'une coïncidence}\iff M e_1=z\thinspace v_c\ \text{pour une fraction }c\text{ et un polynôme de Laurent }z"></p>
+
+La coïncidence est alors <i>g</i><sub>2</sub> = <i>g</i><sup>−1</sup>, <i>g</i><sub>1</sub> = <i>g</i><sup>−1</sup><i>h</i>, et <i>z</i> = <i>x̄</i>. Deux faits le permettent : une coïncidence est exactement un coin nul (<i>J</i>(<i>g</i><sub>1</sub><i>ST</i>) − <i>u</i><sup>−1</sup>Σ(<i>g</i><sub>2</sub>) = <i>u</i><sup>−1</sup><i>X</i><sub>21</sub>), et <i>ρ</i> ne dépend que de la matrice entière (`Presentation.lean`). Changer <i>h</i> dans sa classe conjugue <i>M</i> par un <i>ρ</i>(<i>g</i>). Donc **une classe donne des coïncidences si et seulement si <i>Mv</i><sub><i>c</i></sub> est un multiple de <i>v</i><sub><i>c</i>′</sub> pour deux fractions <i>c</i> et <i>c</i>′**. En <i>u</i> = 1, <i>c</i>′ est fixé par <i>c</i> ; c'est exactement ce que testent les recherches, une fraction <i>c</i> à la fois. Ce qui manque pour la suffisance, c'est une raison pour laquelle une telle fraction existe quand les deux conditions sont remplies.
+
 Un test aux racines de l'unité d'ordre 2<i>n</i> pour <i>n</i> ≤ 5 n'ajoute rien. Les programmes sont dans [research/10-first-seeds](research/10-first-seeds/).
 
 **Ouvert.**
