@@ -262,14 +262,18 @@ Lean does not say that the lists are complete. This comes from the searches (**c
 
 The left side of the first equality is always a palindrome; the condition says that it splits into a half and its mirror image. *Proof.* $\rho(g_2)M=X$, which is triangular with diagonal $(\bar x,x)$ by §8. The first condition is $\mathrm{det}\thinspace X$. For the second, $\rho(g_2)$ is invertible, so $M$ and $X$ have the same ideal of entries. ∎
 
-The matrix $hW$ has determinant $-1$ and trace $-(a-b)^2$, so for each $a-b$ there are finitely many classes. What the two conditions give (**computed**, except the words "by the theorem"):
+The matrix $hW$ has determinant $-1$ and trace $-(a-b)^2$, so for each $a-b$ there are finitely many classes. What the two conditions give (the conditions are **checked by Lean**; whether a class satisfies them is **computed**):
 
 | $a-b$ | Classes | Fail a condition | Pass both | Pass both and give coincidences |
 | --- | --- | --- | --- | --- |
-| 1 to 26 | 665 | 563, none gives a coincidence (by the theorem) | 102 | 102 |
-| 27 to 34, predicted before the search | 644 | 578, none gives a coincidence (by the theorem) | 66 | 64 found; 2 not found up to 20,000 |
+| 1 to 26 | 665 | 563: excluded | 102 | 102 |
+| 27 to 34, predicted before the search | 644 | 578: excluded | 66 | 64 found; 2 not found up to 20,000 |
 
-For $a-b$ from 1 to 26, the two conditions are exactly the classes that give coincidences. For 27 to 34, the predictions were written down before the search, and 64 of the 66 were confirmed; the two others are the classes $(1,9,11,2,2)$ and $(1,2,2,11,9)$ of $a-b=28$, which look like the confirmed ones. So we conjecture that **the two conditions are also sufficient**. The 21 classes that the first condition alone left open all fail the second. A test at the roots of unity of order $2n$ for $n\le5$ adds nothing. The programs are in [research/10-first-seeds](research/10-first-seeds/).
+For $a-b$ from 1 to 26, the two conditions are exactly the classes that give coincidences. For 27 to 34, the predictions were written down before the search, and 64 of the 66 were confirmed; the two others are the classes $(1,9,11,2,2)$ and $(1,2,2,11,9)$ of $a-b=28$, which look like the confirmed ones. So we conjecture that **the two conditions are also sufficient**. The 21 classes that the first condition alone left open all fail the second.
+
+**Why a class is excluded.** Most reasons are elementary (**checked by Lean** as general statements, `Sterile.lean`). For $u$ on the unit circle, $\mathrm{det}\thinspace M=|x|^2$, so it cannot be negative: this excludes 1,095 of the 1,141 classes. In a finite field where $u^{-1}$ is the conjugate of $u$, if $\mathrm{det}\thinspace M=0$, then $x$, $\bar x$ and $y$ vanish together, so $M=0$: this excludes 8 more, and 22 more with the same argument on $u^2$ (that variant is written here only, not in Lean). The 16 others need the comparison of ideals. The reason for each class is in a [plain table](research/10-first-seeds/classes.tsv).
+
+A test at the roots of unity of order $2n$ for $n\le5$ adds nothing. The programs are in [research/10-first-seeds](research/10-first-seeds/).
 
 **Open.**
 1. Are there other flanks for the heart of §2? We conjecture that there are none.

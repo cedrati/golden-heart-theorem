@@ -247,14 +247,18 @@ Lean ne dit pas que ces listes sont complètes. Cela vient des recherches (**cal
 
 Le membre de gauche de la première égalité est toujours un palindrome ; la condition dit qu'il se sépare en une moitié et son image dans le miroir. *Preuve.* <i>ρ</i>(<i>g</i><sub>2</sub>)<i>M</i> = <i>X</i>, qui est triangulaire de diagonale (<i>x̄</i>,<i>x</i>) d'après le §8. La première condition est det <i>X</i>. Pour la seconde, <i>ρ</i>(<i>g</i><sub>2</sub>) est inversible, donc <i>M</i> et <i>X</i> ont le même idéal de coefficients. ∎
 
-La matrice <i>hW</i> a pour déterminant −1 et pour trace −(<i>a</i> − <i>b</i>)<sup>2</sup> ; pour chaque écart <i>a</i> − <i>b</i>, il n'y a donc qu'un nombre fini de classes. Ce que donnent les deux conditions (**calculé**, sauf la mention « d'après le théorème ») :
+La matrice <i>hW</i> a pour déterminant −1 et pour trace −(<i>a</i> − <i>b</i>)<sup>2</sup> ; pour chaque écart <i>a</i> − <i>b</i>, il n'y a donc qu'un nombre fini de classes. Ce que donnent les deux conditions (elles sont **vérifiées par Lean** ; savoir si une classe les remplit est **calculé**) :
 
 | <i>a</i> − <i>b</i> | Classes | Échouent à une condition | Passent les deux | Passent les deux et donnent des coïncidences |
 | --- | --- | --- | --- | --- |
-| 1 à 26 | 665 | 563, aucune ne donne de coïncidence (d'après le théorème) | 102 | 102 |
-| 27 à 34, prédit avant la recherche | 644 | 578, aucune ne donne de coïncidence (d'après le théorème) | 66 | 64 trouvées ; 2 pas trouvées jusqu'à 20 000 |
+| 1 à 26 | 665 | 563 : exclues | 102 | 102 |
+| 27 à 34, prédit avant la recherche | 644 | 578 : exclues | 66 | 64 trouvées ; 2 pas trouvées jusqu'à 20 000 |
 
-Pour <i>a</i> − <i>b</i> de 1 à 26, les deux conditions donnent exactement les classes qui ont des coïncidences. Pour 27 à 34, les prédictions ont été écrites avant la recherche, et 64 des 66 ont été confirmées ; les deux autres sont les classes (1,9,11,2,2) et (1,2,2,11,9) de l'écart 28, qui ressemblent aux classes confirmées. Nous conjecturons donc que **les deux conditions sont aussi suffisantes**. Les 21 classes que la première condition laissait ouvertes échouent toutes à la seconde. Un test aux racines de l'unité d'ordre 2<i>n</i> pour <i>n</i> ≤ 5 n'ajoute rien. Les programmes sont dans [research/10-first-seeds](research/10-first-seeds/).
+Pour <i>a</i> − <i>b</i> de 1 à 26, les deux conditions donnent exactement les classes qui ont des coïncidences. Pour 27 à 34, les prédictions ont été écrites avant la recherche, et 64 des 66 ont été confirmées ; les deux autres sont les classes (1,9,11,2,2) et (1,2,2,11,9) de l'écart 28, qui ressemblent aux classes confirmées. Nous conjecturons donc que **les deux conditions sont aussi suffisantes**. Les 21 classes que la première condition laissait ouvertes échouent toutes à la seconde.
+
+**Pourquoi une classe est exclue.** Le plus souvent, la raison est élémentaire (**vérifié par Lean** sous forme générale, `Sterile.lean`). Pour <i>u</i> sur le cercle unité, det <i>M</i> = |<i>x</i>|<sup>2</sup>, donc il ne peut pas être négatif : cela exclut 1 095 des 1 141 classes. Dans un corps fini où <i>u</i><sup>−1</sup> est le conjugué de <i>u</i>, si det <i>M</i> = 0, alors <i>x</i>, <i>x̄</i> et <i>y</i> s'annulent ensemble, donc <i>M</i> = 0 : cela en exclut 8 de plus, et 22 autres avec le même argument sur <i>u</i><sup>2</sup> (cette variante est seulement écrite ici, pas dans Lean). Les 16 autres demandent la comparaison des idéaux. La raison pour chaque classe est dans une [table en texte simple](research/10-first-seeds/classes.tsv).
+
+Un test aux racines de l'unité d'ordre 2<i>n</i> pour <i>n</i> ≤ 5 n'ajoute rien. Les programmes sont dans [research/10-first-seeds](research/10-first-seeds/).
 
 **Ouvert.**
 1. Y a-t-il d'autres bords pour le cœur du §2 ? Nous conjecturons que non.
