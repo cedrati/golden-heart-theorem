@@ -286,6 +286,14 @@ Tests at points add nothing: at the roots of unity of order $2n$ for $n\le5$, an
 
 **A precise target** (six agents, [research/11-parallel-agents](research/11-parallel-agents/README.md)). For an admissible $c$, the cross determinant $D_c(u)=\mathrm{det}(Mv_c,v_{c'})$ always vanishes to order 2 at $u=1$; the next coefficient is an integer $d_2(c)$, a sum of Dedekind–Rademacher type, and a coincidence forces $d_2(c)=0$. For the open class, $d_2(c)\ne0$ for all 43,578 admissible $c$ up to denominator 1,000 (**computed**). Its values are all multiples of 240, and their smallest absolute value is 1,680, reached again and again. So it would be enough to prove that $d_2(c)$ never vanishes, for instance that $|d_2(c)|\ge1680$. This is a precise Diophantine question, still open.
 
+**The mirror of $E$** (**checked by Lean**, `Mirror.lean`, theorem `mirror_D`). The point $E\cdot c$ is the fraction of the word $h\tilde g S$, because $\tilde g=WgW$. For all words $h,g,g'$ and every $u$ with $1+\delta^2
+e0$,
+$$\mathrm{det}\big(Mv_{h\tilde gS},\,v_{h\tilde g'S}\big)(u)=-\,\mathrm{det}\big(Mv_g,\,v_{g'}\big)(u^{-1}).$$
+So replacing the pair $(c,c')$ by $(E\cdot c,E\cdot c')$ reverses the polynomial $D_c$ (mirror $u\leftrightarrow u^{-1}$), up to the sign and the power of $u$ that come from the choice of words. The proof uses only the mirror $F$ of the germination theorem, the twin relation $
+ho(\tilde g)K_0=K_0
+ho(g)$ and the fact that $M$ commutes with $
+ho(h)K_0$. The double zero at $u=1$ is its own mirror image, so $|d_2(E\cdot c)|=|d_2(c)|$ (this last step is a short written argument; it was also checked on 3,000 values). The question is therefore reduced to the orbits of $E$; the 11 values of $c$ with $|d_2|=1680$ below 1,000 fall into 9 different orbits (**computed**), and there is no other symmetry: the matrices commuting with $E$ are $\pm E^k$ (**written proof**).
+
 **Open.**
 1. Are there other flanks for the heart of §2? We conjecture that there are none.
 2. Where do the first coincidences come from? Two necessary conditions are known (above), and the exact form of the question (`Converse.lean`). Whether the two conditions are sufficient is open; the two classes of $a-b=28$ are the test.
