@@ -1,0 +1,17 @@
+q=    7  classes (z,Y) mod q vues :     36   classes ou d2 mod 240q n'est pas constant : 0
+q=   49  classes (z,Y) mod q vues :   1751   classes ou d2 mod 240q n'est pas constant : 1174
+q=  343  classes (z,Y) mod q vues :   3471   classes ou d2 mod 240q n'est pas constant : 0
+q= 2401  classes (z,Y) mod q vues :   3471   classes ou d2 mod 240q n'est pas constant : 0
+q=   16  classes (z,Y) mod q vues :     64   classes ou d2 mod 240q n'est pas constant : 64
+q=   32  classes (z,Y) mod q vues :    256   classes ou d2 mod 240q n'est pas constant : 256
+q=   64  classes (z,Y) mod q vues :   1007   classes ou d2 mod 240q n'est pas constant : 899
+q=  128  classes (z,Y) mod q vues :   2635   classes ou d2 mod 240q n'est pas constant : 804
+q=  256  classes (z,Y) mod q vues :   3444   classes ou d2 mod 240q n'est pas constant : 27
+q=    9  classes (z,Y) mod q vues :     72   classes ou d2 mod 240q n'est pas constant : 72
+q=   27  classes (z,Y) mod q vues :    648   classes ou d2 mod 240q n'est pas constant : 640
+q=   81  classes (z,Y) mod q vues :   2860   classes ou d2 mod 240q n'est pas constant : 604
+q=   25  classes (z,Y) mod q vues :    600   classes ou d2 mod 240q n'est pas constant : 593
+q=  125  classes (z,Y) mod q vues :   3418   classes ou d2 mod 240q n'est pas constant : 51
+q=   11  classes (z,Y) mod q vues :    120   classes ou d2 mod 240q n'est pas constant : 120
+q=   13  classes (z,Y) mod q vues :    168   classes ou d2 mod 240q n'est pas constant : 168
+q=  121  classes (z,Y) mod q vues :   3396   classes ou d2 mod 240q n'est pas constant : 75

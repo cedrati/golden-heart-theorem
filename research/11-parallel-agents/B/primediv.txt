@@ -1,0 +1,9 @@
+N    : paires (c,p)   3478   p|d2 observe   109   attendu (1/p) 99.4
+N'   : paires (c,p)   3729   p|d2 observe   107   attendu (1/p) 100.3
+e    : paires (c,p)   3478   p|d2 observe   101   attendu (1/p) 99.2
+e'   : paires (c,p)   4488   p|d2 observe   110   attendu (1/p) 101.2
+Y    : paires (c,p)   4204   p|d2 observe    95   attendu (1/p) 100.8
+z    : paires (c,p)   4785   p|d2 observe   106   attendu (1/p) 104.4
+n    : paires (c,p)   5866   p|d2 observe    67   attendu (1/p) 60.3
+N+e  : paires (c,p)   2369   p|d2 observe   111   attendu (1/p) 99.2
+N-e  : paires (c,p)   3244   p|d2 observe    99   attendu (1/p) 101.5

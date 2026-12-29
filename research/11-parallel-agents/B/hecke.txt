@@ -1,0 +1,4 @@
+U = [[4, 1], [7, 2]] D = (2, 392) V = [[-317, -127], [5, 2]]
+Z(U) = [[Fraction(10, 1), Fraction(5, 1)], [Fraction(-20, 1), Fraction(-10, 1)]] 
+Z(V) = [[Fraction(1701899, 2), Fraction(341188, 1)], [Fraction(-4244683, 2), Fraction(-1701899, 2)]]
+checked 43578 skipped 0 mismatches 0

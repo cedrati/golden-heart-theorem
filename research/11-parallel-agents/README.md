@@ -53,3 +53,14 @@ Checked again by the main session: the double zero of *D*<sub>*c*</sub> at *u* =
 **A Vieta-type descent, tested by the main session** ([`V/`](V/README.md), **computed**): the parabola of the law only exists along the powers of *P* (60/60), not along every integer shift (0/60). In fertile classes, zeros sometimes jump to smaller zeros, but not by a power of *P*, and several zeros do not descend. Negative for now: no descent proof comes out of the law as it stands.
 
 **The parabolic law is now proved** ([`V/PARABOLIC.md`](V/PARABOLIC.md)): an exact identity for *D* (**checked by Lean**, `parabolic_D` in `lean/Mirror.lean`), then the expansion at *u* = 1 (**written proof**, using the double zero of agent C and det(*E* − *I*) = *m*²) give *d*<sub>2</sub>(*P*<sup>*k*</sup>*c*) = *d*<sub>2</sub>(*c*) + *d*<sub>2</sub>(*c*<sub>0</sub>)*k*²*t*² + *k*σ, with σ independent of *k*. Still only computed: the linear form of β, and the exact symmetry when *d*<sub>2</sub>(*c*<sub>0</sub>) = 0.
+
+## Agent B: a Hecke-type form of *d*<sub>2</sub>, and the law modulo 7
+
+[`B/`](B/REPORT.md). With the Smith form *E* − *I* = *U* · diag(2, 392) · *V* and *Vf* = (14*z*, *Y*):
+
+- **exact reduction** (**written proof**; checked on 43,578 out of 43,578 values, again by the main session): *d*<sub>2</sub> = 28[Ψ(*z*, 14*Y*) − Ψ(14*z*, *Y*)] − 10(30786*z*² + 123355*zY* + 165186*Y*²). The non-polynomial part is 1120*Y*²[196 *s*<sub>3</sub>(*z*, 14*Y*) − *s*<sub>3</sub>(14*z*, *Y*)], a Hecke-type difference of Dedekind–Apostol sums of order 3 (weight 4);
+- *c* is admissible exactly when *z* and *Y* are coprime and both prime to 14 (**written proof**);
+- **the law modulo 7** (**written proof**; checked on all 43,578 values, again by the main session): *d*<sub>2</sub>/240 ≡ 2*t* − *t*<sup>−1</sup> (mod 7), with *t* = *zY*. This proves the residues 0, ±1, and confines a zero to *zY* ≡ ±2 (mod 7). The divisibility by 240 is still only computed;
+- **negative**: no *p*-adic obstruction for *p* = 2, 3, 5, 7, no forbidding congruence, no anisotropic form, and no real-analytic bound alone. The literature found gives upper bounds only; a real bibliographic check is still needed.
+
+So the open question is now: is 196 *s*<sub>3</sub>(*z*, 14*Y*) − *s*<sub>3</sub>(14*z*, *Y*) never equal to the explicit cubic fraction of the report, for coprime *z*, *Y* prime to 14?

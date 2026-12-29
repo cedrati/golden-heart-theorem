@@ -1,0 +1,1 @@
+points 43578 echecs de d2/240 = 2t - 1/t mod 7 : 0

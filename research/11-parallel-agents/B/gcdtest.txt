@@ -1,0 +1,8 @@
+N      : n=3447  gcd==M (d2 = 0 mod M) : 136   max gcd 387   gcd/M max 1.000  M median 199
+N'     : n=3471  gcd==M (d2 = 0 mod M) : 18   max gcd 5789   gcd/M max 1.000  M median 3675
+e      : n=3447  gcd==M (d2 = 0 mod M) : 119   max gcd 391   gcd/M max 1.000  M median 199
+e'     : n=3471  gcd==M (d2 = 0 mod M) : 22   max gcd 7830   gcd/M max 1.000  M median 4090
+Y      : n=3466  gcd==M (d2 = 0 mod M) : 37   max gcd 1829   gcd/M max 1.000  M median 995
+z      : n=3469  gcd==M (d2 = 0 mod M) : 8   max gcd 6735   gcd/M max 1.000  M median 4507
+n      : n=3471  gcd==M (d2 = 0 mod M) : 0   max gcd 2267   gcd/M max 0.010  M median 707519
+NN'    : n=3471  gcd==M (d2 = 0 mod M) : 0   max gcd 52605   gcd/M max 0.200  M median 549423
