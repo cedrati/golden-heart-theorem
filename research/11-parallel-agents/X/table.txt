@@ -1,0 +1,105 @@
+================================================================================
+w (1, 9, 11, 2, 2) m 28 E (-575, -232, -518, -209) D 614660 {2: 2, 5: 1, 73: 1, 421: 1} contenu 2
+  Cl (22, 2) coord (8, 1) ordre 22 genre (0, 1) chi_p {5: 1, 73: -1, 421: -1}
+  reversible False miroir (1, 2, 2, 11, 9) long 5 max 11 somme 25 palindrome_rot False
+  bande: sommets/periode 27 admissibles 0
+  couche0: n=0 min|d2|=None ; couche1 (|j|<=60): n=62 min|d2|=1680 ; pgcd=240 ; residus d2/pgcd mod p: {3: [0, 1, 2], 5: [0, 1, 2, 3, 4], 7: [0, 1, 6], 11: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10], 13: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12]}
+  sols H: None
+================================================================================
+w (1, 2, 2, 11, 9) m 28 E (-727, -80, -518, -57) D 614660 {2: 2, 5: 1, 73: 1, 421: 1} contenu 2
+  Cl (22, 2) coord (14, 1) ordre 22 genre (0, 1) chi_p {5: 1, 73: -1, 421: -1}
+  reversible False miroir (1, 9, 11, 2, 2) long 5 max 11 somme 25 palindrome_rot False
+  bande: sommets/periode 27 admissibles 0
+  couche0: n=0 min|d2|=None ; couche1 (|j|<=60): n=59 min|d2|=1680 ; pgcd=240 ; residus d2/pgcd mod p: {3: [0, 1, 2], 5: [0, 1, 2, 3, 4], 7: [0, 1, 6], 11: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10], 13: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12]}
+  sols H: None
+================================================================================
+w (1, 1, 1, 7, 9) m 15 E (-210, -23, -137, -15) D 50629 {197: 1, 257: 1} contenu 1
+  Cl (16,) coord (4,) ordre 4 genre (0,) chi_p {197: 1, 257: 1}
+  reversible False miroir (1, 1, 1, 9, 7) long 5 max 9 somme 19 palindrome_rot False
+  bande: sommets/periode 21 admissibles 2
+  couche0: n=2 min|d2|=240 ; couche1 (|j|<=60): n=46 min|d2|=288 ; pgcd=48 ; residus d2/pgcd mod p: {3: [0, 1, 2], 5: [0, 1, 4], 7: [0, 1, 2, 3, 4, 5, 6], 11: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10], 13: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 11, 12]}
+  sols H: 1 1 1 7 9 H=3000 zeros 6 non-sols 0 hist dist {3: 3, 4: 1, 5: 2} best [((161, 128), True, 3), ((-101, 652), True, 3), ((-227, 1849), True, 3)] t=18
+================================================================================
+w (1, 2, 1, 6, 3, 2, 2) m 25 E (-479, -197, -355, -146) D 390629 {577: 1, 677: 1} contenu 1
+  Cl (28,) coord (17,) ordre 28 genre (1,) chi_p {577: -1, 677: -1}
+  reversible False miroir (1, 2, 1, 2, 2, 3, 6) long 7 max 6 somme 17 palindrome_rot False
+  bande: sommets/periode 19 admissibles 1
+  couche0: n=1 min|d2|=48 ; couche1 (|j|<=60): n=52 min|d2|=1440 ; pgcd=48 ; residus d2/pgcd mod p: {3: [0, 1, 2], 5: [0, 1, 4], 7: [0, 1, 2, 3, 4, 5, 6], 11: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10], 13: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12]}
+  sols H: 1 2 1 6 3 2 2 H=3000 zeros 65 non-sols 0 hist dist {3: 6, 4: 8, 5: 18, 6: 22, 7: 11} best [((-17, 5), True, 3), ((-41, 15), True, 3), ((247, 170), True, 3)] t=25
+================================================================================
+w (1, 1, 2, 1, 6, 3, 3) m 24 E (-491, -148, -282, -85) D 331780 {2: 2, 5: 1, 53: 1, 313: 1} contenu 2
+  Cl (42, 2) coord (7, 1) ordre 6 genre (1, 1) chi_p {5: 1, 53: -1, 313: -1}
+  reversible False miroir (1, 1, 3, 3, 6, 1, 2) long 7 max 6 somme 17 palindrome_rot False
+  bande: sommets/periode 19 admissibles 1
+  couche0: n=1 min|d2|=48 ; couche1 (|j|<=60): n=25 min|d2|=3072 ; pgcd=48 ; residus d2/pgcd mod p: {3: [0, 1, 2], 5: [0, 1, 4], 7: [0, 1, 2, 3, 4, 5, 6], 11: [0, 2, 3, 4, 5, 6, 7, 8, 9, 10], 13: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12]}
+  sols H: 1 1 2 1 6 3 3 H=3000 zeros 2 non-sols 0 hist dist {4: 1, 6: 1} best [((521, 309), True, 4), ((-187, 1017), True, 6)] t=16
+================================================================================
+w (1, 1, 2, 3, 4, 1, 5) m 24 E (-523, -90, -308, -53) D 331780 {2: 2, 5: 1, 53: 1, 313: 1} contenu 2
+  Cl (42, 2) coord (41, 1) ordre 42 genre (1, 1) chi_p {5: 1, 53: -1, 313: -1}
+  reversible False miroir (1, 1, 5, 1, 4, 3, 2) long 7 max 5 somme 17 palindrome_rot False
+  bande: sommets/periode 19 admissibles 1
+  couche0: n=1 min|d2|=48 ; couche1 (|j|<=60): n=24 min|d2|=288 ; pgcd=48 ; residus d2/pgcd mod p: {3: [0, 1, 2], 5: [0, 1, 4], 7: [0, 1, 2, 3, 4, 5, 6], 11: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10], 13: [0, 2, 3, 4, 6, 7, 8, 9, 10, 11, 12]}
+  sols H: 1 1 2 3 4 1 5 H=3000 zeros 1 non-sols 0 hist dist {4: 1} best [((-285, 1594), True, 4)] t=12
+================================================================================
+w (1, 1, 3, 3, 6, 1, 2) m 24 E (-481, -168, -272, -95) D 331780 {2: 2, 5: 1, 53: 1, 313: 1} contenu 2
+  Cl (42, 2) coord (35, 1) ordre 6 genre (1, 1) chi_p {5: 1, 53: -1, 313: -1}
+  reversible False miroir (1, 1, 2, 1, 6, 3, 3) long 7 max 6 somme 17 palindrome_rot False
+  bande: sommets/periode 19 admissibles 2
+  couche0: n=2 min|d2|=48 ; couche1 (|j|<=60): n=22 min|d2|=3072 ; pgcd=48 ; residus d2/pgcd mod p: {3: [0, 1, 2], 5: [0, 1, 4], 7: [0, 1, 2, 3, 4, 5, 6], 11: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10], 13: [0, 1, 3, 4, 5, 6, 8, 9, 10, 11, 12]}
+  sols H: 1 1 3 3 6 1 2 H=3000 zeros 3 non-sols 0 hist dist {4: 1, 5: 1, 7: 1} best [((456, 269), True, 4), ((-456, 991), True, 5), ((1872, 2393), True, 7)] t=11
+================================================================================
+w (1, 1, 5, 1, 4, 3, 2) m 24 E (-467, -202, -252, -109) D 331780 {2: 2, 5: 1, 53: 1, 313: 1} contenu 2
+  Cl (42, 2) coord (1, 1) ordre 42 genre (1, 1) chi_p {5: 1, 53: -1, 313: -1}
+  reversible False miroir (1, 1, 2, 3, 4, 1, 5) long 7 max 5 somme 17 palindrome_rot False
+  bande: sommets/periode 19 admissibles 1
+  couche0: n=1 min|d2|=48 ; couche1 (|j|<=60): n=24 min|d2|=288 ; pgcd=48 ; residus d2/pgcd mod p: {3: [0, 1, 2], 5: [0, 1, 4], 7: [0, 1, 2, 3, 4, 5, 6], 11: [0, 1, 2, 3, 4, 5, 6, 8, 9, 10], 13: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12]}
+  sols H: 1 1 5 1 4 3 2 H=3000 zeros 3 non-sols 0 hist dist {5: 2, 6: 1} best [((103, 174), True, 5), ((653, 474), True, 5), ((-623, 2946), True, 6)] t=12
+================================================================================
+w (1, 1, 1, 9, 7) m 15 E (-206, -29, -135, -19) D 50629 {197: 1, 257: 1} contenu 1
+  Cl (16,) coord (12,) ordre 4 genre (0,) chi_p {197: 1, 257: 1}
+  reversible False miroir (1, 1, 1, 7, 9) long 5 max 9 somme 19 palindrome_rot False
+  bande: sommets/periode 21 admissibles 1
+  couche0: n=1 min|d2|=240 ; couche1 (|j|<=60): n=46 min|d2|=240 ; pgcd=48 ; residus d2/pgcd mod p: {3: [0, 1, 2], 5: [0, 1, 4], 7: [0, 1, 2, 3, 4, 5, 6], 11: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10], 13: [0, 1, 2, 4, 5, 6, 7, 8, 9, 11, 12]}
+  sols H: None
+================================================================================
+w (1, 2, 1, 2, 2, 3, 6) m 25 E (-560, -89, -409, -65) D 390629 {577: 1, 677: 1} contenu 1
+  Cl (28,) coord (11,) ordre 28 genre (1,) chi_p {577: -1, 677: -1}
+  reversible False miroir (1, 2, 1, 6, 3, 2, 2) long 7 max 6 somme 17 palindrome_rot False
+  bande: sommets/periode 19 admissibles 1
+  couche0: n=1 min|d2|=48 ; couche1 (|j|<=60): n=55 min|d2|=48 ; pgcd=48 ; residus d2/pgcd mod p: {3: [0, 1, 2], 5: [0, 1, 4], 7: [0, 1, 2, 3, 4, 5, 6], 11: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10], 13: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12]}
+  sols H: None
+================================================================================
+w (1, 1, 3, 3, 6, 1, 2) m 24 E (-481, -168, -272, -95) D 331780 {2: 2, 5: 1, 53: 1, 313: 1} contenu 2
+  Cl (42, 2) coord (35, 1) ordre 6 genre (1, 1) chi_p {5: 1, 53: -1, 313: -1}
+  reversible False miroir (1, 1, 2, 1, 6, 3, 3) long 7 max 6 somme 17 palindrome_rot False
+  bande: sommets/periode 19 admissibles 2
+  couche0: n=2 min|d2|=48 ; couche1 (|j|<=60): n=22 min|d2|=3072 ; pgcd=48 ; residus d2/pgcd mod p: {3: [0, 1, 2], 5: [0, 1, 4], 7: [0, 1, 2, 3, 4, 5, 6], 11: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10], 13: [0, 1, 3, 4, 5, 6, 8, 9, 10, 11, 12]}
+  sols H: 1 1 3 3 6 1 2 H=3000 zeros 3 non-sols 0 hist dist {4: 1, 5: 1, 7: 1} best [((456, 269), True, 4), ((-456, 991), True, 5), ((1872, 2393), True, 7)] t=11
+================================================================================
+w (1, 1, 5, 1, 4, 3, 2) m 24 E (-467, -202, -252, -109) D 331780 {2: 2, 5: 1, 53: 1, 313: 1} contenu 2
+  Cl (42, 2) coord (1, 1) ordre 42 genre (1, 1) chi_p {5: 1, 53: -1, 313: -1}
+  reversible False miroir (1, 1, 2, 3, 4, 1, 5) long 7 max 5 somme 17 palindrome_rot False
+  bande: sommets/periode 19 admissibles 1
+  couche0: n=1 min|d2|=48 ; couche1 (|j|<=60): n=24 min|d2|=288 ; pgcd=48 ; residus d2/pgcd mod p: {3: [0, 1, 2], 5: [0, 1, 4], 7: [0, 1, 2, 3, 4, 5, 6], 11: [0, 1, 2, 3, 4, 5, 6, 8, 9, 10], 13: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12]}
+  sols H: 1 1 5 1 4 3 2 H=3000 zeros 3 non-sols 0 hist dist {5: 2, 6: 1} best [((103, 174), True, 5), ((653, 474), True, 5), ((-623, 2946), True, 6)] t=12
+================================================================================
+w (1, 1, 2, 1, 6, 3, 3) m 24 E (-491, -148, -282, -85) D 331780 {2: 2, 5: 1, 53: 1, 313: 1} contenu 2
+  Cl (42, 2) coord (7, 1) ordre 6 genre (1, 1) chi_p {5: 1, 53: -1, 313: -1}
+  reversible False miroir (1, 1, 3, 3, 6, 1, 2) long 7 max 6 somme 17 palindrome_rot False
+  bande: sommets/periode 19 admissibles 1
+  couche0: n=1 min|d2|=48 ; couche1 (|j|<=60): n=25 min|d2|=3072 ; pgcd=48 ; residus d2/pgcd mod p: {3: [0, 1, 2], 5: [0, 1, 4], 7: [0, 1, 2, 3, 4, 5, 6], 11: [0, 2, 3, 4, 5, 6, 7, 8, 9, 10], 13: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12]}
+  sols H: 1 1 2 1 6 3 3 H=3000 zeros 2 non-sols 0 hist dist {4: 1, 6: 1} best [((521, 309), True, 4), ((-187, 1017), True, 6)] t=16
+================================================================================
+w (1, 1, 2, 3, 4, 1, 5) m 24 E (-523, -90, -308, -53) D 331780 {2: 2, 5: 1, 53: 1, 313: 1} contenu 2
+  Cl (42, 2) coord (41, 1) ordre 42 genre (1, 1) chi_p {5: 1, 53: -1, 313: -1}
+  reversible False miroir (1, 1, 5, 1, 4, 3, 2) long 7 max 5 somme 17 palindrome_rot False
+  bande: sommets/periode 19 admissibles 1
+  couche0: n=1 min|d2|=48 ; couche1 (|j|<=60): n=24 min|d2|=288 ; pgcd=48 ; residus d2/pgcd mod p: {3: [0, 1, 2], 5: [0, 1, 4], 7: [0, 1, 2, 3, 4, 5, 6], 11: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10], 13: [0, 2, 3, 4, 6, 7, 8, 9, 10, 11, 12]}
+  sols H: 1 1 2 3 4 1 5 H=3000 zeros 1 non-sols 0 hist dist {4: 1} best [((-285, 1594), True, 4)] t=12
+================================================================================
+w (2, 2, 5, 5, 5) m 28 E (-727, -140, -296, -57) D 614660 {2: 2, 5: 1, 73: 1, 421: 1} contenu 2
+  Cl (22, 2) coord (11, 0) ordre 2 genre (1, 0) chi_p {5: -1, 73: 1, 421: -1}
+  reversible True miroir (2, 2, 5, 5, 5) long 5 max 5 somme 19 palindrome_rot True
+  bande: sommets/periode 21 admissibles 1
+  couche0: n=1 min|d2|=0 ; couche1 (|j|<=60): n=39 min|d2|=5712 ; pgcd=48 ; residus d2/pgcd mod p: {3: [0, 1, 2], 5: [0, 1, 4], 7: [0, 2, 5], 11: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10], 13: [0, 1, 2, 3, 4, 6, 8, 9, 10, 11, 12]}
+  sols H: None
