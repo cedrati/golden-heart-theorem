@@ -1,0 +1,31 @@
+1. residues of d2/240 (43578 values)
+  mod    2: residue 0 occurs 21858 times; 0 residues missing
+  mod    3: residue 0 occurs 14345 times; 0 residues missing
+  mod    4: residue 0 occurs 10879 times; 0 residues missing
+  mod    5: residue 0 occurs 8929 times; 0 residues missing
+  mod    7: residue 0 occurs 14522 times; 4 residues missing [2, 3, 4, 5]
+  mod    8: residue 0 occurs 5639 times; 0 residues missing
+  mod    9: residue 0 occurs 4709 times; 0 residues missing
+  mod   11: residue 0 occurs 3938 times; 0 residues missing
+  mod   13: residue 0 occurs 3389 times; 0 residues missing
+  mod   16: residue 0 occurs 2861 times; 0 residues missing
+  mod   25: residue 0 occurs 1848 times; 0 residues missing
+  mod   27: residue 0 occurs 1548 times; 0 residues missing
+  mod   49: residue 0 occurs 2038 times; 28 residues missing
+  mod  343: residue 0 occurs 289 times; 196 residues missing
+  mod   14: residue 0 occurs 7279 times; 8 residues missing [2, 3, 4, 5, 9, 10, 11, 12]
+  mod   21: residue 0 occurs 4802 times; 12 residues missing
+  mod   28: residue 0 occurs 3627 times; 16 residues missing
+  mod   35: residue 0 occurs 3551 times; 20 residues missing
+  mod   56: residue 0 occurs 1908 times; 32 residues missing
+  mod   98: residue 0 occurs 1054 times; 56 residues missing
+  mod  168: residue 0 occurs 684 times; 96 residues missing
+  mod  840: residue 0 occurs 180 times; 480 residues missing
+  mod 1680: residue 0 occurs 81 times; 960 residues missing
+2. matrices commuting with E: p I + q (E - E3 I)/2, det = p^2 + -183 p q - 30044 q^2
+  q = 1, det +1: none
+  q = 1, det -1: none
+  q = 2, det +1: none
+  q = 2, det -1: solution
+  q = 1 has no solution and q = 2 gives +-E or +-E^-1: E is not a proper power, the symmetries are +-E^k
+3. fixed points of E: -0.403477, 1.110041; signs of d2: {('outside', '-'): 29468, ('inside', '+'): 6096, ('inside', '-'): 2114, ('outside', '+'): 5900}

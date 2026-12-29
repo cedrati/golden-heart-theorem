@@ -31,4 +31,10 @@ A first step in that direction (`C/d2_orbits.py`, output in `C/d2_orbits.txt`, *
 
 The question therefore becomes: on the orbits of *E*, does \|*d*<sub>2</sub>\| stay at least 1,680? A proof that \|*d*<sub>2</sub>\| is invariant under *E* would be the first lemma.
 
+Two more checks (`C/d2_congruences.py`, output in `C/d2_congruences.txt`, **computed**):
+
+- **No other symmetry of the class.** The matrices *g* with *g*<sup>−1</sup>*hg̃* = *h* are those that commute with *E*. *E* is not a power of a smaller matrix, so these symmetries are only ±*E*<sup>*k*</sup>. They cannot join the 9 orbits found above.
+- **No congruence can prove *d*<sub>2</sub> ≠ 0.** Modulo 7, *d*<sub>2</sub>/240 is 0, 1 or −1. For every other modulus tried (2 to 1,680, including 49, 343, 14, 840 and 1,680), the residue 0 does occur. So the floor at 1,680 is a matter of size, not of arithmetic: a proof will need an inequality, not a congruence.
+- The sign of *d*<sub>2</sub> does not follow the position of *c* relative to the two fixed points of *E*.
+
 Checked again by the main session: the double zero of *D*<sub>*c*</sub> at *u* = 1 for 12 random admissible *c* of the open class, and the fibre point −1137/6229.
