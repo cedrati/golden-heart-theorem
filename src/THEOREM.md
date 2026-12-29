@@ -280,7 +280,7 @@ h\ \text{is the DNA of a coincidence}\iff M e_1=z\thinspace v_c\ \text{for a fra
 
 The coincidence is then $g_2=g^{-1}$, $g_1=g^{-1}h$, and $z=\bar x$. Two facts make this work: a coincidence is exactly a zero corner ($J(g_1ST)-u^{-1}\Sigma(g_2)=u^{-1}X_{21}$), and $\rho$ depends only on the integer matrix (`Presentation.lean`). Changing $h$ inside its class conjugates $M$ by some $\rho(g)$. So **a class gives coincidences if and only if $Mv_c$ is a multiple of $v_{c'}$ for two fractions $c$ and $c'$**. At $u=1$, $c'$ is fixed by $c$; this is exactly what the searches test, one fraction $c$ at a time. What is missing for sufficiency is a reason why such a fraction exists when the two conditions hold.
 
-Tests at points add nothing: at the roots of unity of order $2n$ for $n\le5$, and exactly in the finite fields $\mathbb F_l$ for $l\le71$. They do not even exclude the 16 classes that only the ideals exclude, so an obstruction for the two open classes, if there is one, must be of the same global kind. The programs are in [research/10-first-seeds](research/10-first-seeds/).
+Tests at points add nothing: at the roots of unity of order $2n$ for $n\le5$, and exactly in the finite fields $\mathbb F_l$ for $l\le71$. Three global tests separate nothing either: the class group of the field of the half $x$ (trivial for all 168 classes that pass both conditions), and the real values of $u^2$, positive or negative. They do not even exclude the 16 classes that only the ideals exclude, so an obstruction for the two open classes, if there is one, must be of the same global kind. The programs are in [research/10-first-seeds](research/10-first-seeds/).
 
 **Open.**
 1. Are there other flanks for the heart of §2? We conjecture that there are none.
