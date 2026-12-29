@@ -11,4 +11,15 @@ Six Claude agents worked in parallel on the two open classes of *a* − *b* = 28
 | [`D/`](D/REPORT.md) | A devil's advocate: is the framework sound? | No flaw that changes a status: the notion of starting point covers every coincidence, the census of the 1,309 classes was redone independently, the search finds 12 starting points planted far away, the 1,141 exclusions are right. Two errors of wording, now corrected in §9 of the theorem: the mirror class had been searched only up to 20,000 (now 100,000), and 7 of the 16 classes excluded by the ideals have no pointwise obstruction |
 | [`L/`](L/REPORT.md) | The literature | Nothing on the precise question. Related tools: Ren–Yanagawa, Wakui, Miyamoto, the Burau annulus (Morier-Genoud–Ovsienko–Veselov; Elzenaar, Gong, Martin, Schillewaert), Jouteur's uniqueness result |
 
+## Afterwards: the values of *d*<sub>2</sub> for the open class
+
+`C/d2_floor.py` (output in `C/d2_floor.txt`), on the 43,578 admissible *c* with denominator up to 1,000 (**computed**):
+
+- every value of *d*<sub>2</sub>(*c*) is a multiple of 240;
+- the smallest absolute value is 1,680 = 7 · 240, and it comes back again and again (*c* = 17/15, −5/17, −73/181, −43/219, −97/397, 491/453, …); the values 240, 480, …, 1,440 never occur;
+- *d*<sub>2</sub>/240 is congruent to 0, 1 or −1 modulo 7, never to ±2 or ±3; this does not exclude 0;
+- so a bound of the form \|*d*<sub>2</sub>(*c*)\| ≥ *C* · *N*, proposed by ChatGPT, is false: \|*d*<sub>2</sub>\|/*N* goes down to 1.7 for *N* < 1,000 and has no positive lower bound.
+
+The natural conjecture is rather \|*d*<sub>2</sub>(*c*)\| ≥ 1,680 for every admissible *c* of the open classes, which would prove that they are sterile. The fractions where the value 1,680 is reached look like a family, which would be the place to start.
+
 Checked again by the main session: the double zero of *D*<sub>*c*</sub> at *u* = 1 for 12 random admissible *c* of the open class, and the fibre point −1137/6229.
