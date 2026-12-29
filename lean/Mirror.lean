@@ -94,7 +94,79 @@ theorem mirror_D (hN : 1 + ((u : K) - (u : K)⁻¹) ^ 2 ≠ 0) (h g g' : Word) :
   rw [← key]; ring
 
 end Field
+
+/-! ## Le miroir dans `ℤ[u, 1/u]` et le coefficient `d₂` -/
+
+section Laurent
+open NoteA LaurentPolynomial Seeds Palindrome Converse
+
+local notation "LP" => LaurentPolynomial ℤ
+local notation "U" => ((uL : LP))
+local notation "V" => (((uL⁻¹ : LPˣ) : LP))
+
+/-- `D(u) = det(M v_g, v_{g'})`, comme polynôme de Laurent à coefficients entiers. -/
+noncomputable def DL (h g g' : Word) : LP :=
+  (ML h *ᵥ ((rep uL g).1 *ᵥ ![1, 0])) 0 * ((rep uL g').1 *ᵥ ![1, 0]) 1
+  - (ML h *ᵥ ((rep uL g).1 *ᵥ ![1, 0])) 1 * ((rep uL g').1 *ᵥ ![1, 0]) 0
+
+theorem DL_map {K : Type*} [Field K] (f : LP →+* K) (v : Kˣ) (hf : f U = v) (h g g' : Word) :
+    f (DL h g g') = DF v h g g' := by
+  have hf' : f V = (v : K)⁻¹ := by
+    have := congrArg f UV
+    rw [map_mul, map_one, hf] at this; exact eq_inv_of_mul_eq_one_right this
+  simp only [DL, DF, det2, MF, ML, K0L, K0, Matrix.mulVec, dotProduct, Fin.sum_univ_two, Matrix.mul_apply,
+    Matrix.sub_apply, Matrix.one_apply, map_sub, map_mul, map_add, map_one, map_zero, Golden.map_rep uL f v hf, hf, hf',
+    Matrix.of_apply, Matrix.cons_val', Matrix.cons_val_zero, Matrix.cons_val_one, Matrix.empty_val',
+    Matrix.cons_val_fin_one, Matrix.head_cons, Matrix.head_fin_const, map_neg, if_true, if_false]
+  simp
+
+theorem evL_bar (p : LP) : evL (bar p) = evL p := by
+  induction p using LaurentPolynomial.induction_on' with
+  | add p q hp hq => simp only [map_add, hp, hq]
+  | C_mul_T n a =>
+    have h1 : Units.map (evL : LP →* ℤ) uL = 1 := Units.ext evL_u
+    have h2 : evL ((uL⁻¹ ^ n : LPˣ) : LP) = 1 := by
+      change ((Units.map (evL : LP →* ℤ) (uL⁻¹ ^ n) : ℤˣ) : ℤ) = 1
+      rw [map_zpow, map_inv, h1]; simp
+    have h3 : evL (C a * T n) = a := by rw [evL, eval₂_C_mul_T]; simp
+    rw [bar, eval₂_C_mul_T, map_mul, h2, h3, eq_intCast, map_intCast, mul_one, Int.cast_id]
+
+/-- **Le miroir de `E`, dans `ℤ[u, 1/u]`** : `D_{E·c}(u) = −D_c(u⁻¹)`. -/
+theorem mirror_DL (h g g' : Word) : DL h (h * tilW g * wS) (h * tilW g' * wS) = -bar (DL h g g') := by
+  apply alg_inj
+  have hN : 1 + ((uK : KF) - (uK : KF)⁻¹) ^ 2 ≠ 0 := by rw [add_comm]; exact hN6
+  have hb : ((algebraMap LP KF).comp bar) U = ((uK⁻¹ : KFˣ) : KF) := by
+    rw [RingHom.comp_apply, bar_U, uK_inv_val]
+  rw [DL_map (algebraMap LP KF) uK rfl, mirror_D uK hN, map_neg, ← RingHom.comp_apply,
+    DL_map ((algebraMap LP KF).comp bar) uK⁻¹ hb]
+
+/-- `D` s'écrit au plus d'une façon `(u − 1)² Q` : `ℤ[u, 1/u]` est intègre et `u − 1 ≠ 0`. -/
+theorem factor_unique (P Q₁ Q₂ : LP) (h₁ : P = (U - 1) ^ 2 * Q₁) (h₂ : P = (U - 1) ^ 2 * Q₂) : Q₁ = Q₂ := by
+  have hne : (U - 1) ^ 2 ≠ 0 := by
+    apply pow_ne_zero
+    intro h0
+    have := congrArg (LaurentPolynomial.eval₂ (Int.castRingHom ℚ) (Units.mk0 (2 : ℚ) two_ne_zero)) h0
+    rw [map_sub, map_one, map_zero] at this
+    have e : LaurentPolynomial.eval₂ (Int.castRingHom ℚ) (Units.mk0 (2 : ℚ) two_ne_zero) U = 2 := by
+      change LaurentPolynomial.eval₂ _ _ (T 1) = _; rw [eval₂_T]; simp
+    rw [e] at this; norm_num at this
+  exact mul_left_cancel₀ hne (h₁.symm.trans h₂)
+
+/-- **Le coefficient `d₂` change seulement de signe.** Si `D_c = (u − 1)² Q`, avec `d₂ = Q(1)`, alors
+`D_{E·c} = (u − 1)² Q'` avec `Q'(1) = −Q(1)`. Donc `|d₂(E·c)| = |d₂(c)|`. -/
+theorem mirror_d2 (h g g' : Word) (Q : LP) (hQ : DL h g g' = (U - 1) ^ 2 * Q) :
+    ∃ Q' : LP, DL h (h * tilW g * wS) (h * tilW g' * wS) = (U - 1) ^ 2 * Q' ∧ evL Q' = -evL Q := by
+  refine ⟨-(V ^ 2 * bar Q), ?_, ?_⟩
+  · rw [mirror_DL, hQ, map_mul, map_pow, map_sub, map_one, bar_U]
+    linear_combination (bar Q * (1 + U * V - 2 * V)) * UV
+  · rw [map_neg, map_mul, map_pow, evL_V, evL_bar]; ring
+
+end Laurent
+
 end Mirror
 end Obstruction
 
 #print axioms Obstruction.Mirror.mirror_D
+#print axioms Obstruction.Mirror.mirror_DL
+#print axioms Obstruction.Mirror.factor_unique
+#print axioms Obstruction.Mirror.mirror_d2
