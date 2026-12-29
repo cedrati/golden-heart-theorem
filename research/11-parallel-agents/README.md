@@ -111,6 +111,15 @@ Four agents (**Q**, **Q-lean**, **LQ**, **K**); main results checked again by th
 
 - Rule B, "the first soil is an admissible vertex of the strip, and so is its partner", holds for 124 of the 166 fertile classes (**computed**). For the cousin (2,2,5,5,5), the soil 5/2 = [2;2] and its partner [2;2,5,5] are prefixes of the word.
 - **The twins and their mirror have no admissible vertex in their strip at all**, for every rotation of the word (**computed**, exact; checked again by the main session). So rule B gives no candidate.
-- **But this is not a proof**: 18 fertile classes also have no admissible vertex in their strip (for instance (3,3,3,5,5) and (1,1,1,2,1,2,1,2,6)), and their soils lie at Farey distance 1 or 2 from the strip. The first layer around the twins' strip (about 19,000 admissible points, |*k*| ≤ 10⁴) has no zero of *d*<sub>2</sub> (**computed**).
+- **But this is not a proof**: 18 fertile classes also have no admissible vertex in their strip (for instance (3,3,3,5,5) and (1,1,1,2,1,2,1,2,6)), and their soils lie at Farey distance at least 1 from the strip (agent H below corrects "1 or 2": some are at distance 3 to 5). The first layer around the twins' strip (about 19,000 admissible points, |*k*| ≤ 10⁴) has no zero of *d*<sub>2</sub> (**computed**).
 - Reversing the word transposes *E*; the twins are not reversible (their class and the mirror's are inverse), the cousin is, but 100 fertile classes are not reversible either (**computed**): no conclusion.
 - Next step: bound the Farey distance of the soils to the strip for the 18 "off-strip" fertile classes; a bounded rule (layer 2) would give a finite test for the twins (**conjecture**).
+
+## Agent H: the layers around the strip, and no finite test
+
+[`H/`](H/REPORT.md).
+
+- **Method** (**written proofs**, lemmas H1–H2): the Farey distance to the strip is computed exactly; along each line of Farey neighbours *g*<sub>0</sub> + *j f*<sub>*p*</sub> of a strip vertex *p*, a power of the parabolic matrix fixing *p* preserves admissibility, and *d*<sub>2</sub> is ± an explicit polynomial (degree ≤ 3) in the parameter on each residue class. So each infinite line of layer 1 reduces to the integer roots of explicit polynomials, found by exact factorisation.
+- **The twins** (**computed exactly**, for the 10 rotations of the twins and of the mirror, checked again by the main session): **no zero of *d*<sub>2</sub>, hence no soil, at Farey distance ≤ 1 from the strip, for every parameter.** At distance 2, none through a layer-1 vertex of parameter ≤ 200. The same method finds the soil of the cousin (2,2,5,5,5).
+- **Fertile classes** (**computed**, exact): minimal distance of a soil to the strip 0 for 124 classes, 1 for 20, 2 for 16, and at least 2 for 6 classes whose best known soils are at distance 3, 4 or 5 (for instance (1,1,1,7,9)). All zeros met are soils.
+- **Negative**: the natural bounded rule ("a soil at distance ≤ 2 with a small parameter") is false on 6 fertile classes, and the twins look like these. So **no finite test**, even conditional, comes out of the strip. Layer 2 reduces to integer points on explicit curves of bidegree ≤ (3, 3), which would need effective Siegel or Runge-type bounds.

@@ -1,0 +1,20 @@
+== 1,9,11,2,2
+lignes 27 lignes avec classes admissibles 17 zeros 0 lignes pleines 0
+== 9,11,2,2,1
+lignes 27 lignes avec classes admissibles 16 zeros 0 lignes pleines 0
+== 11,2,2,1,9
+lignes 27 lignes avec classes admissibles 16 zeros 0 lignes pleines 0
+== 2,2,1,9,11
+lignes 27 lignes avec classes admissibles 16 zeros 0 lignes pleines 0
+== 2,1,9,11,2
+lignes 27 lignes avec classes admissibles 16 zeros 0 lignes pleines 0
+== 1,2,2,11,9
+lignes 27 lignes avec classes admissibles 17 zeros 0 lignes pleines 0
+== 2,2,11,9,1
+lignes 27 lignes avec classes admissibles 16 zeros 0 lignes pleines 0
+== 2,11,9,1,2
+lignes 27 lignes avec classes admissibles 17 zeros 0 lignes pleines 0
+== 11,9,1,2,2
+lignes 27 lignes avec classes admissibles 17 zeros 0 lignes pleines 0
+== 9,1,2,2,11
+lignes 27 lignes avec classes admissibles 17 zeros 0 lignes pleines 0
