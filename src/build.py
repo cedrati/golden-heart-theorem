@@ -33,7 +33,7 @@ def inline(s):
                 a, i = group(s, i); o += "<i>%s%s</i>" % (a.strip(), {"bar": "\u0304", "tilde": "\u0303"}[k])
             elif k in ("mathrm", "text", "mathbf"):
                 a, i = group(s, i); o += "<b>%s</b>" % a if k == "mathbf" else a
-            elif k == "mathbb": a, i = group(s, i); o += {"Z": "ℤ", "Q": "ℚ"}[a.strip()]
+            elif k == "mathbb": a, i = group(s, i); o += {"Z": "ℤ", "Q": "ℚ", "F": "𝔽"}[a.strip()]
             elif k in ("frac", "dfrac"):
                 a, i = group(s, i); b, i = group(s, i); f = lambda t: "(%s)" % inline(t) if re.search(r"[-+]", t) else inline(t); o += f(a) + "/" + f(b)
             elif k == "pmod": a, i = group(s, i); o = o.rstrip() + NB + "(mod" + NB + inline(a) + ")"
