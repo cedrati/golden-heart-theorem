@@ -248,23 +248,31 @@ vérifient $J(A_n)=u^{-1}\Sigma(B_n)$ pour tout $n$.
 
 Lean ne dit pas que ces listes sont complètes. Cela vient des recherches (**calculé**).
 
-**Une condition sur les premières graines** (**vérifié par Lean**, `Palindrome.lean`). Posons $h=g_2^{-1}g_1$, comme au §8. Si $(A,B)$ est une coïncidence, alors
+**Deux conditions sur les premières graines** (**vérifié par Lean**, `Palindrome.lean` et `Seeds.lean`). Posons $h=g_2^{-1}g_1$, comme au §8, et $M=\rho(h)K_0-I$. Les deux ne dépendent que de $h$, l'« ADN » de la coïncidence. Si $(A,B)$ est une coïncidence, il existe des polynômes de Laurent $x$ et $y$, avec $x(1)=a-b$, tels que
+
+*le polynôme est une moitié multipliée par son miroir :*
 ```math
 -\delta^2-\mathrm{tr}\bigl(\rho(h)K_0\bigr)=\bar x\thinspace x
 ```
-pour un polynôme de Laurent $x$ avec $x(1)=a-b$ : un polynôme multiplié par son miroir. Le membre de gauche est toujours un palindrome, pour tout $h$ ; le théorème dit plus : pour une coïncidence, il se sépare en une moitié et son image dans le miroir. *Preuve.* Le membre de gauche est $\mathrm{det}\thinspace X$. D'après le §8, $X$ est triangulaire et sa première case diagonale est le miroir de la seconde. ∎
 
-La matrice $hW$ a pour déterminant $-1$ et pour trace $-(a-b)^2$ ; pour un écart $a-b$ donné, il n'y a donc qu'un nombre fini de classes de telles matrices. Pour $a-b$ de 1 à 26 (**calculé**) :
+*et l'idéal engendré par les coefficients de $M$ est engendré par $\bar x$, $y$ et $x$ :*
+```math
+\bigl(M_{11},M_{12},M_{21},M_{22}\bigr)=\bigl(\bar x,\ y,\ x\bigr),\qquad \delta\thinspace y=\bar x-x
+```
 
-| Classes | Nombre | Coïncidences |
-| --- | --- | --- |
-| qui ne vérifient pas la condition | 542 | aucune, d'après le théorème |
-| qui la vérifient | 123 | 102 donnent des coïncidences ; pour 21, aucune n'a été trouvée |
+Le membre de gauche de la première égalité est toujours un palindrome ; la condition dit qu'il se sépare en une moitié et son image dans le miroir. *Preuve.* $\rho(g_2)M=X$, qui est triangulaire de diagonale $(\bar x,x)$ d'après le §8. La première condition est $\mathrm{det}\thinspace X$. Pour la seconde, $\rho(g_2)$ est inversible, donc $M$ et $X$ ont le même idéal de coefficients. ∎
 
-Pour chaque classe, on cherche un point de départ $c=g\cdot\infty$ dans les coordonnées de la classe, de dénominateur jusqu'à 1 500 pour les 21. Ce n'est pas le dénominateur de la coïncidence. Pour $a-b\le11$, toute classe qui vérifie la condition donne des coïncidences. Les premières exceptions apparaissent à $a-b=12$. Une classe de plus, avec $a-b=24$, a été trouvée avec un point de départ de dénominateur 1 001 ; certaines des 21 donnent donc peut-être des coïncidences plus loin. Un test aux racines de l’unité d’ordre $2n$ pour $n\le5$, où le groupe est fini, n'en élimine aucune. Les programmes sont dans [research/10-first-seeds](research/10-first-seeds/).
+La matrice $hW$ a pour déterminant $-1$ et pour trace $-(a-b)^2$ ; pour chaque écart $a-b$, il n'y a donc qu'un nombre fini de classes. Ce que donnent les deux conditions (**calculé**, sauf la mention « d'après le théorème ») :
+
+| $a-b$ | Classes | Échouent à une condition | Passent les deux | Passent les deux et donnent des coïncidences |
+| --- | --- | --- | --- | --- |
+| 1 à 26 | 665 | 563, aucune ne donne de coïncidence (d'après le théorème) | 102 | 102 |
+| 27 à 34, prédit avant la recherche | 644 | 578, aucune ne donne de coïncidence (d'après le théorème) | 66 | 64 trouvées ; 2 pas trouvées jusqu'à 20 000 |
+
+Pour $a-b$ de 1 à 26, les deux conditions donnent exactement les classes qui ont des coïncidences. Pour 27 à 34, les prédictions ont été écrites avant la recherche, et 64 des 66 ont été confirmées ; les deux autres sont les classes $(1,9,11,2,2)$ et $(1,2,2,11,9)$ de l'écart 28, qui ressemblent aux classes confirmées. Nous conjecturons donc que **les deux conditions sont aussi suffisantes**. Les 21 classes que la première condition laissait ouvertes échouent toutes à la seconde. Un test aux racines de l'unité d'ordre $2n$ pour $n\le5$ n'ajoute rien. Les programmes sont dans [research/10-first-seeds](research/10-first-seeds/).
 
 **Ouvert.**
 1. Y a-t-il d'autres bords pour le cœur du §2 ? Nous conjecturons que non.
-2. D'où viennent les premières coïncidences ? Une condition nécessaire est connue (ci-dessus) ; nous ne savons pas si elle est suffisante.
+2. D'où viennent les premières coïncidences ? Deux conditions nécessaires sont connues (ci-dessus) ; nous conjecturons qu'elles sont suffisantes.
 3. Quelles paires de fractions ont un point de départ, et pas seulement une matrice $\Lambda$ ?
 4. Y a-t-il une raison topologique, sur les nœuds eux-mêmes ?

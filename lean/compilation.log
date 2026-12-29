@@ -24,6 +24,7 @@ LambdaCriterion.lean  exit 0  errors 0
 Census.lean  exit 0  errors 0
 Germination.lean  exit 0  errors 0
 Palindrome.lean  exit 0  errors 0
+Seeds.lean  exit 0  errors 0
 Below3000_1.lean  exit 0  errors 0
 Below3000_2.lean  exit 0  errors 0
 Below3000_3.lean  exit 0  errors 0
@@ -74,6 +75,7 @@ NewHearts.lean  exit 0  errors 0
 'Obstruction.Germination.every_coincidence' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Obstruction.Germination.every_coincidence_unit' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Obstruction.Palindrome.palindrome' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Obstruction.Seeds.two_conditions' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Obstruction.Census.table3000_families' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Obstruction.Census.table3000_length' does not depend on any axioms
 'Obstruction.Census.table3000_sorted' depends on axioms: [propext, Classical.choice]
@@ -120,6 +122,7 @@ c9a2b02d6eb4ee32c2a54a5a5c76a733112f13b8ebb10cc10962aa123324e3f3  Heart.lean
 23fc9adf2d9bbeda511d706fe369ee06fc537be52677fdce30062914b923f1ab  Census.lean
 aeedcc44833edf03fafff0df00b0da152525a8f19e74c32aa0b49848c2dc0a9f  Germination.lean
 f23c07791898b62e033c16dc19e347a3ffb5f860bb0dc75d7b9cc38ec4a76cc0  Palindrome.lean
+ea6604c9ff9ef1c766dc270fbf4d713dd38cc1f80f0c11bad1bd5a4306a99aba  Seeds.lean
 dede5106cdd0d2aa0bb5632765150ca11f8fe48e96904a46bac39b79bf05301e  Below3000_1.lean
 ab5fdc4a4b063aa18a51c0eb2fa9e23aa1d767c8a8f4df9d16366f64e1c74ae6  Below3000_2.lean
 cd5b1f9deb46ee4f5415c42f08c164a3dea95a8e72a62a03c26ada2174672b8c  Below3000_3.lean
