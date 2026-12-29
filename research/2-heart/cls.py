@@ -1,8 +1,9 @@
+import os as _os; RES=_os.path.dirname(_os.path.dirname(_os.path.abspath(__file__)))
 # classes de conjugaison E = gamma_b'^-1 gamma_a W (det -1, trace -m^2) pour chaque coincidence
 import pickle
 from collections import Counter,defaultdict
 from math import gcd,isqrt
-R=pickle.load(open('/home/claude/note57_pente/hits.pkl','rb'))
+R=pickle.load(open(_os.path.join(RES,'1-slope-and-core/hits.pkl'),'rb'))
 def mul(A,B): return (A[0]*B[0]+A[1]*B[2],A[0]*B[1]+A[1]*B[3],A[2]*B[0]+A[3]*B[2],A[2]*B[1]+A[3]*B[3])
 def gam(a,s):
     a%=s; d=pow(a,-1,s); return (a,(a*d-1)//s,s,d)

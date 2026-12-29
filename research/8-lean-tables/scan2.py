@@ -1,7 +1,8 @@
-exec(open('/tmp/lh/words.py').read())
+import os as _os; RES=_os.path.dirname(_os.path.dirname(_os.path.abspath(__file__)))
+exec(open(_os.path.join(RES,'8-lean-tables/words.py')).read())
 from collections import defaultdict,Counter
-find=[p for p in ['/home/claude/note59_lambda','/home/claude/golden-heart-theorem/research'] ]
-R=pickle.load(open('/home/claude/note57_pente/hits.pkl','rb')); print('hits',len(R),R[:3],Counter(m for s,a,m in R))
+find=[p for p in [_os.path.join(RES,'3-lambda'),RES] ]
+R=pickle.load(open(_os.path.join(RES,'1-slope-and-core/hits.pkl'),'rb')); print('hits',len(R),R[:3],Counter(m for s,a,m in R))
 S={r for r in rows}|{(19,11,4,7,6,Fr(3,7)),(155,32,24,8,6,Fr(11,24)),(151,31,22,9,8,Fr(7,27)),(4045,718,709,9,5,Fr(28,45)),(85,52,46,6,8,Fr(1,3)),(151,112,103,9,8,Fr(7,27)),(1339,203,194,9,8,Fr(7,27)),(1685,448,439,9,10,Fr(4,27)),(85,67,61,6,8,Fr(1,3))}
 cl=defaultdict(list)
 for s0,a0,b0,m,t,c0 in sorted(S):
@@ -9,7 +10,7 @@ for s0,a0,b0,m,t,c0 in sorted(S):
     if (X1[0],X1[1])!=(m,t): print('!!',s0,a0,b0,X1,m,t); continue
     E0=Ep(G10,G20); cl[m,ecls(E0)].append((G10,G20,E0,c0,c0+Fr(t,m)))
 orb=lambda a,s:min(a%s,s-a%s,pow(a,-1,s),s-pow(a,-1,s))
-_o,DD=pickle.load(open('/tmp/s136/p.pkl','rb')); R=sorted(R)+[r for v in DD.values() for r in sorted(v)]
+_o,DD=pickle.load(open(_os.path.join(RES,'6-the-136/data/p.pkl'),'rb')); R=sorted(R)+[r for v in DD.values() for r in sorted(v)]
 seen=set();R2=[]
 for s,a,m in R:
     k=(s,orb(a,s),orb(a-m,s))
@@ -36,4 +37,4 @@ for s,a,m in R:
     if best: data.append(best)
     else: miss.append((s,a,m))
 print('ok',len(data),'miss',len(miss),miss[:10],Counter(x[2] for x in miss)); C=sorted(d[0] for d in data); print(C[0],C[len(C)//2],C[-10:])
-pickle.dump(data,open('/tmp/lh/data2.pkl','wb'))
+pickle.dump(data,open(_os.path.join(RES,'8-lean-tables/data/data2.pkl'),'wb'))

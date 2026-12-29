@@ -1,4 +1,5 @@
-import sys; sys.path[:0]=['/home/claude/note59_lambda','/home/claude/note57_pente','/home/claude/note58_coeur','/home/claude/note50_doree']
+import os as _os; RES=_os.path.dirname(_os.path.dirname(_os.path.abspath(__file__)))
+import sys; sys.path[:0]=[_os.path.join(RES,'3-lambda'),_os.path.join(RES,'1-slope-and-core'),_os.path.join(RES,'2-heart'),_os.path.join(RES,'0-shared/doree')]
 import pickle,c as C
 from fractions import Fraction as Fr
 from math import gcd

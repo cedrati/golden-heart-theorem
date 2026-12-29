@@ -1,3 +1,4 @@
+import os as _os; RES=_os.path.dirname(_os.path.dirname(_os.path.abspath(__file__)))
 import sys; sys.argv=['x','1']
 exec(open('census_inf.py').read().split("res={}; st=Counter()")[0])
 import time
@@ -19,7 +20,7 @@ for key in keys:
     info.append((key[0],best))
 print('sans graine triangulaire',sum(b is None for _,b in info),'commute a T',Counter(b[3] for _,b in info if b))
 print('pas (denominateur de la translation):',sorted(b[0] for _,b in info if b)); print('|m|',sorted(b[1] for _,b in info if b))
-pickle.dump(info,open('/tmp/info60.pkl','wb'))
+pickle.dump(info,open(_os.path.join(RES,'5-last-sixty/data/info60.pkl'),'wb'))
 # prolonge la recherche, pour les pas petits
 t0=time.time(); found=0; tried=[]
 for s,b in sorted((x for x in info if x[1]),key=lambda x:x[1][0]):

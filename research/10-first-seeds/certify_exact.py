@@ -1,11 +1,12 @@
-exec(open('/tmp/adn/ideal.py').read().split("\nif __name__")[0])
+import os as _os; RES=_os.path.dirname(_os.path.dirname(_os.path.abspath(__file__)))
+exec(open(_os.path.join(RES,'10-first-seeds/ideal.py')).read().split("\nif __name__")[0])
 import subprocess
-L=[l.rstrip('\n').split('\t') for l in open('/home/claude/golden-heart-theorem/research/10-first-seeds/classes.tsv') if not l.startswith('#')][1:]
+L=[l.rstrip('\n').split('\t') for l in open(_os.path.join(RES,'10-first-seeds/classes.tsv')) if not l.startswith('#')][1:]
 sel=[(int(m),tuple(map(int,w.split()))) for m,w,s,_ in L if s=='GIVES']
 inp=[];own=[]
 for i,(m,w) in enumerate(sel):
     for r in range(len(w)): inp.append("%d %d %d %d %d %d\n"%(len(own),m,*Eof(w[r:]+w[:r]))); own.append((i,r))
-ps=[subprocess.Popen(['/tmp/adn/s','1500'],stdin=subprocess.PIPE,stdout=subprocess.PIPE,text=True) for _ in (0,1)]
+ps=[subprocess.Popen([_os.path.join(RES,'10-first-seeds/s'),'1500'],stdin=subprocess.PIPE,stdout=subprocess.PIPE,text=True) for _ in (0,1)]
 for p,b in zip(ps,(inp[::2],inp[1::2])): p.stdin.write(''.join(b)); p.stdin.close()
 hit={}
 for p in ps:
@@ -47,5 +48,5 @@ o=['# One exact coincidence for each of the 166 classes that give coincidences (
 for m,w,s,a,b in sorted(ex,key=lambda z:(z[0],z[1])):
     if s<0: s,a,b=-s,-a,-b
     o.append('%d\t%s\t%d\t%d\t%d'%(m,' '.join(map(str,w)),s,a,b))
-open('/home/claude/golden-heart-theorem/research/10-first-seeds/coincidences.tsv','w').write('\n'.join(o)+'\n')
-pickle.dump(ex,open('/tmp/adn/exact166.pkl','wb'))
+open(_os.path.join(RES,'10-first-seeds/coincidences.tsv'),'w').write('\n'.join(o)+'\n')
+pickle.dump(ex,open(_os.path.join(RES,'10-first-seeds/data/exact166.pkl'),'wb'))

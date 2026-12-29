@@ -1,7 +1,8 @@
+import os as _os; RES=_os.path.dirname(_os.path.dirname(_os.path.abspath(__file__)))
 # Pour une graine (g1,g2) [X = rho(g1)K0 - rho(g2), X(1) = (m,t;0,m)] : ensemble admissible (test direct sur les pointes),
 # coincidences engendrees A=g'^-1 g1 g~ S T, B=g'^-1 g2 g, comparees aux hits de la meme classe E.
 import sys,pickle
-sys.path.insert(0,'/home/claude/note59_lambda'); sys.path.insert(1,'/home/claude/note57_pente')
+sys.path.insert(0,_os.path.join(RES,'3-lambda')); sys.path.insert(1,_os.path.join(RES,'1-slope-and-core'))
 from math import gcd,isqrt
 from fractions import Fraction as Fr
 import c as C59
@@ -15,7 +16,7 @@ def gof(e,N):
     if N<0: e,N=-e,-N
     d=pow(e%N,-1,N) if N>1 else 0; b=(e*d-1)//N; return (e,b,N,d)
 def orb(a,s): i=pow(a,-1,s); return min(a%s,s-a%s,i,s-i)
-R=pickle.load(open('/home/claude/note57_pente/hits.pkl','rb'))
+R=pickle.load(open(_os.path.join(RES,'1-slope-and-core/hits.pkl'),'rb'))
 def run(seed,NM,SM=30000):
     m,t,z,x,j=seed
     # reconstruire g1,g2 comme dans c.py

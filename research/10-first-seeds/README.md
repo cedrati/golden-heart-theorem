@@ -25,4 +25,4 @@ For a class that is excluded, the necessary condition is a Lean theorem; the eva
 | `ff.py`, `ff2.py`, `ff3.py` | an exact test in finite fields 𝔽<sub>l</sub>, *l* ≤ 71: all pairs (*v<sub>c</sub>*, *v<sub>Rc</sub>*) modulo *l*, with *R* = (*E* − 1)/(*a* − *b*), as orbits of a finite-index group. It excludes neither the two open classes nor the classes that only the ideals exclude; for large *l* every pair is reached, so such a test sees nothing |
 | `certify_exact.py` | builds one coincidence for each class from the starting points found, and checks it exactly; writes `coincidences.tsv` |
 
-The programs are kept as they were used; their paths point to the working environment.
+The programs are kept as they were used, and their data are in [`data/`](data/). Compile the search first: `gcc -O3 -o s s.c`. Then, for example, `python3 table.py` rebuilds `classes.tsv`, and `python3 certify_exact.py` rebuilds `coincidences.tsv` (a few minutes).

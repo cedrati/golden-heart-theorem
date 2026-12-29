@@ -1,6 +1,7 @@
-exec(open('/tmp/adn/ff.py').read().split("\nif __name__")[0])
+import os as _os; RES=_os.path.dirname(_os.path.dirname(_os.path.abspath(__file__)))
+exec(open(_os.path.join(RES,'10-first-seeds/ff.py')).read().split("\nif __name__")[0])
 import random,time
-L=[x.rstrip('\n').split('\t') for x in open('/home/claude/golden-heart-theorem/research/10-first-seeds/classes.tsv') if not x.startswith('#')][1:]
+L=[x.rstrip('\n').split('\t') for x in open(_os.path.join(RES,'10-first-seeds/classes.tsv')) if not x.startswith('#')][1:]
 sel=[(int(m),tuple(map(int,w.split())),s,r) for m,w,s,r in L if (s=='OPEN' and w.startswith('1 9')) or (r=='ideal' and m in ('18','22'))][:3]
 for m,w,s,r in sel:
     E=Eof(w); G=gammaR(E,m); t=time.time(); out=[]

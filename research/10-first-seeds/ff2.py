@@ -1,5 +1,6 @@
-exec(open('/tmp/adn/ff.py').read().split("\nif __name__")[0])
-L=[x.rstrip('\n').split('\t') for x in open('/home/claude/golden-heart-theorem/research/10-first-seeds/classes.tsv') if not x.startswith('#')][1:]
+import os as _os; RES=_os.path.dirname(_os.path.dirname(_os.path.abspath(__file__)))
+exec(open(_os.path.join(RES,'10-first-seeds/ff.py')).read().split("\nif __name__")[0])
+L=[x.rstrip('\n').split('\t') for x in open(_os.path.join(RES,'10-first-seeds/classes.tsv')) if not x.startswith('#')][1:]
 sel=[(int(m),tuple(map(int,w.split())),s,r) for m,w,s,r in L if s=='OPEN' or r=='ideal'][:6]+[(int(m),tuple(map(int,w.split())),s,r) for m,w,s,r in L if r.startswith('negative') and int(m)==28][:2]
 for m,w,s,r in sel:
     E=Eof(w); G=gammaR(E,m); res=[];sz=[]

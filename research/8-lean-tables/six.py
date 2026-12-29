@@ -1,4 +1,5 @@
-exec(open('/tmp/lh/words.py').read())
+import os as _os; RES=_os.path.dirname(_os.path.dirname(_os.path.abspath(__file__)))
+exec(open(_os.path.join(RES,'8-lean-tables/words.py')).read())
 def find(s,a,m,NM=60):
     g1,g2=seed(a,a-m,s); X1=tuple(p-q for p,q in zip(mul(g1,W),g2)); t=X1[1]; print(s,a,m,X1)
     step=abs(m)//gcd(m,t); Xs=[C59.X(g1,g2,0,uu) for uu in CU]

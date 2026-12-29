@@ -1,3 +1,4 @@
+import os as _os; RES=_os.path.dirname(_os.path.dirname(_os.path.abspath(__file__)))
 # independent exact check (no mod p): integer matrices -> polynomials by Euclid, J and Sigma
 import sympy as sp, pickle
 from fractions import Fraction as Fr
@@ -27,7 +28,7 @@ def JJ(M):
     return cl(p)
 Sig=lambda M:cl(rho(M)[1][0])
 til=lambda g:mul(mul(W,g),W); I=(1,0,0,1)
-d=[r[1:5] for r in pickle.load(open('/tmp/lh/data.pkl','rb'))]
+d=[r[1:5] for r in pickle.load(open(_os.path.join(RES,'8-lean-tables/data/data.pkl'),'rb'))]
 def g(a,s): y=pow(a,-1,s); return (a,(a*y-1)//s,s,y)
 st=mul(S,T); shown=0;ok=0
 for s,a,b,m in d[:60]:

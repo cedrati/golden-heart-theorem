@@ -1,5 +1,6 @@
+import os as _os; RES=_os.path.dirname(_os.path.dirname(_os.path.abspath(__file__)))
 import sys
-sys.path.insert(0,'/home/claude/note59_lambda')
+sys.path.insert(0,_os.path.join(RES,'3-lambda'))
 import sympy as sp
 from fractions import Fraction as Fr
 from seedgen import run, gof, mul, inv

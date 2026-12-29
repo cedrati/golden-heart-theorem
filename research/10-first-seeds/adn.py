@@ -1,6 +1,7 @@
+import os as _os; RES=_os.path.dirname(_os.path.dirname(_os.path.abspath(__file__)))
 import sys,pickle,random
-sys.path[:0]=['/home/claude/note58_coeur','/home/claude/golden-heart-theorem/research/9-germination','/home/claude/note59_lambda','/home/claude/note57_pente']
-import os; os.chdir('/home/claude/note58_coeur')
+sys.path[:0]=[_os.path.join(RES,'2-heart'),_os.path.join(RES,'9-germination'),_os.path.join(RES,'3-lambda'),_os.path.join(RES,'1-slope-and-core')]
+import os; os.chdir(_os.path.join(RES,'2-heart'))
 from cls import cyc
 import check_germ as Q
 import sympy as sp

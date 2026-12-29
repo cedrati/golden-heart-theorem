@@ -1,6 +1,7 @@
+import os as _os; RES=_os.path.dirname(_os.path.dirname(_os.path.abspath(__file__)))
 import sys; sys.argv=['x','1']
 exec(open('census_inf.py').read().split("res={}; st=Counter()")[0])
-f=open('/tmp/s60/all/in.txt','w'); f.write("%d %d\n"%(C59.CU[0][0],C59.CU[1][0])); n=skip=0
+f=open(_os.path.join(RES,'7-every-class/data/in.txt'),'w'); f.write("%d %d\n"%(C59.CU[0][0],C59.CU[1][0])); n=skip=0
 for key,L in Cn.items():
     done=False
     for r in sorted(L,key=lambda r:abs(r['m'])):

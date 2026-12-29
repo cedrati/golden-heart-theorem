@@ -1,5 +1,6 @@
+import os as _os; RES=_os.path.dirname(_os.path.dirname(_os.path.abspath(__file__)))
 import pickle
-D=pickle.load(open('/tmp/adn/cert.pkl','rb')); X=pickle.load(open('/tmp/adn/cert4.pkl','rb'))
+D=pickle.load(open(_os.path.join(RES,'10-first-seeds/data/cert.pkl'),'rb')); X=pickle.load(open(_os.path.join(RES,'10-first-seeds/data/cert4.pkl'),'rb'))
 late={(28,(1,9,11,2,2)),(28,(1,2,2,11,9))}
 o=["# All 1309 classes for a-b from 1 to 34. hW is conjugate to minus the product of the matrices (c,1;1,0), c in the word.",
 "# status: GIVES = coincidences were found; OPEN = passes both conditions, none found yet; NONE = excluded.",
@@ -18,4 +19,4 @@ for m,w,s,r in D:
         else: re='ideal'
     c[(1 if m<27 else 27,st,re.split(' ')[0])]+=1
     o.append("%d\t%s\t%s\t%s"%(m,' '.join(map(str,w)),st,re))
-open('/home/claude/golden-heart-theorem/research/10-first-seeds/classes.tsv','w').write('\n'.join(o)+'\n'); print(c,len(D))
+open(_os.path.join(RES,'10-first-seeds/classes.tsv'),'w').write('\n'.join(o)+'\n'); print(c,len(D))

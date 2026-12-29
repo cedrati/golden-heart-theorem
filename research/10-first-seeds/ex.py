@@ -1,5 +1,6 @@
+import os as _os; RES=_os.path.dirname(_os.path.dirname(_os.path.abspath(__file__)))
 import pickle,subprocess,sys
-sys.path[:0]=['/tmp/adn']; exec(open('adn.py').read().split("if __name__")[0])
+sys.path[:0]=[_os.path.join(RES,'10-first-seeds')]; exec(open('adn.py').read().split("if __name__")[0])
 o=pickle.load(open('out_10.pkl','rb')); mode=sys.argv[1]; NM=sys.argv[2]
 sel=[x for x in o if (x[3] is not None and x[4] is None)] if mode=='bad' else [x for x in o if x[4] is not None]
 inp='';n=0;own=[]

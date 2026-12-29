@@ -17,7 +17,9 @@
 
 The steps before the theorem are in [jones-rational-coincidences](https://github.com/cedrati/jones-rational-coincidences/tree/main/research): the golden family, the families F1 to F5, and the census below 3,000.
 
-**The programs** are kept as they were used. Their paths point to the working environment, and some of them read data files that are not archived here.
+**The programs** are kept as they were used, with their data. All paths are relative to this folder: each program finds its files from its own place, so it can be run from anywhere. Shared modules are in [`0-shared/`](0-shared/), data files in the `data/` folder of each step.
+
+To run them: Python 3.9 or later with `sympy` and `numpy` (and `cypari` for the ideals of step 10); the C files are compiled with `gcc -O3 -o NAME NAME.c` in their folder. Some programs take minutes or hours; the results they printed are kept next to them.
 
 ## Mistakes made on the way
 

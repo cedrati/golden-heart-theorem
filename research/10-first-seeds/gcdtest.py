@@ -1,4 +1,5 @@
-exec(open('/tmp/adn/ideal2.py').read().split("\nif __name__")[0])
+import os as _os; RES=_os.path.dirname(_os.path.dirname(_os.path.abspath(__file__)))
+exec(open(_os.path.join(RES,'10-first-seeds/ideal2.py')).read().split("\nif __name__")[0])
 from math import gcd
 import traceback
 res=Counter(); full=Counter(); bad=[]

@@ -1,7 +1,8 @@
+import os as _os; RES=_os.path.dirname(_os.path.dirname(_os.path.abspath(__file__)))
 # Pour chaque classe E du recensement (s<3000) ayant >=2 coincidences (a miroir pres) : graine = membre minimal (g=g'=1),
 # ensemble admissible (pointes N<=NM), coincidences engendrees (s<3000) vs membres de la classe.
 import sys,pickle
-sys.path.insert(0,'/home/claude/note59_lambda'); sys.path.insert(1,'/home/claude/note57_pente')
+sys.path.insert(0,_os.path.join(RES,'3-lambda')); sys.path.insert(1,_os.path.join(RES,'1-slope-and-core'))
 from math import gcd,isqrt
 from fractions import Fraction as Fr
 from collections import defaultdict,Counter
@@ -53,7 +54,7 @@ def run(row,members,NM,SM=3000):
     return len(adm),got
 if __name__=='__main__':
     NM=int(sys.argv[1])
-    Cn=pickle.load(open('/home/claude/note56_mech/census3.pkl','rb'))
+    Cn=pickle.load(open(_os.path.join(RES,'0-shared/mech/census3.pkl'),'rb'))
     G=defaultdict(set)
     for (s,_),L in Cn.items():
         for r in L: G[ecls(E_of(r['a'],r['b'],r['s']))].add((r['s'],r['a'],r['b'],bool(r['tor'])))

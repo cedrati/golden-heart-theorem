@@ -1,3 +1,4 @@
+import os as _os; RES=_os.path.dirname(_os.path.dirname(_os.path.abspath(__file__)))
 import sys,re,random; sys.argv=['x','1']
 exec(open('census_inf.py').read().split("res={}; st=Counter()")[0])
 random.seed(31337)
@@ -14,7 +15,7 @@ U=[]
 for _ in range(2):
     u=random.randrange(3,P); ui=pow(u,P-2,P); U.append((u,ui,pow((u-ui)%P,P-2,P)))
 ok=bad=0
-for l in open('/tmp/s60/all/out.txt'):
+for l in open(_os.path.join(RES,'7-every-class/data/out.txt')):
     m=re.match(r's (\d+) m (-?\d+) pas (\d+) : (-?\d+)/(\d+)',l)
     if not m: continue
     s,M,st,e,N=map(int,m.groups()); good=False

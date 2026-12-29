@@ -1,4 +1,5 @@
-import sys; sys.path.insert(0,'/home/claude/note57_pente')
+import os as _os; RES=_os.path.dirname(_os.path.dirname(_os.path.abspath(__file__)))
+import sys; sys.path.insert(0,_os.path.join(RES,'1-slope-and-core'))
 from slope import eq,gcd
 from collections import Counter
 orb=lambda a,s:min(a%s,s-a%s,pow(a,-1,s),s-pow(a,-1,s))

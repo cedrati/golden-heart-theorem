@@ -1,6 +1,7 @@
+import os as _os; RES=_os.path.dirname(_os.path.dirname(_os.path.abspath(__file__)))
 import sys,pickle,itertools
-exec(open('/tmp/adn/adn.py').read().split("if __name__")[0])
-o=pickle.load(open('/tmp/adn/out_10.pkl','rb'))
+exec(open(_os.path.join(RES,'10-first-seeds/adn.py')).read().split("if __name__")[0])
+o=pickle.load(open(_os.path.join(RES,'10-first-seeds/data/out_10.pkl'),'rb'))
 rows=[]
 for m in range(1,10):
     for k,E in classes(m).items():
@@ -33,4 +34,4 @@ for m,w,i in Bd: print(m,w,'moities',i['nh'],[ (len(c)-1,e,cy) for c,e,cy in i['
 print('--- germent, meme m que les 21')
 for m,w,i in G:
     if m in (12,15,18,20,21,22,24): print(m,w,'moities',i['nh'],[ (len(c)-1,e,cy) for c,e,cy in i['pairs']],'miroirs',[(len(c)-1,e,cy) for c,e,cy in i['selfm']])
-pickle.dump((G,Bd),open('/tmp/adn/halves.pkl','wb'))
+pickle.dump((G,Bd),open(_os.path.join(RES,'10-first-seeds/data/halves.pkl'),'wb'))

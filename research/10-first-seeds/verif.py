@@ -1,12 +1,13 @@
-exec(open('/tmp/adn/ideal.py').read().split("\nif __name__")[0])
+import os as _os; RES=_os.path.dirname(_os.path.dirname(_os.path.abspath(__file__)))
+exec(open(_os.path.join(RES,'10-first-seeds/ideal.py')).read().split("\nif __name__")[0])
 import subprocess,sys
-o=pickle.load(open('/tmp/adn/pred_27.pkl','rb')); sel=[x for x in o if x[2]!='pas norme']; todo=list(range(len(sel))); found={}
+o=pickle.load(open(_os.path.join(RES,'10-first-seeds/data/pred_27.pkl'),'rb')); sel=[x for x in o if x[2]!='pas norme']; todo=list(range(len(sel))); found={}
 for NM in (100,600,2500):
     inp=[];own=[]
     for i in todo:
         m,w,_=sel[i]
         for r in range(len(w)): inp.append("%d %d %d %d %d %d\n"%(len(own),m,*Eof(w[r:]+w[:r]))); own.append(i)
-    h=len(inp)//2; ps=[subprocess.Popen(['/tmp/adn/s',str(NM)],stdin=subprocess.PIPE,stdout=subprocess.PIPE,text=True) for _ in (0,1)]
+    h=len(inp)//2; ps=[subprocess.Popen([_os.path.join(RES,'10-first-seeds/s'),str(NM)],stdin=subprocess.PIPE,stdout=subprocess.PIPE,text=True) for _ in (0,1)]
     for p,b in zip(ps,(inp[::2],inp[1::2])): p.stdin.write(''.join(b)); p.stdin.close()
     for p in ps:
         for l in p.stdout:

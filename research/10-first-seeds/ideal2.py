@@ -1,4 +1,5 @@
-exec(open('/tmp/adn/ideal.py').read().split("\nif __name__")[0])
+import os as _os; RES=_os.path.dirname(_os.path.dirname(_os.path.abspath(__file__)))
+exec(open(_os.path.join(RES,'10-first-seeds/ideal.py')).read().split("\nif __name__")[0])
 from cypari import pari
 pari.allocatemem(2*10**9)
 def toq(d,s): # laurent dict in u times u^s -> dict in q

@@ -1,7 +1,8 @@
+import os as _os; RES=_os.path.dirname(_os.path.dirname(_os.path.abspath(__file__)))
 # couverture des classes restantes (memes conventions que cover.py) par la classe E
 import io,sys,contextlib
-sys.path.insert(0,'/home/claude/note57_pente'); import os
-here=os.getcwd(); os.chdir('/home/claude/note57_pente')
+sys.path.insert(0,_os.path.join(RES,'1-slope-and-core')); import os
+here=os.getcwd(); os.chdir(_os.path.join(RES,'1-slope-and-core'))
 with contextlib.redirect_stdout(io.StringIO()):
     src=open('cover.py').read(); ns={}; exec(src,ns)
 os.chdir(here)

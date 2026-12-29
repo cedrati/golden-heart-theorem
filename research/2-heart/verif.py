@@ -1,3 +1,4 @@
+import os as _os; RES=_os.path.dirname(_os.path.dirname(_os.path.abspath(__file__)))
 # Verification independante : (1) flank.py ; (2) enumeration des coincidences par l'ARBRE du theoreme, comparee a hits.pkl
 import sys
 from math import gcd,sqrt
@@ -29,8 +30,8 @@ def coin(p,e,N):
     return A,Bb
 if __name__=='__main__':
     if len(sys.argv)<2:
-        txt=open('/home/claude/note57_pente/flank.py').read().split('for p,NM in')[0]
-        sys.path.insert(0,'/home/claude/note57_pente'); ns={}; exec(txt,ns)
+        txt=open(_os.path.join(RES,'1-slope-and-core/flank.py')).read().split('for p,NM in')[0]
+        sys.path.insert(0,_os.path.join(RES,'1-slope-and-core')); ns={}; exec(txt,ns)
         for p,NM in ((3,120),(4,90),(5,130)):
             A=tree(p,NM-1); o=ns['run'](p,NM); bad=good=0
             for g,c,k,L,Rr,m in o:

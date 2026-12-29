@@ -1,8 +1,9 @@
+import os as _os; RES=_os.path.dirname(_os.path.dirname(_os.path.abspath(__file__)))
 # Recensement s<3000 : pour chaque classe E (graine = membre minimal, g=g'=1), existe-t-il une parabolique P_c (c pointe, N>=1)
 # entrelacee EXACTEMENT : X rho(P_c) = rho(P_c') X, c' = c + t/m ?  Si oui la classe contient une famille infinie
 # (orbite de la paire de base sous <T, P_c>) : definition non vide de "explique".
 import sys,pickle
-sys.path.insert(0,'/home/claude/note59_lambda'); sys.path.insert(1,'/home/claude/note57_pente')
+sys.path.insert(0,_os.path.join(RES,'3-lambda')); sys.path.insert(1,_os.path.join(RES,'1-slope-and-core'))
 from math import gcd
 from fractions import Fraction as Fr
 from collections import defaultdict,Counter
@@ -19,7 +20,7 @@ def minv(M): return (M[3],(P-M[1])%P,(P-M[2])%P,M[0])
 def par(g,uu):
     R=rho(g,uu); u,ui,di=uu; Tm=(u,1,0,ui); return mm(mm(R,Tm),minv(R))   # det rho = 1
 NM=int(sys.argv[1])
-Cn=pickle.load(open('/home/claude/note56_mech/census3.pkl','rb'))
+Cn=pickle.load(open(_os.path.join(RES,'0-shared/mech/census3.pkl'),'rb'))
 G=defaultdict(list)
 for (s,_),L in Cn.items():
     for r in L: G[ecls(E_of(r['a'],r['b'],r['s']))].append(r)

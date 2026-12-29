@@ -1,4 +1,5 @@
-exec(open('/tmp/lh/words.py').read())
+import os as _os; RES=_os.path.dirname(_os.path.dirname(_os.path.abspath(__file__)))
+exec(open(_os.path.join(RES,'8-lean-tables/words.py')).read())
 from c import X as XX
 Fail=0; data=[]
 allrows='all' in os.environ.get('MODE','')
@@ -35,4 +36,4 @@ for (key,L),r0 in zip(Cn.items(),rows):
 print('ok',len(data),'fail',Fail)
 C=sorted(d[0] for d in data); print('cost',C[0],C[len(C)//2],C[-20:],sum(C))
 print('letters',max(len(d[7])+len(d[8]) for d in data))
-pickle.dump(data,open('/tmp/lh/data.pkl','wb'))
+pickle.dump(data,open(_os.path.join(RES,'8-lean-tables/data/data.pkl'),'wb'))

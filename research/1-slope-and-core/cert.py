@@ -1,8 +1,9 @@
+import os as _os; RES=_os.path.dirname(_os.path.dirname(_os.path.abspath(__file__)))
 # Certificats EXACTS (polynomes de Laurent entiers, lib.py de la note 50) sur un echantillon tire au hasard, x=0..6
-import sys,random; sys.path.insert(0,'/home/claude/note50_doree')
+import sys,random; sys.path.insert(0,_os.path.join(RES,'0-shared/doree'))
 exec(open('rule.py').read().split("for p,NM in ((3,460)")[0])
 import importlib.util
-sp=importlib.util.spec_from_file_location('L50','/home/claude/note50_doree/lib.py'); L50=importlib.util.module_from_spec(sp); sp.loader.exec_module(L50)
+sp=importlib.util.spec_from_file_location('L50',_os.path.join(RES,'0-shared/doree/lib.py')); L50=importlib.util.module_from_spec(sp); sp.loader.exec_module(L50)
 def ex(p,N,r,x):
     l1=r+N*(p-2)//p
     if not 0<l1<N or gcd(l1,N)>1: return None

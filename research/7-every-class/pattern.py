@@ -1,3 +1,4 @@
+import os as _os; RES=_os.path.dirname(_os.path.dirname(_os.path.abspath(__file__)))
 import sys,re; sys.argv=['x','1']
 exec(open('census_inf.py').read().split("res={}; st=Counter()")[0])
 S={}
@@ -8,7 +9,7 @@ for key,L in Cn.items():
         if X1[2] or X1[0]!=X1[3] or X1[0]==0: continue
         S.setdefault((r0['s'],X1[0]),(r0,g1,g2,X1)); break
 c=Counter(); ex=[]
-for l in open('/tmp/s60/all/out.txt'):
+for l in open(_os.path.join(RES,'7-every-class/data/out.txt')):
     m=re.match(r's (\d+) m (-?\d+) pas (\d+) : (-?\d+)/(\d+)',l)
     if not m: continue
     s,M,st,e,N=map(int,m.groups())

@@ -1,8 +1,9 @@
+import os as _os; RES=_os.path.dirname(_os.path.dirname(_os.path.abspath(__file__)))
 # test: P = h T~ h^-1, h=g2^-1 g1 ; Q = g1 (g2^-1 T g2)~ g1^-1, on all 767+741 coincidences
-exec(open('/tmp/lh/words.py').read())
+exec(open(_os.path.join(RES,'8-lean-tables/words.py')).read())
 import sympy as sp
 til=lambda g:mul(mul(W,g),W); T=(1,1,0,1)
-d=[r[1:5] for r in pickle.load(open('/tmp/lh/data.pkl','rb'))+pickle.load(open('/tmp/lh/data2.pkl','rb'))]
+d=[r[1:5] for r in pickle.load(open(_os.path.join(RES,'8-lean-tables/data/data.pkl'),'rb'))+pickle.load(open(_os.path.join(RES,'8-lean-tables/data/data2.pkl'),'rb'))]
 rho_=C59.rho; ok=0; al=Counter()
 for s,a,b,m in d:
     g1,g2=seed(a,b if False else a,s)[0],seed(b,b,s)[1]

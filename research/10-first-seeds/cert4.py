@@ -1,4 +1,5 @@
-exec(open('/tmp/adn/cert2.py').read().split("\nif __name__")[0])
+import os as _os; RES=_os.path.dirname(_os.path.dirname(_os.path.abspath(__file__)))
+exec(open(_os.path.join(RES,'10-first-seeds/cert2.py')).read().split("\nif __name__")[0])
 from sympy import Poly, GF
 q_=sp.symbols('q'); s_=sp.symbols('s')
 def pmod(p,g,l): # lists high->low, g monic
@@ -27,7 +28,7 @@ def certext(a,LM=120,first=True):
             if any(any(pmod(p,c,l)) for p in Ns): return ('ext',l,c,'mult',e)
     return None
 if __name__=='__main__':
-    D=pickle.load(open('/tmp/adn/cert.pkl','rb')); rest=[(m,w) for m,w,s,r in D if s=='S' and not r]; V=[(m,w) for m,w,s,r in D if s=='V']
+    D=pickle.load(open(_os.path.join(RES,'10-first-seeds/data/cert.pkl'),'rb')); rest=[(m,w) for m,w,s,r in D if s=='S' and not r]; V=[(m,w) for m,w,s,r in D if s=='V']
     with Pool(2) as p: R=p.map(certext,rest,chunksize=1); RV=p.map(certext,V,chunksize=2)
     for z,r in zip(rest,R): print(*z,r)
-    print(Counter(bool(r) for r in R),'viables rejetes',[(z,r) for z,r in zip(V,RV) if r]); pickle.dump(dict(zip(rest,R)),open('/tmp/adn/cert4.pkl','wb'))
+    print(Counter(bool(r) for r in R),'viables rejetes',[(z,r) for z,r in zip(V,RV) if r]); pickle.dump(dict(zip(rest,R)),open(_os.path.join(RES,'10-first-seeds/data/cert4.pkl'),'wb'))

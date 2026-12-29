@@ -1,3 +1,4 @@
+import os as _os; RES=_os.path.dirname(_os.path.dirname(_os.path.abspath(__file__)))
 # Controle independant : on parcourt les paires admissibles (g,g') du fichier Lean (generateurs T, P/P', T^n a droite),
 # on forme les mots A(g,g'), B(g,g') EXACTEMENT comme dans Coeur.lean, on evalue rho par un evaluateur neuf (mod 2^61-1,
 # produit de matrices des lettres), on teste J(A)=u^-1 Sigma(B) et on compare les classes obtenues aux hits.
@@ -42,7 +43,7 @@ def norm_n(A):  # n tel que T^-n A T^-n ait coin inf. droit dans ]0,s[ (s>0)
     a,b,c,d=mi(A); 
     if c<0: return None
     return (d-1)//c if c else None
-R=pickle.load(open('/home/claude/note57_pente/hits.pkl','rb'))
+R=pickle.load(open(_os.path.join(RES,'1-slope-and-core/hits.pkl'),'rb'))
 def orb(a,s):
     i=pow(a,-1,s); return min(a%s,s-a%s,i,s-i)
 H={}

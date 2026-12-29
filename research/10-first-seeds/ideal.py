@@ -1,6 +1,7 @@
+import os as _os; RES=_os.path.dirname(_os.path.dirname(_os.path.abspath(__file__)))
 import pickle,sys,itertools
-exec(open('/tmp/adn/adn.py').read().split("if __name__")[0])
-G,Bd=pickle.load(open('/tmp/adn/halves.pkl','rb'))
+exec(open(_os.path.join(RES,'10-first-seeds/adn.py')).read().split("if __name__")[0])
+G,Bd=pickle.load(open(_os.path.join(RES,'10-first-seeds/data/halves.pkl'),'rb'))
 def Eof(w):
     E=(1,0,0,1)
     for q in w: E=im(E,(q,1,1,0))

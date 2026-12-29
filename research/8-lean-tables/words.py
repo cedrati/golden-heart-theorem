@@ -1,11 +1,12 @@
-import sys,os; sys.argv=['x','1']; os.chdir('/home/claude/note58_coeur')
-sys.path[:0]=['/home/claude/note58_coeur','/home/claude/note59_lambda','/home/claude/note57_pente','/tmp/lh']
-exec(open('/tmp/lh/seeds.py').read().split("print(len(Cn)")[0].split("exec(open(")[0]); 
+import os as _os; RES=_os.path.dirname(_os.path.dirname(_os.path.abspath(__file__)))
+import sys,os; sys.argv=['x','1']; os.chdir(_os.path.join(RES,'2-heart'))
+sys.path[:0]=[_os.path.join(RES,'2-heart'),_os.path.join(RES,'3-lambda'),_os.path.join(RES,'1-slope-and-core'),_os.path.join(RES,'8-lean-tables')]
+exec(open(_os.path.join(RES,'8-lean-tables/seeds.py')).read().split("print(len(Cn)")[0].split("exec(open(")[0]); 
 exec(open('census_inf.py').read().split("res={}; st=Counter()")[0])
 import pickle
 from math import isqrt
 from fractions import Fraction as Fr
-rows=pickle.load(open('/tmp/lh/seeds.pkl','rb'))
+rows=pickle.load(open(_os.path.join(RES,'8-lean-tables/data/seeds.pkl'),'rb'))
 iv=lambda M:(M[3],-M[1],-M[2],M[0]); I=(1,0,0,1)
 def seed(a,b,s):
     k=lambda x,g:mul((1,(x-g[0])//s,0,1),g)

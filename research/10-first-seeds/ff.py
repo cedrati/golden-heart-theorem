@@ -1,7 +1,8 @@
 """Exact finite-field obstruction.  c' = R c with R = (E-1)/m (det 1, rational).  Gamma_R = SL2Z cap R^-1 SL2Z R.
 Pairs (line v_c, line v_{Rc}) mod l = union over cusps c0 of Gamma_R of orbits of H = {(rho(g), rho(R g R^-1)) : g in Gamma_R}."""
+import os as _os; RES=_os.path.dirname(_os.path.dirname(_os.path.abspath(__file__)))
 import sys,pickle
-exec(open('/tmp/adn/ideal.py').read().split("\nif __name__")[0])
+exec(open(_os.path.join(RES,'10-first-seeds/ideal.py')).read().split("\nif __name__")[0])
 from math import gcd
 S_=(0,-1,1,0);T_=(1,1,0,1);Ti_=(1,-1,0,1);Si_=(0,1,-1,0)
 def adj(A): return (A[3],-A[1],-A[2],A[0])
@@ -75,7 +76,7 @@ def test(E,m,l,u,G=None):
         if (x*b[1]-y*b[0])%l==0: ok=True; break
     return ok,len(seen),len(reps)
 if __name__=='__main__':
-    L=[x.rstrip('\n').split('\t') for x in open('/home/claude/golden-heart-theorem/research/10-first-seeds/classes.tsv') if not x.startswith('#')][1:]
+    L=[x.rstrip('\n').split('\t') for x in open(_os.path.join(RES,'10-first-seeds/classes.tsv')) if not x.startswith('#')][1:]
     cls=[(int(m),tuple(map(int,w.split())),s) for m,w,s,_ in L if s in ('OPEN','GIVES')]
     sel=[c for c in cls if c[2]=='OPEN']+[c for c in cls if c[2]=='GIVES' and c[0]>=24]
     for m,w,s in sel:

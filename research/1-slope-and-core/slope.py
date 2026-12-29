@@ -1,8 +1,9 @@
-import sys; sys.path.insert(0,'/home/claude/note56_mech')
+import os as _os; RES=_os.path.dirname(_os.path.dirname(_os.path.abspath(__file__)))
+import sys; sys.path.insert(0,_os.path.join(RES,'0-shared/mech'))
 import pickle, random
 from collections import Counter
 from math import gcd
-C=pickle.load(open('/home/claude/note56_mech/census3.pkl','rb'))
+C=pickle.load(open(_os.path.join(RES,'0-shared/mech/census3.pkl'),'rb'))
 ok=Counter(); cc=Counter(); smod=Counter()
 for (s,_),L in C.items():
     for r in L:

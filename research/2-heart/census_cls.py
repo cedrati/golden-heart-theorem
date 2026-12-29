@@ -1,9 +1,10 @@
+import os as _os; RES=_os.path.dirname(_os.path.dirname(_os.path.abspath(__file__)))
 import pickle
 from collections import Counter,defaultdict
 from cls import cyc,E_of
 seeds=pickle.load(open('seeds.pkl','rb'))
 def ecls(E): r=cyc(E); return (E[0]+E[3],)+tuple(r)
-Cn=pickle.load(open('/home/claude/note56_mech/census3.pkl','rb'))
+Cn=pickle.load(open(_os.path.join(RES,'0-shared/mech/census3.pkl'),'rb'))
 G=defaultdict(list)
 for (s,key),L in Cn.items():
     for r in L: G[ecls(E_of(r['a'],r['b'],r['s']))].append((s,r['a'],r['b'],r['m'],bool(r['tor'])))

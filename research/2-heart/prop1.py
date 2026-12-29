@@ -1,3 +1,4 @@
+import os as _os; RES=_os.path.dirname(_os.path.dirname(_os.path.abspath(__file__)))
 import sympy as sp
 from seedwords import rho,u,d,U_
 from seedgen import gof
@@ -15,7 +16,7 @@ W=(0,1,1,0); inv=lambda M:(M[3],-M[1],-M[2],M[0])
 E2=ecls(mul(mul(inv((0,-1,1,-3)),(-1,2,-1,1)),W))
 # p=1 : g1=S^-1 L^0 T = S^-1 T, g2 = S^-1 T^2
 Si=(0,1,-1,0); E1=ecls(mul(mul(inv(mul(Si,(1,2,0,1))),mul(Si,(1,1,0,1))),W))
-Cn=pickle.load(open('/home/claude/note56_mech/census3.pkl','rb'))
+Cn=pickle.load(open(_os.path.join(RES,'0-shared/mech/census3.pkl'),'rb'))
 from collections import Counter
 c=Counter()
 for L in Cn.values():

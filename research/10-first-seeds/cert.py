@@ -1,4 +1,5 @@
-exec(open('/tmp/adn/ideal.py').read().split("\nif __name__")[0])
+import os as _os; RES=_os.path.dirname(_os.path.dirname(_os.path.abspath(__file__)))
+exec(open(_os.path.join(RES,'10-first-seeds/ideal.py')).read().split("\nif __name__")[0])
 import numpy as np
 from multiprocessing import Pool
 def primes(n):
@@ -45,11 +46,11 @@ if __name__=='__main__':
     ger={(m,w) for m,w,_ in G}
     for m in range(1,27):
         for k in classes(m): J.append((m,k[2],'V' if (m,k[2]) in ger else 'S'))
-    o=pickle.load(open('/tmp/adn/pred_27.pkl','rb')); J+=[(m,w,'V' if r=='OUI' else 'S') for m,w,r in o]
+    o=pickle.load(open(_os.path.join(RES,'10-first-seeds/data/pred_27.pkl'),'rb')); J+=[(m,w,'V' if r=='OUI' else 'S') for m,w,r in o]
     with Pool(2) as p: R=p.map(certify,[(m,w) for m,w,_ in J],chunksize=8)
     C=Counter((s,r[0] if r else None) for (m,w,s),r in zip(J,R)); print(len(J),C)
     print('l max',max(r[1] for r in R if r and r[0]=='fini'),'den',Counter(r[2] for r in R if r and r[0]=='reel'))
     print('sans certificat',[(m,w) for (m,w,s),r in zip(J,R) if s=='S' and not r][:40])
     print('viables avec certificat (doit etre vide)',[(m,w,r) for (m,w,s),r in zip(J,R) if s=='V' and r])
     print('les 21',[(m,w,R[[x[:2] for x in J].index((m,w))]) for m,w,_ in Bd])
-    pickle.dump([(m,w,s,r) for (m,w,s),r in zip(J,R)],open('/tmp/adn/cert.pkl','wb'))
+    pickle.dump([(m,w,s,r) for (m,w,s),r in zip(J,R)],open(_os.path.join(RES,'10-first-seeds/data/cert.pkl'),'wb'))
