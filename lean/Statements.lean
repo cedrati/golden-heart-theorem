@@ -13,6 +13,7 @@ l'identification de `|s|` avec le déterminant du nœud (classique).
 import EveryFamily
 import Knots
 import QRational
+import E2Bridge
 
 namespace Obstruction
 namespace Statements
@@ -103,6 +104,18 @@ example {K : Type*} [Field K] (u : Kˣ) (w : Word) :
     ((QRational.lamQ u w : Kˣ) : K) • (QRational.Cq u * (rep u w).1)
       = ((QRational.Mq u w : (Matrix (Fin 2) (Fin 2) K)ˣ) : Matrix _ _ K) * QRational.Cq u :=
   QRational.conj_rep u w
+
+/-! ## 7. La parité : somme du mot paire ⇒ `d₂` impair -/
+
+/-- Si `E = m(h) W` est une involution modulo 2 (cas « somme du mot paire »), avec `tr E = −μ²` et `c'` le partenaire
+de `c` (`(E − 1) v_c = μ v_{c'}` sur les matrices entières), alors `d₂ = Q(1)` est impair, donc jamais nul. -/
+example (h g g' : Word) (μ : ℤ) (hμ : μ ≠ 0)
+    (htr : ((m h).1 * (!![0, 1; 1, 0] : Matrix (Fin 2) (Fin 2) ℤ)).trace = -μ ^ 2)
+    (hinv : ((m h).1 * (!![0, 1; 1, 0] : Matrix (Fin 2) (Fin 2) ℤ)).map (Int.castRingHom (ZMod 2)) ≠ 1 ∧
+      ((m h).1 * (!![0, 1; 1, 0] : Matrix (Fin 2) (Fin 2) ℤ)).map (Int.castRingHom (ZMod 2)) * ((m h).1 * (!![0, 1; 1, 0] : Matrix (Fin 2) (Fin 2) ℤ)).map (Int.castRingHom (ZMod 2)) = 1)
+    (hadm : ((m h).1 * (!![0, 1; 1, 0] : Matrix (Fin 2) (Fin 2) ℤ) - 1) *ᵥ ((m g).1 *ᵥ ![1, 0]) = μ • ((m g').1 *ᵥ ![1, 0]))
+    (Q : LP) (hQ : Mirror.DL h g g' = (U - 1) ^ 2 * Q) : Odd (evL Q) :=
+  E2Bridge.d2_odd h g g' μ hμ htr hinv hadm Q hQ
 
 end Statements
 end Obstruction

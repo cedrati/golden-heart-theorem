@@ -1,0 +1,5 @@
+E2Bridge exit 0 errors 0 sorry 0
+'Obstruction.E2Bridge.rep_phi' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Obstruction.E2Bridge.core' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Obstruction.E2Bridge.d2_odd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Obstruction.E2Bridge.d2_even' depends on axioms: [propext, Classical.choice, Quot.sound]
