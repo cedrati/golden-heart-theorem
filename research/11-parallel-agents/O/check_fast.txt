@@ -1,0 +1,2 @@
+exact vs d2form, mismatches: 0 /1500
+abs vs pkl, mismatches: 0 / 43578  4.9s

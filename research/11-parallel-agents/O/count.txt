@@ -1,0 +1,37 @@
+orbites (representants canoniques, h=max(|e|,N)<=10000): 2167600
+plus petits niveaux |d2|/240 (niveau, nb orbites): [(7, 17), (20, 13), (34, 15), (48, 6), (57, 21), (63, 1), (98, 16), (99, 28), (105, 3), (127, 2), (146, 14), (153, 17), (154, 6), (167, 9), (168, 24)]
+min |d2| = 1680 ; zeros : 0
+
+|d2|=1680 : 17 orbites. representants (h, e/N, n=Q/m):
+   -5/17, 17/15, -43/219, -97/397, 491/453, -237/733, 743/677, 947/857, -263/967, 1695/1517, -1199/4911, 6115/5641, -1249/6369, -2721/8417, -2839/8779, -1887/9619, -2363/9675
+   n : [821, -149, 240091, 628469, 147691, 1141915, 159749, 102965, 3143915, -472379, 96270235, 22779269, 203261371, 150667291, 163691621, 463502629, 373450411]
+   X= 1000 :   9 orbites (total orbites    21726, ratio k/X=0.0090, k/log X=1.30)
+   X= 2000 :  10 orbites (total orbites    86750, ratio k/X=0.0050, k/log X=1.32)
+   X= 3000 :  10 orbites (total orbites   195151, ratio k/X=0.0033, k/log X=1.25)
+   X= 5000 :  11 orbites (total orbites   541969, ratio k/X=0.0022, k/log X=1.29)
+   X= 7500 :  13 orbites (total orbites  1218998, ratio k/X=0.0017, k/log X=1.46)
+   X=10000 :  17 orbites (total orbites  2167600, ratio k/X=0.0017, k/log X=1.85)
+
+|d2|=4800 : 13 orbites. representants (h, e/N, n=Q/m):
+   -1/9, 65/59, -109/337, -121/445, -137/561, 697/643, 781/699, -165/841, 2859/2605, 3641/3295, -1409/5765, 7111/6561, -1773/9041
+   n : [535, 809, 241049, 666089, 1255831, 296489, -99929, 3542809, 2362279, 1525079, 132472169, 31046935, 409585369]
+   X= 1000 :   8 orbites (total orbites    21726, ratio k/X=0.0080, k/log X=1.16)
+   X= 2000 :   8 orbites (total orbites    86750, ratio k/X=0.0040, k/log X=1.05)
+   X= 3000 :   9 orbites (total orbites   195151, ratio k/X=0.0030, k/log X=1.12)
+   X= 5000 :  10 orbites (total orbites   541969, ratio k/X=0.0020, k/log X=1.17)
+   X= 7500 :  12 orbites (total orbites  1218998, ratio k/X=0.0016, k/log X=1.34)
+   X=10000 :  13 orbites (total orbites  2167600, ratio k/X=0.0013, k/log X=1.41)
+
+|d2|=8160 : 15 orbites. representants (h, e/N, n=Q/m):
+   -17/41, -23/95, 127/117, -323/1647, -621/1921, -689/2533, -799/3271, -667/3399, -1275/3943, 4055/3741, 4437/3971, -1415/5203, 5605/5107, 7135/6457, 9123/8165
+   n : [-529, 36431, 9265, 13592065, 7848481, 21566801, 42679535, 57861409, 33031681, 10053649, -3243041, 91028081, 9073151, 5862671, -13671809]
+   X= 1000 :   3 orbites (total orbites    21726, ratio k/X=0.0030, k/log X=0.43)
+   X= 2000 :   5 orbites (total orbites    86750, ratio k/X=0.0025, k/log X=0.66)
+   X= 3000 :   6 orbites (total orbites   195151, ratio k/X=0.0020, k/log X=0.75)
+   X= 5000 :  11 orbites (total orbites   541969, ratio k/X=0.0022, k/log X=1.29)
+   X= 7500 :  14 orbites (total orbites  1218998, ratio k/X=0.0019, k/log X=1.57)
+   X=10000 :  15 orbites (total orbites  2167600, ratio k/X=0.0015, k/log X=1.63)
+h in [1,1000): min |d2|/h = 1.737, min |d2|/h^2 = 1.80e-03, mediane |d2|/h^2 = 254.1
+h in [1000,3000): min |d2|/h = 0.991, min |d2|/h^2 = 5.85e-04, mediane |d2|/h^2 = 255.7
+h in [3000,6000): min |d2|/h = 0.342, min |d2|/h^2 = 6.97e-05, mediane |d2|/h^2 = 255.8
+h in [6000,10001): min |d2|/h = 0.174, min |d2|/h^2 = 1.79e-05, mediane |d2|/h^2 = 255.9

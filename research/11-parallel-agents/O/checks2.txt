@@ -1,0 +1,11 @@
+(1, 9, 11, 2, 2) (1) E.c et E^-1.c admissibles : 150 /150 ; |d2| conserve : 150 /150
+   (2) loi parabolique (40 c x 4 k) pour 12 c0 aleatoires : echecs [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]  l(f0)= ['2', '2', '2', '2', '2', '2', '2', '2', '2', '2', '2', '2']
+(2, 2, 5, 5, 5) (1) E.c et E^-1.c admissibles : 150 /150 ; |d2| conserve : 150 /150
+   (2) loi parabolique (40 c x 4 k) pour 12 c0 aleatoires : echecs [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]  l(f0)= ['2', '2', '2', '2', '2', '2', '2', '2', '2', '2', '2', '2']
+   (4) zeros z : P_z conserve d2 exactement (30 c x 4 k) pour 10 / 10 zeros
+(1, 3, 8, 3, 6) (1) E.c et E^-1.c admissibles : 150 /150 ; |d2| conserve : 150 /150
+   (2) loi parabolique (40 c x 4 k) pour 12 c0 aleatoires : echecs [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]  l(f0)= ['2', '2', '2', '2', '2', '2', '2', '2', '2', '2', '2', '2']
+   (4) zeros z : P_z conserve d2 exactement (30 c x 4 k) pour 25 / 25 zeros
+(1, 4, 8, 3, 5) (1) E.c et E^-1.c admissibles : 150 /150 ; |d2| conserve : 150 /150
+   (2) loi parabolique (40 c x 4 k) pour 12 c0 aleatoires : echecs [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]  l(f0)= ['2', '2', '2', '2', '2', '2', '2', '2', '2', '2', '2', '2']
+   (4) zeros z : P_z conserve d2 exactement (30 c x 4 k) pour 3 / 3 zeros
