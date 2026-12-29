@@ -269,7 +269,7 @@ La matrice $hW$ a pour déterminant $-1$ et pour trace $-(a-b)^2$ ; pour chaque 
 | 1 à 26 | 665 | 563 : exclues | 102 | 102 |
 | 27 à 34, prédit avant la recherche | 644 | 578 : exclues | 66 | 64 trouvées ; 2 pas trouvées jusqu'à 20 000 |
 
-Pour $a-b$ de 1 à 26, les deux conditions donnent exactement les classes qui ont des coïncidences. Pour 27 à 34, les prédictions ont été écrites avant la recherche, et 64 des 66 ont été confirmées ; les deux autres sont les classes $(1,9,11,2,2)$ et $(1,2,2,11,9)$ de l'écart 28, qui ressemblent aux classes confirmées. Nous conjecturons donc que **les deux conditions sont aussi suffisantes**. Les 21 classes que la première condition laissait ouvertes échouent toutes à la seconde.
+Pour $a-b$ de 1 à 26, les deux conditions donnent exactement les classes qui ont des coïncidences. Pour 27 à 34, les prédictions ont été écrites avant la recherche, et 64 des 66 ont été confirmées ; les deux autres sont les classes $(1,9,11,2,2)$ et $(1,2,2,11,9)$ de l'écart 28, qui ressemblent aux classes confirmées. Pour chacune des 166 classes qui donnent des coïncidences, une coïncidence est vérifiée avec des polynômes de Laurent exacts ([liste](research/10-first-seeds/coincidences.tsv) ; **calculé**, pas Lean), et le plus petit point de départ trouvé a un dénominateur d'au plus 13 fois $a-b$. Pour les deux classes de l'écart 28, il n'y en a aucun jusqu'à 20 000, soit environ 700 fois $a-b$. Ces deux classes sont le miroir l'une de l'autre (le mot lu à l'envers), et dans la table une classe et son miroir ont toujours le même statut. Nous avions d'abord conjecturé que les deux conditions sont aussi suffisantes, mais ces deux classes rendent cela douteux : il manque peut-être une troisième condition. Les 21 classes que la première condition laissait ouvertes échouent toutes à la seconde.
 
 **Pourquoi une classe est exclue.** Le plus souvent, la raison est élémentaire (**vérifié par Lean** sous forme générale, `Sterile.lean`). Pour $u$ sur le cercle unité, $\mathrm{det}\thinspace M=|x|^2$, donc il ne peut pas être négatif : cela exclut 1 095 des 1 141 classes. Dans un corps fini où $u^{-1}$ est le conjugué de $u$, si $\mathrm{det}\thinspace M=0$, alors $x$, $\bar x$ et $y$ s'annulent ensemble, donc $M=0$ : cela en exclut 8 de plus, et 22 autres avec le même argument sur $u^2$ (cette variante est seulement écrite ici, pas dans Lean). Les 16 autres demandent la comparaison des idéaux. La raison pour chaque classe est dans une [table en texte simple](research/10-first-seeds/classes.tsv).
 
@@ -284,6 +284,6 @@ Un test aux racines de l'unité d'ordre $2n$ pour $n\le5$ n'ajoute rien. Les pro
 
 **Ouvert.**
 1. Y a-t-il d'autres bords pour le cœur du §2 ? Nous conjecturons que non.
-2. D'où viennent les premières coïncidences ? Deux conditions nécessaires sont connues (ci-dessus) ; nous conjecturons qu'elles sont suffisantes.
+2. D'où viennent les premières coïncidences ? Deux conditions nécessaires sont connues (ci-dessus), ainsi que la forme exacte de la question (`Converse.lean`). Savoir si les deux conditions suffisent reste ouvert ; les deux classes de l'écart 28 sont le test.
 3. Quelles paires de fractions ont un point de départ, et pas seulement une matrice $\Lambda$ ?
 4. Y a-t-il une raison topologique, sur les nœuds eux-mêmes ?

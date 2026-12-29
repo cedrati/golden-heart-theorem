@@ -254,7 +254,7 @@ The matrix <i>hW</i> has determinant −1 and trace −(<i>a</i> − <i>b</i>)
 | 1 to 26 | 665 | 563: excluded | 102 | 102 |
 | 27 to 34, predicted before the search | 644 | 578: excluded | 66 | 64 found; 2 not found up to 20,000 |
 
-For <i>a</i> − <i>b</i> from 1 to 26, the two conditions are exactly the classes that give coincidences. For 27 to 34, the predictions were written down before the search, and 64 of the 66 were confirmed; the two others are the classes (1,9,11,2,2) and (1,2,2,11,9) of <i>a</i> − <i>b</i> = 28, which look like the confirmed ones. So we conjecture that **the two conditions are also sufficient**. The 21 classes that the first condition alone left open all fail the second.
+For <i>a</i> − <i>b</i> from 1 to 26, the two conditions are exactly the classes that give coincidences. For 27 to 34, the predictions were written down before the search, and 64 of the 66 were confirmed; the two others are the classes (1,9,11,2,2) and (1,2,2,11,9) of <i>a</i> − <i>b</i> = 28, which look like the confirmed ones. For each of the 166 classes that give coincidences, one coincidence is checked with exact Laurent polynomials ([list](research/10-first-seeds/coincidences.tsv); **computed**, not Lean), and the smallest starting point found has a denominator at most 13 times <i>a</i> − <i>b</i>. For the two classes of <i>a</i> − <i>b</i> = 28, there is none up to 20,000, about 700 times <i>a</i> − <i>b</i>. These two classes are each other's mirror (the word read backwards), and in the table a class and its mirror always have the same status. So we first conjectured that the two conditions are also sufficient, but these two classes make it doubtful: a third condition may be missing. The 21 classes that the first condition alone left open all fail the second.
 
 **Why a class is excluded.** Most reasons are elementary (**checked by Lean** as general statements, `Sterile.lean`). For <i>u</i> on the unit circle, det <i>M</i> = |<i>x</i>|<sup>2</sup>, so it cannot be negative: this excludes 1,095 of the 1,141 classes. In a finite field where <i>u</i><sup>−1</sup> is the conjugate of <i>u</i>, if det <i>M</i> = 0, then <i>x</i>, <i>x̄</i> and <i>y</i> vanish together, so <i>M</i> = 0: this excludes 8 more, and 22 more with the same argument on <i>u</i><sup>2</sup> (that variant is written here only, not in Lean). The 16 others need the comparison of ideals. The reason for each class is in a [plain table](research/10-first-seeds/classes.tsv).
 
@@ -268,6 +268,6 @@ A test at the roots of unity of order 2<i>n</i> for <i>n</i> ≤ 5 adds nothin
 
 **Open.**
 1. Are there other flanks for the heart of §2? We conjecture that there are none.
-2. Where do the first coincidences come from? Two necessary conditions are known (above); we conjecture that they are sufficient.
+2. Where do the first coincidences come from? Two necessary conditions are known (above), and the exact form of the question (`Converse.lean`). Whether the two conditions are sufficient is open; the two classes of <i>a</i> − <i>b</i> = 28 are the test.
 3. Which pairs of fractions have a starting point, and not only a matrix Λ?
 4. Is there a topological reason, on the knots themselves?
