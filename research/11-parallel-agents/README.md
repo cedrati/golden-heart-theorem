@@ -64,3 +64,12 @@ Checked again by the main session: the double zero of *D*<sub>*c*</sub> at *u* =
 - **negative**: no *p*-adic obstruction for *p* = 2, 3, 5, 7, no forbidding congruence, no anisotropic form, and no real-analytic bound alone. The literature found gives upper bounds only; a real bibliographic check is still needed.
 
 So the open question is now: is 196 *s*<sub>3</sub>(*z*, 14*Y*) − *s*<sub>3</sub>(14*z*, *Y*) never equal to the explicit cubic fraction of the report, for coprime *z*, *Y* prime to 14?
+
+## Agent Z: a zero and the parabolic symmetry
+
+[`Z/`](Z/REPORT.md). Results (**written proofs**, not Lean; identities checked again by the main session, 18 and 23 cases):
+
+- **closed formula** for *D*(*P*<sup>*k*</sup>*c*, *P*′<sup>*k*</sup>*c*′) in terms of *D*<sub>*c*</sub>, *D*<sub>*c*<sub>0</sub></sub> and one more coefficient Λ, itself given by the mirror of `Mirror.lean`; hence the term *s* of the parabolic law explicitly, *s* = *a*<sub>2</sub>*b*<sub>2</sub>(*d*<sub>2</sub>(*c*<sub>0</sub>) + *d*<sub>3</sub>(*c*<sub>0</sub>)) + (*a*<sub>1</sub>*b*<sub>2</sub> + *a*<sub>2</sub>*b*<sub>1</sub>)*d*<sub>2</sub>(*c*<sub>0</sub>), with *d*<sub>3</sub> the next coefficient of *D*<sub>*c*<sub>0</sub></sub>; this proves the linearity of β seen by agent O;
+- *D*<sub>*c*<sub>0</sub></sub> ≡ 0 (a true soil) **if and only if** *M*ρ(*P*<sub>*c*<sub>0</sub></sub>) = ρ(*P*<sub>*c*<sub>0</sub>′</sub>)*M*; then *P* is an exact symmetry: *D*<sub>*P*<sup>*k*</sup>*c*</sub> = ±*u*<sup>*j*</sup>*D*<sub>*c*</sub> for every admissible *c*;
+- if only *d*<sub>2</sub>(*c*<sub>0</sub>) = 0, then *P* is a symmetry exactly when *d*<sub>3</sub>(*c*<sub>0</sub>) = 0. In every fertile class tested, every zero of *d*<sub>2</sub> is a true soil (3,059 out of 3,059 and 57,831 out of 57,831, **computed**), so this case never occurs; **conjecture**: *d*<sub>2</sub>(*c*) = 0 forces *D*<sub>*c*</sub> ≡ 0;
+- **negative for the twins**: a soil is the same thing as a coincidence (`dna_iff`), so the symmetry restates the open problem without going round it. The necessary form det *M* = *F F̄* (with *F* of degree 26 and *F*(±1) = 28) holds, as in the fertile classes. A soil would make the level 1,680 a union of orbits of ⟨*E*, *P*⟩, hence infinite, which is consistent with the data.
