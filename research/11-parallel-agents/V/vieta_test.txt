@@ -1,0 +1,33 @@
+gen_1-4-8-3-5_1500.pkl zero orbits 3 heights [6, 257, 951]
+  descend: 0  no descent: [(6, 6, 5), (257, 146, 257), (951, -130, 951)]
+gen_1-3-8-3-6_1500.pkl zero orbits 25 heights [5, 109, 202, 209, 236, 263, 343, 355, 493, 533, 587, 635]
+  zero (131, 202) h 202 -> partner orbit h 5 (5, 4) via c0 (7, 11) beta 18 t 27 k not int
+  zero (-29, 209) h 209 -> partner orbit h 5 (5, 4) via c0 (-1, 10) beta 7 t -81 k not int
+  zero (-29, 236) h 236 -> partner orbit h 5 (5, 4) via c0 (-1, 10) beta 24 t -54 k not int
+  zero (187, 263) h 263 -> partner orbit h 5 (5, 4) via c0 (26, 37) beta 7 t 81 k not int
+  zero (493, 335) h 493 -> partner orbit h 343 (343, 215) via c0 (38, 25) beta 22 t -405 k not int
+  zero (376, 533) h 533 -> partner orbit h 355 (248, 355) via c0 (26, 37) beta 24 t 54 k not int
+  zero (587, 529) h 587 -> partner orbit h 109 (62, 109) via c0 (59, 58) beta 11 t 2835 k not int
+  zero (-104, 635) h 635 -> partner orbit h 5 (5, 4) via c0 (-7, 43) beta 18 t -27 k not int
+  zero (470, 727) h 727 -> partner orbit h 109 (62, 109) via c0 (7, 11) beta 76 t 81 k not int
+  zero (898, 659) h 898 -> partner orbit h 109 (62, 109) via c0 (38, 25) beta 22 t -2592 k not int
+  zero (931, 842) h 931 -> partner orbit h 5 (5, 4) via c0 (52, 47) beta 18 t -27 k not int
+  zero (992, 853) h 992 -> partner orbit h 343 (343, 215) via c0 (59, 58) beta 11 t 7209 k not int
+  zero (1052, 955) h 1052 -> partner orbit h 209 (-29, 209) via c0 (38, 25) beta -42 t -9990 k not int
+  zero (-151, 1105) h 1105 -> partner orbit h 209 (-29, 209) via c0 (-10, 73) beta 18 t 27 k not int
+  zero (1142, 973) h 1142 -> partner orbit h 493 (493, 335) via c0 (59, 58) beta 11 t 8829 k not int
+  zero (901, 1385) h 1385 -> partner orbit h 263 (187, 263) via c0 (7, 11) beta 102 t 216 k not int
+  zero (-197, 1430) h 1430 -> partner orbit h 890 (-143, 890) via c0 (-1, 10) beta 54 t -540 k not int
+  zero (1463, 1327) h 1463 -> partner orbit h 5 (5, 4) via c0 (38, 25) beta -58 t -13851 k not int
+  zero (976, 1499) h 1499 -> partner orbit h 355 (248, 355) via c0 (7, 11) beta 104 t 243 k not int
+  zero (1499, 1102) h 1499 -> partner orbit h 5 (5, 4) via c0 (83, 61) beta 18 t -27 k not int
+  descend: 20  no descent: [(5, 5, 4), (109, 62, 109), (343, 343, 215), (355, 248, 355), (890, -143, 890)]
+gen_2-2-5-5-5_1500.pkl zero orbits 10 heights [5, 285, 415, 695, 705, 985, 1115, 1395, 1405, 1458]
+  zero (415, 194) h 415 -> partner orbit h 5 (5, 2) via c0 (41, 22) beta 10 t 1176 k not int
+  zero (695, 306) h 695 -> partner orbit h 285 (285, 86) via c0 (41, 22) beta 10 t 2744 k not int
+  zero (705, 254) h 705 -> partner orbit h 285 (285, 86) via c0 (99, 34) beta 10 t -1176 k not int
+  zero (985, 366) h 985 -> partner orbit h 5 (5, 2) via c0 (99, 34) beta 10 t -2744 k not int
+  zero (1115, 474) h 1115 -> partner orbit h 5 (5, 2) via c0 (111, 50) beta 10 t 3136 k not int
+  zero (1395, 586) h 1395 -> partner orbit h 285 (285, 86) via c0 (111, 50) beta 10 t 4704 k not int
+  zero (1405, 534) h 1405 -> partner orbit h 285 (285, 86) via c0 (169, 62) beta 10 t -3136 k not int
+  descend: 7  no descent: [(5, 5, 2), (285, 285, 86), (1458, -275, 1458)]

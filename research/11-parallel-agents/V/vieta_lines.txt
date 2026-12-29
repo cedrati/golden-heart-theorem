@@ -1,0 +1,2 @@
+jumelles mode t : lines tested 60 quadratic in s on all admissible shifts: 60 failures 0
+jumelles mode 1 : lines tested 60 quadratic in s on all admissible shifts: 0 failures 60
