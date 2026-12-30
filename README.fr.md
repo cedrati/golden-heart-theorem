@@ -65,11 +65,15 @@ Pour <i>p</i> = 1, le pas vaut −1, un nombre entier, et Λ est simplement la
 | Il n'y a pas d'autres bords pour ce cœur | **Conjecturé** ; calculé jusqu'au dénominateur 3 000 |
 | Coïncidences avec <i>s</i> sous 30 000 et <i>a</i> − <i>b</i> = <i>p</i> entre 3 et 9 : il y en a 741. Le théorème en donne 516, qui sont toutes celles à reste torique. Un second cœur, avec la même Λ, en donne 71 de plus | **Calculé** ; les deux constructions sont **vérifiées par Lean**. Les 154 autres viennent de six autres cœurs du même genre, dont les familles sont aussi **vérifiées par Lean** : **aucune ne reste sans explication** dans ce domaine |
 | En dessous de 3 000 : les 518 classes à reste torique sont toutes expliquées ; les 249 autres relèvent toutes d'un autre cœur, avec sa propre famille infinie | **Calculé** ; la famille infinie de chacune est **vérifiée par Lean** |
+| Le recensement des classes qui donnent les premières coïncidences, pour <i>a</i> − <i>b</i> de 1 à 34 : 1 309 classes, 1 307 tranchées (166 fertiles, 1 141 stériles) | Chaque coïncidence **calculée** exactement ; les certificats de stérilité **vérifiés par Lean** ([§9](THEOREM.fr.md)) |
+| **Parité** : si la somme du mot d'une classe est paire, la classe ne donne aucune coïncidence (571 classes d'un coup) | **Vérifié par Lean** (`E2Bridge.lean`, `d2_odd`) |
+| Nos vecteurs quantiques sont les <i>q</i>-rationnels de Morier-Genoud et Ovsienko, et la matrice <i>E</i> agit comme le miroir <i>u</i> ↔ <i>u</i><sup>−1</sup> | **Vérifié par Lean** (`QRational.lean`, `Mirror.lean`) |
+| Les deux classes ouvertes (1,9,11,2,2) et (1,2,2,11,9) : aucune coïncidence de déterminant jusqu'à 10<sup>11</sup> (516 767 887 candidats chacune) | **Calculé** ; la complétude de la recherche est une preuve écrite. **Ouvert** au-delà |
 
 ## 6. Pour aller plus loin
 
 - [**THEOREM.fr.md**](THEOREM.fr.md) : l'énoncé, la preuve, le cas doré, le critère, les questions ouvertes.
-- [**lean/**](lean/README.md) : les fichiers Lean, ce qu'ils disent et ce qu'ils ne disent pas (en anglais).
+- [**lean/**](lean/README.md) : les fichiers Lean, ce qu'ils disent et ce qu'ils ne disent pas (en anglais). Commencer par [`Statements.lean`](lean/Statements.lean), qui réécrit les définitions et les énoncés principaux pour la relecture.
 - [**PRIOR-WORK.md**](PRIOR-WORK.md) : ce qui était déjà connu, et qui lire (en anglais).
 - [**research/**](research/README.md) : les notes de travail et les programmes, avec les résultats négatifs.
 - [**jones-rational-coincidences**](https://github.com/cedrati/jones-rational-coincidences) : le point de départ, avec la paire 943.
