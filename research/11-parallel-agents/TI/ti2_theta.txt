@@ -1,0 +1,10 @@
+check vs b3lib (1, 9, 11, 2, 2) True
+check vs b3lib (1, 2, 2, 11, 9) True
+check vs b3lib (1, 1, 1, 2, 1, 2, 1, 2, 6) True
+check vs b3lib (2, 2, 5, 5, 5) True
+check vs b3lib (1, 4, 8, 3, 5) True
+check vs b3lib (1, 27, 27) True
+check vs b3lib (2, 5, 3, 3, 6) True
+check vs b3lib (1, 1, 1) True
+check vs b3lib (3, 1, 2) True
+all 1309: Theta symmetric u<->1/u, Theta(u=1)=m^2 ; failures: 0  time 0.7s

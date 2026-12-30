@@ -1,0 +1,13 @@
+# checks
+Dedekind reciprocity vs naive, k<60: True
+Phi(R)= 1 (expect 1)  Phi(S)= 0 (expect 0)
+Psi(R^1L^1) = 0  expect a-b = 0
+Psi(R^2L^1) = 1  expect a-b = 1
+Psi(R^1L^2) = -1  expect a-b = -1
+Psi(R^5L^3) = 2  expect a-b = 2
+Psi(R^3L^7) = -4  expect a-b = -4
+random RL words: Psi = alternating sum, conj-invariant, Psi(A^-1)=-Psi, Psi(A^2)=2Psi, Psi(JAJ)=-Psi; failures: 0
+# all 1309 classes: Counter of (status, Psi(E^2), Psi(-E^2))
+('GIVES', Fraction(0, 1), Fraction(0, 1)) 166
+('NONE', Fraction(0, 1), Fraction(0, 1)) 1141
+('OPEN', Fraction(0, 1), Fraction(0, 1)) 2

@@ -1,0 +1,14 @@
+PARI stack size set to 2000000000 bytes, maximum size set to 2000003072
+status, C1 -> {('GIVES', False): 166, ('NONE', False): 1131, ('NONE', True): 10, ('OPEN', True): 2}
+C1 true: 28 (1, 5, 19, 2, 2) NONE 1 44
+C1 true: 28 (1, 9, 11, 2, 2) OPEN 1 36
+C1 true: 28 (1, 2, 2, 11, 9) OPEN 1 36
+C1 true: 28 (1, 2, 2, 19, 5) NONE 1 44
+C1 true: 28 (1, 1, 1, 1, 11, 1, 1, 1, 3) NONE 1 28
+C1 true: 28 (1, 1, 1, 1, 3, 1, 1, 1, 11) NONE 1 28
+C1 true: 28 (1, 2, 2, 2, 4, 1, 7) NONE 1 24
+C1 true: 28 (1, 4, 2, 2, 2, 1, 7) NONE 1 24
+C1 true: 32 (1, 1, 4, 1, 2, 3, 9) NONE 1 28
+C1 true: 32 (1, 2, 2, 3, 1, 4, 6) NONE 1 24
+C1 true: 32 (1, 3, 2, 2, 1, 6, 4) NONE 1 24
+C1 true: 32 (1, 1, 9, 3, 2, 1, 4) NONE 1 28

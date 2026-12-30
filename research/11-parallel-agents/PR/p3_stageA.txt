@@ -1,0 +1,137 @@
+{"m": 35, "word": [1, 1, 1, 1, 4, 1, 3, 1, 1, 1, 2], "N0": 0, "NM": 455, "found": true, "rot_e_N": [3, 1, 0], "exact": true, "tried": 26}
+{"m": 35, "word": [1, 1, 1, 1, 2, 1, 1, 1, 3, 1, 4], "N0": 0, "NM": 455, "found": true, "rot_e_N": [7, 1, 0], "exact": true, "tried": 25}
+{"m": 35, "word": [1, 1, 3, 3, 3, 2, 6], "N0": 0, "NM": 455, "found": true, "rot_e_N": [5, -4, 3], "exact": true, "tried": 175}
+{"m": 35, "word": [1, 1, 6, 2, 3, 3, 3], "N0": 0, "NM": 455, "found": true, "rot_e_N": [1, -5, 2], "exact": true, "tried": 1081}
+{"m": 35, "word": [1, 2, 1, 2, 2, 1, 4, 2, 2], "N0": 0, "NM": 455, "found": true, "rot_e_N": [4, 1, 0], "exact": true, "tried": 17}
+{"m": 35, "word": [1, 2, 1, 2, 2, 4, 1, 2, 2], "N0": 0, "NM": 455, "found": true, "rot_e_N": [3, 1, 0], "exact": true, "tried": 13}
+{"m": 35, "word": [1, 2, 11, 13, 2], "N0": 0, "NM": 455, "found": false, "rot_e_N": null, "exact": null, "tried": 26911}
+{"m": 35, "word": [1, 34, 34], "N0": 0, "NM": 455, "found": true, "rot_e_N": [2, 1, 0], "exact": true, "tried": 3}
+{"m": 35, "word": [1, 2, 13, 11, 2], "N0": 0, "NM": 455, "found": false, "rot_e_N": null, "exact": null, "tried": 27001}
+{"m": 36, "word": [1, 1, 2, 1, 4, 1, 1, 2, 6], "N0": 0, "NM": 468, "found": true, "rot_e_N": [5, 1, 0], "exact": true, "tried": 382}
+{"m": 36, "word": [1, 1, 4, 1, 2, 1, 1, 6, 2], "N0": 0, "NM": 468, "found": true, "rot_e_N": [6, 1, 0], "exact": true, "tried": 37}
+{"m": 36, "word": [1, 3, 1, 6, 2, 2, 6], "N0": 0, "NM": 468, "found": true, "rot_e_N": [6, 1, 0], "exact": true, "tried": 7}
+{"m": 36, "word": [1, 35, 35], "N0": 0, "NM": 468, "found": true, "rot_e_N": [2, 1, 0], "exact": true, "tried": 3}
+{"m": 37, "word": [1, 1, 1, 1, 6, 1, 3, 1, 6], "N0": 0, "NM": 481, "found": true, "rot_e_N": [4, 1, 0], "exact": true, "tried": 10}
+{"m": 37, "word": [1, 1, 1, 3, 1, 5, 2, 1, 4], "N0": 0, "NM": 481, "found": true, "rot_e_N": [5, 17, 6], "exact": true, "tried": 171}
+{"m": 37, "word": [1, 1, 1, 4, 1, 2, 5, 1, 3], "N0": 0, "NM": 481, "found": true, "rot_e_N": [3, 17, 6], "exact": true, "tried": 141}
+{"m": 37, "word": [1, 1, 3, 1, 3, 1, 1, 6, 2], "N0": 0, "NM": 481, "found": true, "rot_e_N": [6, 1, 0], "exact": true, "tried": 94}
+{"m": 37, "word": [1, 1, 2, 6, 1, 1, 3, 1, 3], "N0": 0, "NM": 481, "found": true, "rot_e_N": [0, 1, 0], "exact": true, "tried": 64}
+{"m": 37, "word": [1, 36, 36], "N0": 0, "NM": 481, "found": true, "rot_e_N": [2, 1, 0], "exact": true, "tried": 3}
+{"m": 38, "word": [1, 1, 2, 3, 4, 5, 3], "N0": 0, "NM": 494, "found": true, "rot_e_N": [4, 1, 1], "exact": true, "tried": 38}
+{"m": 38, "word": [1, 1, 3, 5, 4, 3, 2], "N0": 0, "NM": 494, "found": true, "rot_e_N": [1, 2, 1], "exact": true, "tried": 28}
+{"m": 38, "word": [1, 2, 4, 1, 5, 2, 6], "N0": 0, "NM": 494, "found": true, "rot_e_N": [3, 2, 1], "exact": true, "tried": 49}
+{"m": 38, "word": [1, 4, 2, 1, 6, 2, 5], "N0": 0, "NM": 494, "found": true, "rot_e_N": [3, 2, 1], "exact": true, "tried": 125}
+{"m": 38, "word": [1, 37, 37], "N0": 0, "NM": 494, "found": true, "rot_e_N": [2, 1, 0], "exact": true, "tried": 3}
+{"m": 38, "word": [2, 2, 7, 5, 7], "N0": 0, "NM": 494, "found": true, "rot_e_N": [2, 1, 0], "exact": true, "tried": 7}
+{"m": 39, "word": [1, 1, 1, 1, 7, 5, 7], "N0": 0, "NM": 507, "found": true, "rot_e_N": [4, 1, 0], "exact": true, "tried": 8}
+{"m": 39, "word": [1, 1, 1, 2, 6, 1, 1, 3, 3], "N0": 0, "NM": 507, "found": true, "rot_e_N": [1, 3, 1], "exact": true, "tried": 222}
+{"m": 39, "word": [1, 1, 1, 3, 1, 3, 4, 1, 4], "N0": 0, "NM": 507, "found": true, "rot_e_N": [6, -19, 13], "exact": true, "tried": 475}
+{"m": 39, "word": [1, 1, 1, 3, 3, 1, 1, 6, 2], "N0": 0, "NM": 507, "found": true, "rot_e_N": [6, -2, 1], "exact": true, "tried": 220}
+{"m": 39, "word": [1, 1, 1, 4, 1, 4, 3, 1, 3], "N0": 0, "NM": 507, "found": true, "rot_e_N": [3, -24, 19], "exact": true, "tried": 544}
+{"m": 39, "word": [1, 1, 1, 5, 1, 1, 3, 2, 4], "N0": 0, "NM": 507, "found": true, "rot_e_N": [6, -3, 1], "exact": true, "tried": 70}
+{"m": 39, "word": [1, 1, 1, 4, 2, 3, 1, 1, 5], "N0": 0, "NM": 507, "found": true, "rot_e_N": [3, -3, 2], "exact": true, "tried": 364}
+{"m": 39, "word": [1, 1, 2, 1, 4, 1, 1, 5, 3], "N0": 0, "NM": 507, "found": true, "rot_e_N": [5, 1, 0], "exact": true, "tried": 14}
+{"m": 39, "word": [1, 1, 3, 5, 1, 1, 4, 1, 2], "N0": 0, "NM": 507, "found": true, "rot_e_N": [1, 1, 0], "exact": true, "tried": 14}
+{"m": 39, "word": [1, 4, 9, 4, 7], "N0": 0, "NM": 507, "found": true, "rot_e_N": [2, 1, 1], "exact": true, "tried": 130}
+{"m": 39, "word": [1, 7, 4, 9, 4], "N0": 0, "NM": 507, "found": true, "rot_e_N": [2, -1, 1], "exact": true, "tried": 189}
+{"m": 39, "word": [1, 38, 38], "N0": 0, "NM": 507, "found": true, "rot_e_N": [2, 1, 0], "exact": true, "tried": 3}
+{"m": 40, "word": [1, 1, 1, 1, 4, 3, 1, 2, 5], "N0": 0, "NM": 520, "found": true, "rot_e_N": [4, 5, 11], "exact": true, "tried": 123}
+{"m": 40, "word": [1, 1, 1, 1, 5, 2, 1, 3, 4], "N0": 0, "NM": 520, "found": true, "rot_e_N": [0, -24, 11], "exact": true, "tried": 304}
+{"m": 40, "word": [1, 1, 3, 1, 3, 1, 1, 3, 5], "N0": 0, "NM": 520, "found": true, "rot_e_N": [6, 1, 0], "exact": true, "tried": 168}
+{"m": 40, "word": [1, 1, 3, 1, 3, 1, 1, 5, 3], "N0": 0, "NM": 520, "found": true, "rot_e_N": [5, 1, 0], "exact": true, "tried": 59}
+{"m": 40, "word": [1, 3, 8, 6, 7], "N0": 0, "NM": 520, "found": true, "rot_e_N": [3, -1, 3], "exact": true, "tried": 6013}
+{"m": 40, "word": [1, 5, 9, 4, 6], "N0": 0, "NM": 520, "found": true, "rot_e_N": [2, 1, 1], "exact": true, "tried": 831}
+{"m": 40, "word": [1, 4, 10, 3, 9], "N0": 0, "NM": 520, "found": true, "rot_e_N": [3, -1, 6], "exact": true, "tried": 6317}
+{"m": 40, "word": [1, 6, 4, 9, 5], "N0": 0, "NM": 520, "found": true, "rot_e_N": [2, -1, 1], "exact": true, "tried": 1660}
+{"m": 40, "word": [1, 7, 6, 8, 3], "N0": 0, "NM": 520, "found": true, "rot_e_N": [1, 3, 1], "exact": true, "tried": 884}
+{"m": 40, "word": [1, 39, 39], "N0": 0, "NM": 520, "found": true, "rot_e_N": [2, 1, 0], "exact": true, "tried": 3}
+{"m": 40, "word": [1, 9, 3, 10, 4], "N0": 0, "NM": 520, "found": true, "rot_e_N": [0, 5, 4], "exact": true, "tried": 6069}
+{"m": 41, "word": [1, 1, 2, 1, 2, 2, 1, 1, 2, 1, 3], "N0": 0, "NM": 533, "found": true, "rot_e_N": [6, 1, 0], "exact": true, "tried": 13}
+{"m": 41, "word": [1, 1, 2, 2, 1, 2, 1, 1, 3, 1, 2], "N0": 0, "NM": 533, "found": true, "rot_e_N": [6, 1, 0], "exact": true, "tried": 13}
+{"m": 41, "word": [1, 1, 2, 2, 3, 1, 1, 2, 6], "N0": 0, "NM": 533, "found": true, "rot_e_N": [5, -7, 3], "exact": true, "tried": 186}
+{"m": 41, "word": [1, 1, 3, 2, 2, 1, 1, 6, 2], "N0": 0, "NM": 533, "found": true, "rot_e_N": [6, -7, 3], "exact": true, "tried": 169}
+{"m": 41, "word": [1, 3, 1, 7, 2, 2, 7], "N0": 0, "NM": 533, "found": true, "rot_e_N": [6, 1, 0], "exact": true, "tried": 8}
+{"m": 41, "word": [1, 40, 40], "N0": 0, "NM": 533, "found": true, "rot_e_N": [2, 1, 0], "exact": true, "tried": 3}
+{"m": 42, "word": [1, 1, 1, 1, 3, 4, 1, 3, 4], "N0": 0, "NM": 546, "found": true, "rot_e_N": [8, 9, 5], "exact": true, "tried": 103}
+{"m": 42, "word": [1, 1, 1, 1, 4, 3, 1, 4, 3], "N0": 0, "NM": 546, "found": true, "rot_e_N": [8, -7, 3], "exact": true, "tried": 127}
+{"m": 42, "word": [1, 1, 1, 1, 7, 1, 3, 1, 7], "N0": 0, "NM": 546, "found": true, "rot_e_N": [4, 1, 0], "exact": true, "tried": 9}
+{"m": 42, "word": [1, 1, 1, 3, 3, 1, 1, 5, 3], "N0": 0, "NM": 546, "found": true, "rot_e_N": [4, 1, 0], "exact": true, "tried": 15}
+{"m": 42, "word": [1, 1, 1, 3, 5, 1, 1, 3, 3], "N0": 0, "NM": 546, "found": true, "rot_e_N": [3, 1, 0], "exact": true, "tried": 62}
+{"m": 42, "word": [1, 4, 6, 7, 7], "N0": 0, "NM": 546, "found": true, "rot_e_N": [2, 1, 1], "exact": true, "tried": 2881}
+{"m": 42, "word": [1, 7, 7, 6, 4], "N0": 0, "NM": 546, "found": true, "rot_e_N": [2, -1, 1], "exact": true, "tried": 1554}
+{"m": 42, "word": [1, 41, 41], "N0": 0, "NM": 546, "found": true, "rot_e_N": [2, 1, 0], "exact": true, "tried": 3}
+{"m": 43, "word": [1, 1, 1, 1, 2, 2, 3, 6, 2], "N0": 0, "NM": 559, "found": true, "rot_e_N": [6, 17, 23], "exact": true, "tried": 11047}
+{"m": 43, "word": [1, 1, 1, 1, 2, 6, 3, 2, 2], "N0": 0, "NM": 559, "found": true, "rot_e_N": [3, 40, 17], "exact": true, "tried": 5597}
+{"m": 43, "word": [1, 1, 3, 2, 1, 2, 1, 3, 5], "N0": 0, "NM": 559, "found": true, "rot_e_N": [7, 1, 0], "exact": true, "tried": 10}
+{"m": 43, "word": [1, 1, 5, 3, 1, 2, 1, 2, 3], "N0": 0, "NM": 559, "found": true, "rot_e_N": [8, 1, 0], "exact": true, "tried": 10}
+{"m": 43, "word": [1, 3, 3, 4, 1, 3, 6], "N0": 0, "NM": 559, "found": true, "rot_e_N": [1, -3, 1], "exact": true, "tried": 37}
+{"m": 43, "word": [1, 4, 3, 3, 1, 6, 3], "N0": 0, "NM": 559, "found": true, "rot_e_N": [1, -3, 1], "exact": true, "tried": 26}
+{"m": 43, "word": [1, 5, 6, 7, 6], "N0": 0, "NM": 559, "found": true, "rot_e_N": [2, 1, 1], "exact": true, "tried": 63}
+{"m": 43, "word": [1, 6, 7, 6, 5], "N0": 0, "NM": 559, "found": true, "rot_e_N": [2, -1, 1], "exact": true, "tried": 61}
+{"m": 43, "word": [1, 42, 42], "N0": 0, "NM": 559, "found": true, "rot_e_N": [2, 1, 0], "exact": true, "tried": 3}
+{"m": 43, "word": [2, 2, 8, 5, 8], "N0": 0, "NM": 559, "found": true, "rot_e_N": [2, 1, 0], "exact": true, "tried": 6}
+{"m": 44, "word": [1, 1, 1, 1, 8, 5, 8], "N0": 0, "NM": 572, "found": true, "rot_e_N": [4, 1, 0], "exact": true, "tried": 7}
+{"m": 44, "word": [1, 1, 1, 2, 1, 2, 5, 4, 2], "N0": 0, "NM": 572, "found": true, "rot_e_N": [4, 3, 1], "exact": true, "tried": 27}
+{"m": 44, "word": [1, 1, 1, 2, 1, 7, 4, 1, 3], "N0": 0, "NM": 572, "found": true, "rot_e_N": [2, -8, 3], "exact": true, "tried": 143}
+{"m": 44, "word": [1, 1, 1, 2, 4, 5, 2, 1, 2], "N0": 0, "NM": 572, "found": true, "rot_e_N": [4, 1, 2], "exact": true, "tried": 50}
+{"m": 44, "word": [1, 1, 1, 3, 1, 4, 7, 1, 2], "N0": 0, "NM": 572, "found": true, "rot_e_N": [6, 5, 7], "exact": true, "tried": 421}
+{"m": 44, "word": [1, 1, 2, 7, 4, 3, 3], "N0": 0, "NM": 572, "found": true, "rot_e_N": [0, -30, 13], "exact": true, "tried": 1455}
+{"m": 42, "word": [1, 1, 5, 1, 1, 5, 1, 1, 5], "N0": 0, "NM": 546, "found": false, "rot_e_N": null, "exact": null, "tried": 87408}
+{"m": 44, "word": [1, 1, 3, 3, 4, 7, 2], "N0": 0, "NM": 572, "found": true, "rot_e_N": [5, 20, 29], "exact": true, "tried": 4917}
+{"m": 45, "word": [1, 1, 1, 1, 1, 2, 1, 1, 1, 1, 3, 1, 2], "N0": 0, "NM": 585, "found": true, "rot_e_N": [8, 1, 0], "exact": true, "tried": 24}
+{"m": 44, "word": [1, 43, 43], "N0": 0, "NM": 572, "found": true, "rot_e_N": [2, 1, 0], "exact": true, "tried": 3}
+{"m": 45, "word": [1, 1, 1, 1, 1, 2, 1, 3, 1, 1, 1, 1, 2], "N0": 0, "NM": 585, "found": true, "rot_e_N": [3, 1, 0], "exact": true, "tried": 29}
+{"m": 45, "word": [1, 1, 1, 3, 1, 4, 3, 2, 3], "N0": 0, "NM": 585, "found": true, "rot_e_N": [7, -25, 9], "exact": true, "tried": 1865}
+{"m": 45, "word": [1, 1, 1, 3, 1, 3, 3, 2, 4], "N0": 0, "NM": 585, "found": true, "rot_e_N": [8, 77, 43], "exact": true, "tried": 6710}
+{"m": 45, "word": [1, 1, 1, 3, 2, 3, 4, 1, 3], "N0": 0, "NM": 585, "found": true, "rot_e_N": [8, 34, 19], "exact": true, "tried": 1203}
+{"m": 45, "word": [1, 1, 1, 3, 2, 4, 1, 3, 3], "N0": 0, "NM": 585, "found": true, "rot_e_N": [3, 1, 0], "exact": true, "tried": 39}
+{"m": 45, "word": [1, 1, 1, 3, 3, 1, 4, 2, 3], "N0": 0, "NM": 585, "found": true, "rot_e_N": [4, 1, 0], "exact": true, "tried": 11}
+{"m": 45, "word": [1, 1, 1, 4, 2, 3, 3, 1, 3], "N0": 0, "NM": 585, "found": true, "rot_e_N": [7, -53, 19], "exact": true, "tried": 505}
+{"m": 45, "word": [1, 1, 1, 6, 1, 4, 1, 1, 7], "N0": 0, "NM": 585, "found": true, "rot_e_N": [8, 2, 1], "exact": true, "tried": 215}
+{"m": 45, "word": [1, 1, 1, 7, 1, 1, 4, 1, 6], "N0": 0, "NM": 585, "found": true, "rot_e_N": [8, 2, 1], "exact": true, "tried": 21}
+{"m": 45, "word": [1, 1, 2, 2, 3, 1, 5, 2, 2], "N0": 0, "NM": 585, "found": true, "rot_e_N": [4, 40, 31], "exact": true, "tried": 10808}
+{"m": 45, "word": [1, 1, 2, 2, 5, 1, 3, 2, 2], "N0": 0, "NM": 585, "found": true, "rot_e_N": [3, -37, 26], "exact": true, "tried": 8229}
+{"m": 45, "word": [1, 1, 3, 6, 6, 1, 5], "N0": 0, "NM": 585, "found": true, "rot_e_N": [3, 77, 113], "exact": true, "tried": 16853}
+{"m": 45, "word": [1, 1, 3, 1, 7, 6, 4], "N0": 0, "NM": 585, "found": true, "rot_e_N": [5, -174, 503], "exact": true, "tried": 31182}
+{"m": 45, "word": [1, 1, 4, 6, 7, 1, 3], "N0": 0, "NM": 585, "found": true, "rot_e_N": [1, 441, 200], "exact": true, "tried": 22402}
+{"m": 45, "word": [1, 1, 5, 1, 6, 6, 3], "N0": 0, "NM": 585, "found": true, "rot_e_N": [4, -177, 98], "exact": true, "tried": 16478}
+{"m": 45, "word": [1, 1, 5, 3, 1, 7, 5], "N0": 0, "NM": 585, "found": true, "rot_e_N": [5, -41, 19], "exact": true, "tried": 18591}
+{"m": 45, "word": [1, 1, 5, 7, 1, 3, 5], "N0": 0, "NM": 585, "found": true, "rot_e_N": [2, 5, 31], "exact": true, "tried": 14794}
+{"m": 45, "word": [1, 2, 1, 2, 1, 5, 2, 1, 6], "N0": 0, "NM": 585, "found": true, "rot_e_N": [5, -100, 63], "exact": true, "tried": 18128}
+{"m": 45, "word": [1, 2, 1, 2, 1, 6, 1, 2, 5], "N0": 0, "NM": 585, "found": true, "rot_e_N": [6, -47, 101], "exact": true, "tried": 19935}
+{"m": 45, "word": [1, 2, 1, 2, 6, 1, 2, 1, 5], "N0": 0, "NM": 585, "found": true, "rot_e_N": [4, 2, 1], "exact": true, "tried": 21}
+{"m": 45, "word": [1, 2, 1, 5, 1, 2, 1, 6, 2], "N0": 0, "NM": 585, "found": true, "rot_e_N": [3, 2, 1], "exact": true, "tried": 18}
+{"m": 45, "word": [1, 2, 6, 2, 5, 2, 3], "N0": 0, "NM": 585, "found": true, "rot_e_N": [1, 3, 1], "exact": true, "tried": 253}
+{"m": 45, "word": [1, 2, 3, 5, 2, 2, 6], "N0": 0, "NM": 585, "found": true, "rot_e_N": [6, 6, 5], "exact": true, "tried": 45}
+{"m": 45, "word": [1, 3, 2, 5, 2, 6, 2], "N0": 0, "NM": 585, "found": true, "rot_e_N": [2, 3, 1], "exact": true, "tried": 456}
+{"m": 45, "word": [1, 44, 44], "N0": 0, "NM": 585, "found": true, "rot_e_N": [2, 1, 0], "exact": true, "tried": 3}
+{"m": 45, "word": [1, 6, 2, 2, 5, 3, 2], "N0": 0, "NM": 585, "found": true, "rot_e_N": [5, -7, 3], "exact": true, "tried": 575}
+{"m": 46, "word": [1, 1, 2, 2, 5, 1, 2, 3, 2], "N0": 0, "NM": 598, "found": true, "rot_e_N": [1, 2, 1], "exact": true, "tried": 26}
+{"m": 46, "word": [1, 1, 2, 3, 2, 1, 5, 2, 2], "N0": 0, "NM": 598, "found": true, "rot_e_N": [4, 1, 1], "exact": true, "tried": 33}
+{"m": 46, "word": [1, 2, 1, 2, 3, 1, 4, 2, 3], "N0": 0, "NM": 598, "found": true, "rot_e_N": [4, 1, 0], "exact": true, "tried": 14}
+{"m": 46, "word": [1, 2, 1, 3, 2, 4, 1, 3, 2], "N0": 0, "NM": 598, "found": true, "rot_e_N": [3, 1, 0], "exact": true, "tried": 14}
+{"m": 46, "word": [1, 3, 1, 8, 2, 2, 8], "N0": 0, "NM": 598, "found": true, "rot_e_N": [6, 1, 0], "exact": true, "tried": 10}
+{"m": 46, "word": [1, 45, 45], "N0": 0, "NM": 598, "found": true, "rot_e_N": [2, 1, 0], "exact": true, "tried": 3}
+{"m": 47, "word": [1, 1, 1, 1, 1, 2, 2, 1, 1, 6, 2], "N0": 0, "NM": 611, "found": true, "rot_e_N": [6, -8, 5], "exact": true, "tried": 254}
+{"m": 47, "word": [1, 1, 1, 1, 1, 2, 6, 1, 1, 2, 2], "N0": 0, "NM": 611, "found": true, "rot_e_N": [3, -13, 5], "exact": true, "tried": 253}
+{"m": 47, "word": [1, 1, 1, 1, 8, 1, 3, 1, 8], "N0": 0, "NM": 611, "found": true, "rot_e_N": [4, 1, 0], "exact": true, "tried": 10}
+{"m": 47, "word": [1, 1, 1, 4, 2, 4, 1, 1, 6], "N0": 0, "NM": 611, "found": true, "rot_e_N": [3, -5, 3], "exact": true, "tried": 238}
+{"m": 47, "word": [1, 1, 1, 3, 2, 1, 1, 7, 4], "N0": 0, "NM": 611, "found": true, "rot_e_N": [4, -3, 2], "exact": true, "tried": 40}
+{"m": 47, "word": [1, 1, 1, 4, 7, 1, 1, 2, 3], "N0": 0, "NM": 611, "found": true, "rot_e_N": [4, 2, 3], "exact": true, "tried": 121}
+{"m": 47, "word": [1, 1, 1, 6, 1, 1, 4, 2, 4], "N0": 0, "NM": 611, "found": true, "rot_e_N": [6, -5, 2], "exact": true, "tried": 97}
+{"m": 47, "word": [1, 2, 2, 3, 3, 1, 3, 1, 3], "N0": 0, "NM": 611, "found": true, "rot_e_N": [0, 12, 17], "exact": true, "tried": 7415}
+{"m": 47, "word": [1, 46, 46], "N0": 0, "NM": 611, "found": true, "rot_e_N": [2, 1, 0], "exact": true, "tried": 3}
+{"m": 47, "word": [1, 3, 1, 3, 1, 3, 3, 2, 2], "N0": 0, "NM": 611, "found": true, "rot_e_N": [4, 20, 9], "exact": true, "tried": 18039}
+{"m": 48, "word": [1, 1, 1, 3, 4, 7, 6], "N0": 0, "NM": 624, "found": true, "rot_e_N": [5, 43, 36], "exact": true, "tried": 25357}
+{"m": 48, "word": [1, 47, 47], "N0": 0, "NM": 624, "found": true, "rot_e_N": [2, 1, 0], "exact": true, "tried": 3}
+{"m": 48, "word": [1, 1, 1, 6, 7, 4, 3], "N0": 0, "NM": 624, "found": true, "rot_e_N": [3, -59, 46], "exact": true, "tried": 16429}
+{"m": 48, "word": [2, 2, 9, 5, 9], "N0": 0, "NM": 624, "found": true, "rot_e_N": [2, 1, 0], "exact": true, "tried": 5}
+{"m": 49, "word": [1, 1, 1, 1, 6, 5, 3, 1, 2], "N0": 0, "NM": 637, "found": true, "rot_e_N": [5, -4, 3], "exact": true, "tried": 211}
+{"m": 49, "word": [1, 1, 1, 1, 2, 1, 3, 5, 6], "N0": 0, "NM": 637, "found": true, "rot_e_N": [3, 7, 3], "exact": true, "tried": 129}
+{"m": 49, "word": [1, 1, 1, 1, 9, 5, 9], "N0": 0, "NM": 637, "found": true, "rot_e_N": [4, 1, 0], "exact": true, "tried": 8}
+{"m": 49, "word": [1, 1, 2, 1, 5, 6, 1, 2, 2], "N0": 0, "NM": 637, "found": true, "rot_e_N": [5, -13, 6], "exact": true, "tried": 365}
+{"m": 49, "word": [1, 48, 48], "N0": 0, "NM": 637, "found": true, "rot_e_N": [2, 1, 0], "exact": true, "tried": 3}
+{"m": 49, "word": [1, 1, 2, 2, 1, 6, 5, 1, 2], "N0": 0, "NM": 637, "found": true, "rot_e_N": [2, 2, 13], "exact": true, "tried": 4856}
+{"m": 50, "word": [1, 2, 2, 2, 4, 1, 3, 2, 2], "N0": 0, "NM": 650, "found": true, "rot_e_N": [3, 1, 0], "exact": true, "tried": 18}
+{"m": 50, "word": [1, 2, 2, 3, 1, 4, 2, 2, 2], "N0": 0, "NM": 650, "found": true, "rot_e_N": [2, 1, 0], "exact": true, "tried": 32}
+{"m": 50, "word": [1, 49, 49], "N0": 0, "NM": 650, "found": true, "rot_e_N": [2, 1, 0], "exact": true, "tried": 3}
