@@ -305,3 +305,22 @@ So replacing the pair $(c,c')$ by $(E\cdot c,E\cdot c')$ reverses the polynomial
 2. Where do the first coincidences come from? Two necessary conditions are known (above), and the exact form of the question (`Converse.lean`). Whether the two conditions are sufficient is open; the two classes of $a-b=28$ are the test.
 3. Which pairs of fractions have a starting point, and not only a matrix $\Lambda$?
 4. Is there a topological reason, on the knots themselves?
+
+## 10. Synthesis, and what we deduce from it
+
+**In five points.**
+1. Every coincidence $J(A)=u^{-1}\Sigma(B)$ starts an infinite family (§8, **Lean**). The census of the first coincidences, for $a-b$ from 1 to 34, has 1,309 classes: 166 give coincidences, 1,141 do not, and 2 are open, the twins $(1,9,11,2,2)$ and $(1,2,2,11,9)$.
+2. Everything reduces to one integer $d_2(c)$, which a coincidence forces to vanish. It is a difference of two Bernoulli (Dedekind-type) sums of the two knots, that is of two "intensities" of the lens spaces $L(n,a)$ and $L(n,b)$, which have the same fundamental group (**written proof**).
+3. The local laws are proved: an even word sum excludes the class (571 classes, **Lean**); for the twins, $d_2\ne0$ unless $n\equiv\pm2 \pmod 7$ (**Lean**).
+4. For the twins there is no coincidence with $n\le10^{11}$ (**computed**, the completeness of the search is a written proof).
+5. What remains is global: the residue classes $n\equiv\pm2 \pmod 7$, beyond $10^{11}$.
+
+**Deductions** (each says how sure it is).
+1. *The zeros are not accidents.* In every fertile class tested, every zero of $d_2$ is a true coincidence, at all orders (3,059 of 3,059 and 57,831 of 57,831, **computed**), and a true starting point is the same thing as an extra parabolic symmetry: $M$ intertwines two parabolic matrices (**written proof**). So a zero is the existence of an algebraic object, not a value hit by chance. A heuristic that treats $d_2$ as random (about 1 % per decade for level 0, [research/11-parallel-agents/HE](research/11-parallel-agents/HE/README.md)) is therefore probably too pessimistic; the sterility of the twins looks like a rigidity question, not a probability question (**interpretation**).
+2. *Everything local is read off $m=28$.* $28=2^2\cdot7$ gives the laws at 2 (parity, mod 16) and at 7, and $28^4+4=730\cdot842$ (Sophie Germain's identity $m^4+4=(m^2-2m+2)(m^2+2m+2)$) gives the primes 5, 73 and 421 of the class groups. The 2-adic data depend only on $m$, which the twins share with fertile classes (**written proof**). So no purely local proof can exist; if the twins are sterile, it is a global phenomenon, of the kind of failures of the Hasse principle (**deduction**).
+3. *Inside a class all candidates look alike.* Whether a point $(\mathrm{tr}\,X,\mathrm{tr}\,G,\mathrm{tr}\,XG)$ of the Markoff-type surface can be realised depends only on the class, so no class invariant separates starting points from the others (**written proof**, agent MK). A proof must look at the shape of the starting points, not at the class.
+4. *A strategy follows.* The starting points of fertile classes have shapes (their pumps, their traces, their point on the Markoff-type surface). For the shape of the smallest starting point of the closest fertile class $(1,1,1,2,1,2,1,2,6)$, the twins cannot realise it, by a class-group argument (**written proof**). If the starting points had only finitely many shapes, and each could be excluded this way, the twins would be sterile (**open strategy**).
+5. *Intensity is not enough; the phase matters.* $d_2$ is an even coefficient and does not see orientation; the odd coefficients (the "phase", which changes sign in the mirror) separate every accidental solution from the true coincidences (**computed**). Asking for both at once is much stronger than $d_2=0$ alone, and the twins are chiral (**direction to explore**).
+6. *A result beyond the twins.* The parity theorem is a one-addition test: if the sum of the word is even, there is no coincidence (**Lean**). It excludes almost half of the classes, and is probably the most directly usable result of this section.
+
+**What we would do next.** Write a short note with the parity theorem, the reduction to $d_2$, the mod-7 law, the search up to $10^{11}$ and the open question stated with the strategy of shapes, and submit it to specialists of Dedekind sums, of $q$-rationals or of knots.

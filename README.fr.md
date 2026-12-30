@@ -72,7 +72,7 @@ Pour <i>p</i> = 1, le pas vaut −1, un nombre entier, et Λ est simplement la
 
 ## 6. Pour aller plus loin
 
-- [**THEOREM.fr.md**](THEOREM.fr.md) : l'énoncé, la preuve, le cas doré, le critère, les questions ouvertes.
+- [**THEOREM.fr.md**](THEOREM.fr.md) : l'énoncé, la preuve, le cas doré, le critère, les questions ouvertes, et une [synthèse](THEOREM.fr.md#10-synthèse-et-ce-quon-en-déduit).
 - [**lean/**](lean/README.md) : les fichiers Lean, ce qu'ils disent et ce qu'ils ne disent pas (en anglais). Commencer par [`Statements.lean`](lean/Statements.lean), qui réécrit les définitions et les énoncés principaux pour la relecture.
 - [**PRIOR-WORK.md**](PRIOR-WORK.md) : ce qui était déjà connu, et qui lire (en anglais).
 - [**research/**](research/README.md) : les notes de travail et les programmes, avec les résultats négatifs.

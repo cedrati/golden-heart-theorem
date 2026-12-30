@@ -74,7 +74,7 @@ For $p=1$ the step is $-1$, a whole number, and $\Lambda$ is just the matrix $T^
 
 ## 6. Read more
 
-- [**THEOREM.md**](THEOREM.md): the statement, the proof, the golden case, the criterion, the open questions.
+- [**THEOREM.md**](THEOREM.md): the statement, the proof, the golden case, the criterion, the open questions, and a [synthesis](THEOREM.md#10-synthesis-and-what-we-deduce-from-it).
 - [**lean/**](lean/README.md): the Lean files, what they say and what they do not say. Start with [`Statements.lean`](lean/Statements.lean), which restates the definitions and the main statements for review.
 - [**PRIOR-WORK.md**](PRIOR-WORK.md): what was already known, and who to read.
 - [**research/**](research/README.md): the working notes and programs, with the negative results (in French).
