@@ -55,6 +55,21 @@ Si les jumelles sont stériles, la raison est **globale**.
 - **Un signal statistique** (**calculé**). Les petites valeurs de d₂ sont environ 9 fois plus rares chez les jumelles ; à calculer pour toutes les classes.
 - **Prédire avant de calculer.** Tester au-delà de m = 34 le critère des tresses trouvé après coup (agent B3), en écrivant d'abord quelles classes seraient stériles.
 
+## 6 bis. Le pont avec Cedra (piste pour une prochaine session)
+
+[Cedra](https://github.com/cedrati/cedra), le premier projet, a lui aussi des **jumelles** : deux quasicristaux A et B qui ont exactement la même diffraction (ils sont identiques vus **deux points à la fois**) et que seuls les motifs **trois points à la fois** distinguent. Le parallèle avec nos jumelles (**interprétation**) :
+
+| | Cedra | Le cœur d'or |
+| --- | --- | --- |
+| Les jumelles | deux quasicristaux A et B | les classes (1,9,11,2,2) et (1,2,2,11,9), à côté de classes fertiles |
+| Ce qui est identique | la diffraction (corrélations deux à deux) | les invariants locaux, et la même partie Eisenstein que des classes fertiles |
+| Ce qui les distingue | les motifs à trois points | les zéros de d₂, qu'aucun invariant testé ne voit |
+
+- **Piste « trois points »** (**conjecture**). Les invariants testés jusqu'ici (traces, formes quadratiques, congruences) ressemblent à des invariants à deux points. Or d₂ est fait de sommes de Dedekind **cubiques**, et la quasi-annulation à 1680 oppose un terme cubique et une forme quadratique. L'invariant qui sépare les jumelles est peut-être une corrélation à trois points : corrélations triples des valeurs de d₂, ou produits triples de vecteurs quantiques. À tester avec le contrôle habituel sur les classes fertiles.
+- **Le nombre d'or et les fractions continues** (**interprétation**). Cedra part d'un nombre presque égal à 1/φ, irrationnel, dont le mot sturmien ne se répète jamais ; le cœur d'or a le nombre d'or comme cas p = 1, et nos quasi-zéros suivent une fraction continue **périodique**, (1,1,2,1,2,2)ʲ, autour des points fixes quadratiques de E. Deux faces d'une même question : comment un ordre peut ne jamais se refermer sur un point précis.
+- **Le spectre** (**interprétation**). Dans Cedra, un électron voit la différence entre A et B (sa densité de niveaux change). Ici, le pont Selberg–Gutzwiller (voir [QUESTIONS.fr.md](../../QUESTIONS.fr.md)) suggère de même que le spectre pourrait séparer ce que les invariants locaux ne voient pas.
+- Voir aussi [Homometry](https://github.com/cedrati/Homometry), projet frère de Cedra, et [jones-rational-coincidences](https://github.com/cedrati/jones-rational-coincidences), d'où le cœur d'or est parti.
+
 ## 7. Ce que nous demandons à un relecteur
 
 1. Les deux théorèmes du §2 sont-ils nouveaux ? (Notre recherche bibliographique est limitée : voir [PRIOR-WORK.md](../../PRIOR-WORK.md).)
