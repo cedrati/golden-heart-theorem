@@ -1,0 +1,11 @@
+twins t=+-2 : |K0 gen| = 26
+  |k|= 1 :   51 orbites (n<=N) ->   2 coeurs ; n des coeurs : [149, 67787141]
+  |k|= 9 :    6 orbites (n<=N) ->   2 coeurs ; n des coeurs : [26968219, 30412219]
+  |k|=14 :   46 orbites (n<=N) ->   4 coeurs ; n des coeurs : [289, 2043935, 1484361601, 7731189265]
+  |k|=15 :    8 orbites (n<=N) ->   3 coeurs ; n des coeurs : [4377739, 6683371, 3762702491]
+  |k|=22 :   19 orbites (n<=N) ->   4 coeurs ; n des coeurs : [297761, 401249, 376255889, 2170003985]
+  |k|=24 :   50 orbites (n<=N) ->   4 coeurs ; n des coeurs : [1031, 9161, 50041, 31295465]
+  |k|=25 :   53 orbites (n<=N) ->   4 coeurs ; n des coeurs : [2371, 6739, 316346035, 6563173699]
+  |k|=26 :   46 orbites (n<=N) ->   4 coeurs ; n des coeurs : [4289, 10561, 1365649, 18746929]
+  |k|=35 :   25 orbites (n<=N) ->   4 coeurs ; n des coeurs : [95611, 889765, 4301509, 454476661]
+  |k|=36 :   64 orbites (n<=N) ->   8 coeurs ; n des coeurs : [5815, 11639, 161719, 246391, 139777559, 948007079, 1173248039, 9502351591]

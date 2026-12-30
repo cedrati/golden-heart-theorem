@@ -1,0 +1,3 @@
+classe twins a0=-8 B=6 Lmax=4 orbite 2 : 1380 familles, 1586 polynomes, 0 identiquement nuls, 0 intervalles trop longs
+valeurs |d2| <= 40*1680 atteintes (points distincts) : [(1680, 5), (23520, 4), (25200, 3), (36960, 3), (40320, 4), (42000, 4), (43680, 1), (58800, 1), (60480, 7)]
+en unites de 1680 : [1.0, 14.0, 15.0, 22.0, 24.0, 25.0, 26.0, 35.0, 36.0]

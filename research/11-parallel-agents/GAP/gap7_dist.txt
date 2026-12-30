@@ -1,0 +1,10 @@
+twins    t=+-2 : 17254 points ; |r| median 10.160 ; frac |r|<0.02 : 0.0027 ; |r|<0.1 : 0.0079 ; |r|<0.5 : 0.038
+    histogramme r (bornes -2,-1,-.5,-.2,-.1,-.05,-.02,0,.02,...,2) : [np.int64(7879), np.int64(488), np.int64(250), np.int64(224), np.int64(72), np.int64(31), np.int64(28), np.int64(25), np.int64(21), np.int64(11), np.int64(20), np.int64(60), np.int64(165), np.int64(369), np.int64(416), np.int64(7195)]
+witness  t=+-1 : 17189 points ; |r| median 4.017 ; frac |r|<0.02 : 0.0250 ; |r|<0.1 : 0.0533 ; |r|<0.5 : 0.118
+    histogramme r (bornes -2,-1,-.5,-.2,-.1,-.05,-.02,0,.02,...,2) : [np.int64(6739), np.int64(1141), np.int64(320), np.int64(291), np.int64(212), np.int64(134), np.int64(107), np.int64(229), np.int64(201), np.int64(112), np.int64(134), np.int64(194), np.int64(415), np.int64(364), np.int64(816), np.int64(5780)]
+c1835    t=+-1 : 17278 points ; |r| median 5.295 ; frac |r|<0.02 : 0.0237 ; |r|<0.1 : 0.0574 ; |r|<0.5 : 0.134
+    histogramme r (bornes -2,-1,-.5,-.2,-.1,-.05,-.02,0,.02,...,2) : [np.int64(7010), np.int64(599), np.int64(504), np.int64(651), np.int64(228), np.int64(180), np.int64(176), np.int64(255), np.int64(155), np.int64(125), np.int64(101), np.int64(134), np.int64(315), np.int64(603), np.int64(773), np.int64(5469)]
+twins    t=+-1 : 17240 points ; |r| median 9.993 ; frac |r|<0.02 : 0.0019 ; |r|<0.1 : 0.0084 ; |r|<0.5 : 0.041
+    histogramme r (bornes -2,-1,-.5,-.2,-.1,-.05,-.02,0,.02,...,2) : [np.int64(7915), np.int64(472), np.int64(246), np.int64(217), np.int64(96), np.int64(41), np.int64(17), np.int64(19), np.int64(13), np.int64(22), np.int64(33), np.int64(61), np.int64(195), np.int64(354), np.int64(391), np.int64(7148)]
+twins    t=+-3 : 17221 points ; |r| median 10.337 ; frac |r|<0.02 : 0.0026 ; |r|<0.1 : 0.0083 ; |r|<0.5 : 0.039
+    histogramme r (bornes -2,-1,-.5,-.2,-.1,-.05,-.02,0,.02,...,2) : [np.int64(7887), np.int64(429), np.int64(216), np.int64(207), np.int64(86), np.int64(30), np.int64(29), np.int64(29), np.int64(15), np.int64(16), np.int64(24), np.int64(73), np.int64(169), np.int64(353), np.int64(422), np.int64(7236)]

@@ -1,0 +1,5 @@
+twins    GAP2   2169  S2   2169  |d2| identiques True  signe identique True  ; GAP2 seulement : 0, S2 seulement : 0
+mirror   GAP2   2169  S2   2169  |d2| identiques True  signe identique True  ; GAP2 seulement : 0, S2 seulement : 0
+witness  GAP2  28654  S2  28654  |d2| identiques True  signe identique True  ; GAP2 seulement : 0, S2 seulement : 0
+c1835    GAP2  29487  S2  29487  |d2| identiques True  signe identique True  ; GAP2 seulement : 0, S2 seulement : 0
+cousin   GAP2  55068  S2   6467  |d2| identiques False  signe identique False  ; GAP2 seulement : 48601, S2 seulement : 0
