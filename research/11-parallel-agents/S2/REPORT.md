@@ -71,6 +71,9 @@ Tout est en entiers exacts : int128 en C, avec |F| ≲ n³/6 < 10³⁴ pour n �
 - **Conjecture S2.** Pour les jumelles, |d₂| ≥ 1 680 pour tout couple (n, Y) admissible : 0 ne fait pas partie des niveaux. Dans les classes fertiles, le niveau 0 est atteint de plus en plus souvent : environ ×3 par décade pour (1,1,1,2,1,2,1,2,6). Le contraste avec les jumelles est donc net.
 
 **Limites de complétude.**
+
+> **Mise à jour (30/12/2026).** Ces deux limites sont levées par l'agent CP ([`CP/REPORT.md`](../CP/REPORT.md)), par des preuves écrites, pour m = 28 : tout couple admissible des jumelles est dans la classe T (théorème 3), et pgcd(n, 28) = 1 toujours (théorème 2). Les couples énumérés par S2 sont donc exactement les couples admissibles avec n ≤ 10¹¹. Seul le fait qu'aucune orbite n'est comptée deux fois repose encore sur un calcul (l'unité fondamentale de l'ordre de discriminant 153 665) ; cela n'affecte pas l'absence de zéro. Le texte ci-dessous est l'état d'origine.
+
 - « Toute sol des jumelles a son (n, Y) dans la classe T des jumelles » est calculé (agent T), pas démontré.
 - La restriction pgcd(n, m) = 1 est une convention de F : elle est toujours observée, mais pas démontrée.
 
