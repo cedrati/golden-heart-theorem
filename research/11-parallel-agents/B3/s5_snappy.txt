@@ -1,0 +1,10 @@
+twins      (1, 9, 11, 2, 2)             cusps=3 crossings(simplified)=50 vol=41.403602 all tetrahedra positively oriented  H1=Z + Z + Z  sym order=2 (Z/2) amphicheiral=True
+mirror     (1, 2, 2, 11, 9)             cusps=3 crossings(simplified)=50 vol=41.403602 contains negatively oriented tetrahedra  H1=Z + Z + Z  sym order=2 (Z/2) amphicheiral=True
+witness    (1, 1, 1, 2, 1, 2, 1, 2, 6)  cusps=3 crossings(simplified)=34 vol=50.349561 all tetrahedra positively oriented  H1=Z + Z + Z  sym order=2 (Z/2) amphicheiral=True
+witness*   (1, 1, 1, 6, 2, 1, 2, 1, 2)  cusps=3 crossings(simplified)=34 vol=50.349561 all tetrahedra positively oriented  H1=Z + Z + Z  sym order=2 (Z/2) amphicheiral=True
+cousin     (2, 2, 5, 5, 5)              cusps=3 crossings(simplified)=38 vol=48.570796 all tetrahedra positively oriented  H1=Z + Z + Z  sym order=4 (Z/2 + Z/2) amphicheiral=True
+c14835     (1, 4, 8, 3, 5)              cusps=3 crossings(simplified)=42 vol=45.376206 all tetrahedra positively oriented  H1=Z + Z + Z  sym order=2 (Z/2) amphicheiral=True
+c15384     (1, 5, 3, 8, 4)              cusps=3 crossings(simplified)=42 vol=45.376206 all tetrahedra positively oriented  H1=Z + Z + Z  sym order=2 (Z/2) amphicheiral=True
+c1_27_27   (1, 27, 27)                  cusps=3 crossings(simplified)=110 vol=23.950122 all tetrahedra positively oriented  H1=Z + Z + Z  sym order=4 (Z/2 + Z/2) amphicheiral=True
+ster25336  (2, 5, 3, 3, 6)              cusps=3 crossings(simplified)=38 vol=48.433919 all tetrahedra positively oriented  H1=Z + Z + Z  sym order=2 (Z/2) amphicheiral=True
+ster26335  (2, 6, 3, 3, 5)              cusps=3 crossings(simplified)=38 vol=48.433919 all tetrahedra positively oriented  H1=Z + Z + Z  sym order=2 (Z/2) amphicheiral=True

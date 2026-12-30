@@ -1,0 +1,10 @@
+twins      (1, 9, 11, 2, 2)             cyclotomic Phi_n^e (in u): [(4, 2), (8, 2)]  non-cyclotomic (deg in u, mult): [(36, 1)]  Mahler=2.308296
+mirror     (1, 2, 2, 11, 9)             cyclotomic Phi_n^e (in u): [(4, 2), (8, 2)]  non-cyclotomic (deg in u, mult): [(36, 1)]  Mahler=2.308296
+witness    (1, 1, 1, 2, 1, 2, 1, 2, 6)  cyclotomic Phi_n^e (in u): [(4, 2), (8, 1), (14, 1), (7, 1)]  non-cyclotomic (deg in u, mult): [(12, 1)]  Mahler=2.192876
+witness*   (1, 1, 1, 6, 2, 1, 2, 1, 2)  cyclotomic Phi_n^e (in u): [(4, 2), (8, 1), (14, 1), (7, 1)]  non-cyclotomic (deg in u, mult): [(12, 1)]  Mahler=2.192876
+cousin     (2, 2, 5, 5, 5)              cyclotomic Phi_n^e (in u): [(4, 2), (8, 1)]  non-cyclotomic (deg in u, mult): [(28, 1)]  Mahler=3.541559
+c14835     (1, 4, 8, 3, 5)              cyclotomic Phi_n^e (in u): [(4, 2), (8, 1), (14, 1), (7, 1), (16, 1)]  non-cyclotomic (deg in u, mult): [(12, 1)]  Mahler=1.794280
+c15384     (1, 5, 3, 8, 4)              cyclotomic Phi_n^e (in u): [(4, 2), (8, 1), (14, 1), (7, 1), (16, 1)]  non-cyclotomic (deg in u, mult): [(12, 1)]  Mahler=1.794280
+c1_27_27   (1, 27, 27)                  cyclotomic Phi_n^e (in u): [(4, 2), (8, 2), (14, 2), (7, 2), (28, 2), (56, 2)]  non-cyclotomic (deg in u, mult): []
+ster25336  (2, 5, 3, 3, 6)              cyclotomic Phi_n^e (in u): [(4, 2), (8, 2), (14, 1), (7, 1)]  non-cyclotomic (deg in u, mult): [(12, 1)]  Mahler=1.794280
+ster26335  (2, 6, 3, 3, 5)              cyclotomic Phi_n^e (in u): [(4, 2), (8, 2), (14, 1), (7, 1)]  non-cyclotomic (deg in u, mult): [(12, 1)]  Mahler=1.794280

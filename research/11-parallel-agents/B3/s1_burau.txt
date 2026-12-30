@@ -1,0 +1,30 @@
+psi braid relation: True
+rho braid relation (sigma1=T, sigma2=STS^-1): True
+rho(sigma2) = [[1/u, 0], [-1, u]]
+rho(s1) == u^-1 D psi(s1)|t=-u^2 D^-1 : True
+rho(s2) == u^-1 D psi(s2)|t=-u^2 D^-1 : True
+eigenvalues psi(s1): [1, -t]  rho(T): [1/u, u]
+t = +u^2 would need ratio -t = u^{+-2}, i.e. -u^2 = u^{+-2}: impossible identically -> NO (only t = -u^{+-2})
+pi(Delta) = [[0, 1], [-1, 0]] = S^-1 : True
+rho(Delta) == rho(S)^-1 : True
+psi(Delta^2) = [[t**3, 0], [0, t**3]]
+rho(Delta^2) = [[-1, 0], [0, -1]]
+W T W = L : True ; W S W = S^-1 : True
+rho(L)K0 == K0 rho(T): True ; rho(S^-1)K0 == K0 rho(S): True
+K0^2 = [[(u**4 - u**2 + 1)/u**2, 0], [0, (u**4 - u**2 + 1)/u**2]]  (= N6 I, N6 = (u**4 - u**2 + 1)/u**2 )
+W = -J*S : True  (so g~ = WgW = J (S g S^-1) J = mirror(conj by pi(Delta)^-1 of g))
+J-conjugation on generators: J T J = T^-1 : True ; J s2 J = s2^-1 : True
+K_J = rho(S)^-1 K0 = [[1, -(u - 1)*(u + 1)/u], [-(u - 1)*(u + 1)/u, -1]]
+rho(T^-1) K_J == K_J rho(T): True ; rho(s2^-1) K_J == K_J rho(s2): True
+det K0 = -(u**4 - u**2 + 1)/u**2  ; det(rho)=1, so K0/sqrt(N6) has det -1: not in scalar*rho(B3) (whose dets are squares*1)
+K0 symmetric, tr K0 = 0, K0^2 = +N6 I  vs  any g with tr rho(g)=0: rho(g)^2 = -I ; c^2*(-1) = N6 needs c = sqrt(-N6)
+  -> projectively K0 ~ an element X with X^2 = scalar, det X/scalar^2 = -1 : an "orientation-reversing" involution, not a braid
+det(rho(T) K0e1, K0e1) = (u**4 - u**2 + 1)/u**2  (divisible by N6 => line Im K0 invariant when N6=0)
+det(rho(S) K0e1, K0e1) = -(u**4 - u**2 + 1)/u**2  (divisible by N6 => line Im K0 invariant when N6=0)
+N6 in terms of t=-u^2: -(t**2 + t + 1)/t  i.e. Phi3(t)/(-t)
+bar(rho(T)) F == F rho(T): True
+bar(rho(S)) F == F rho(S): True
+Omega = F^-T S^-1 = [[u*(u - 1)*(u + 1)/(u**4 - u**2 + 1), u**2/(u**4 - u**2 + 1)], [-u**2/(u**4 - u**2 + 1), u*(u - 1)*(u + 1)/(u**4 - u**2 + 1)]]
+bar(Omega)^T == Omega ? False ; == -Omega ? True
+bar(rho(T))^T Omega rho(T) == Omega : True
+bar(rho(S))^T Omega rho(S) == Omega : True

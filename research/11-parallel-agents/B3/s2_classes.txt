@@ -1,0 +1,140 @@
+== twins word=(1, 9, 11, 2, 2) len=5 sum=25
+  E0 = [[-575, -232], [-518, -209]]  tr = -784  det = -1  E0 mod 2 = [[1, 0], [0, 1]]
+  h-lift check pi(hb)==h0: True  e(h-lift) = 9  perm(h-lift Delta) = (0, 1, 2)
+  class braid beta_w = lift of E0^2: length 50  e = 0  perm = (0, 1, 2)  components = 3
+  pairwise crossing sums/2 (linking numbers if pure): {(0, 1): 0, (0, 2): 0, (1, 2): 0}
+  Garside: inf = -25  sup = 25  canonical length = 50
+  det psi(beta_w) = 1
+  Alexander(closure) = det(I-psi)/(1+t+t^2) = (t - 1)**4*(t**2 + 1)**4*(t**18 - t**17 + 2*t**16 - t**15 + 3*t**14 - 3*t**13 + 4*t**12 - 2*t**11 + 5*t**10 - 5*t**9 + 5*t**8 - 2*t**7 + 4*t**6 - 3*t**5 + 3*t**4 - t**3 + 2*t**2 - t + 1)**2/t**25
+  |Alexander(-1)| = det(link) = 614656  m^4 = 614656
+  Alexander is a square (up to unit)? True
+  tr(rho(h0)K0) / N6 = -Theta, Theta = (u**2 + 1)**2*(u**4 + 1)**2*(u**36 + u**34 + 2*u**32 + u**30 + 3*u**28 + 3*u**26 + 4*u**24 + 2*u**22 + 5*u**20 + 5*u**18 + 5*u**16 + 2*u**14 + 4*u**12 + 3*u**10 + 3*u**8 + u**6 + 2*u**4 + u**2 + 1)/u**24
+  Alexander / Theta(t)^2 = 1/t
+  Theta factors (deg in u, mult): [(2, 2), (4, 2), (36, 1)]
+  -d^2 - tr = x xbar ; its factors (deg in u, mult): [(26, 1), (26, 1)]
+== mirror word=(1, 2, 2, 11, 9) len=5 sum=25
+  E0 = [[-727, -80], [-518, -57]]  tr = -784  det = -1  E0 mod 2 = [[1, 0], [0, 1]]
+  h-lift check pi(hb)==h0: True  e(h-lift) = 5  perm(h-lift Delta) = (0, 1, 2)
+  class braid beta_w = lift of E0^2: length 50  e = 0  perm = (0, 1, 2)  components = 3
+  pairwise crossing sums/2 (linking numbers if pure): {(0, 1): 0, (0, 2): 0, (1, 2): 0}
+  Garside: inf = -25  sup = 25  canonical length = 50
+  det psi(beta_w) = 1
+  Alexander(closure) = det(I-psi)/(1+t+t^2) = (t - 1)**4*(t**2 + 1)**4*(t**18 - t**17 + 2*t**16 - t**15 + 3*t**14 - 3*t**13 + 4*t**12 - 2*t**11 + 5*t**10 - 5*t**9 + 5*t**8 - 2*t**7 + 4*t**6 - 3*t**5 + 3*t**4 - t**3 + 2*t**2 - t + 1)**2/t**25
+  |Alexander(-1)| = det(link) = 614656  m^4 = 614656
+  Alexander is a square (up to unit)? True
+  tr(rho(h0)K0) / N6 = -Theta, Theta = (u**2 + 1)**2*(u**4 + 1)**2*(u**36 + u**34 + 2*u**32 + u**30 + 3*u**28 + 3*u**26 + 4*u**24 + 2*u**22 + 5*u**20 + 5*u**18 + 5*u**16 + 2*u**14 + 4*u**12 + 3*u**10 + 3*u**8 + u**6 + 2*u**4 + u**2 + 1)/u**24
+  Alexander / Theta(t)^2 = 1/t
+  Theta factors (deg in u, mult): [(2, 2), (4, 2), (36, 1)]
+  -d^2 - tr = x xbar ; its factors (deg in u, mult): [(26, 1), (26, 1)]
+== witness word=(1, 1, 1, 2, 1, 2, 1, 2, 6) len=9 sum=17
+  E0 = [[-713, -112], [-452, -71]]  tr = -784  det = -1  E0 mod 2 = [[1, 0], [0, 1]]
+  h-lift check pi(hb)==h0: True  e(h-lift) = 9  perm(h-lift Delta) = (0, 1, 2)
+  class braid beta_w = lift of E0^2: length 34  e = 0  perm = (0, 1, 2)  components = 3
+  pairwise crossing sums/2 (linking numbers if pure): {(0, 1): 0, (0, 2): 0, (1, 2): 0}
+  Garside: inf = -17  sup = 17  canonical length = 34
+  det psi(beta_w) = 1
+  Alexander(closure) = det(I-psi)/(1+t+t^2) = (t - 1)**4*(t**2 + 1)**2*(t**6 - 2*t**5 + 3*t**4 - 2*t**3 + 3*t**2 - 2*t + 1)**2*(t**6 - t**5 + t**4 - t**3 + t**2 - t + 1)**2/t**17
+  |Alexander(-1)| = det(link) = 614656  m^4 = 614656
+  Alexander is a square (up to unit)? True
+  tr(rho(h0)K0) / N6 = -Theta, Theta = (u**2 + 1)**2*(u**4 + 1)*(u**6 - u**5 + u**4 - u**3 + u**2 - u + 1)*(u**6 + u**5 + u**4 + u**3 + u**2 + u + 1)*(u**12 + 2*u**10 + 3*u**8 + 2*u**6 + 3*u**4 + 2*u**2 + 1)/u**16
+  Alexander / Theta(t)^2 = 1/t
+  Theta factors (deg in u, mult): [(2, 2), (4, 1), (6, 1), (6, 1), (12, 1)]
+  -d^2 - tr = x xbar ; its factors (deg in u, mult): [(18, 1), (18, 1)]
+== witness* word=(1, 1, 1, 6, 2, 1, 2, 1, 2) len=9 sum=17
+  E0 = [[-633, -232], [-412, -151]]  tr = -784  det = -1  E0 mod 2 = [[1, 0], [0, 1]]
+  h-lift check pi(hb)==h0: True  e(h-lift) = 5  perm(h-lift Delta) = (0, 1, 2)
+  class braid beta_w = lift of E0^2: length 34  e = 0  perm = (0, 1, 2)  components = 3
+  pairwise crossing sums/2 (linking numbers if pure): {(0, 1): 0, (0, 2): 0, (1, 2): 0}
+  Garside: inf = -17  sup = 17  canonical length = 34
+  det psi(beta_w) = 1
+  Alexander(closure) = det(I-psi)/(1+t+t^2) = (t - 1)**4*(t**2 + 1)**2*(t**6 - 2*t**5 + 3*t**4 - 2*t**3 + 3*t**2 - 2*t + 1)**2*(t**6 - t**5 + t**4 - t**3 + t**2 - t + 1)**2/t**17
+  |Alexander(-1)| = det(link) = 614656  m^4 = 614656
+  Alexander is a square (up to unit)? True
+  tr(rho(h0)K0) / N6 = -Theta, Theta = (u**2 + 1)**2*(u**4 + 1)*(u**6 - u**5 + u**4 - u**3 + u**2 - u + 1)*(u**6 + u**5 + u**4 + u**3 + u**2 + u + 1)*(u**12 + 2*u**10 + 3*u**8 + 2*u**6 + 3*u**4 + 2*u**2 + 1)/u**16
+  Alexander / Theta(t)^2 = 1/t
+  Theta factors (deg in u, mult): [(2, 2), (4, 1), (6, 1), (6, 1), (12, 1)]
+  -d^2 - tr = x xbar ; its factors (deg in u, mult): [(18, 1), (18, 1)]
+== cousin word=(2, 2, 5, 5, 5) len=5 sum=19
+  E0 = [[-727, -140], [-296, -57]]  tr = -784  det = -1  E0 mod 2 = [[1, 0], [0, 1]]
+  h-lift check pi(hb)==h0: True  e(h-lift) = 11  perm(h-lift Delta) = (0, 1, 2)
+  class braid beta_w = lift of E0^2: length 38  e = 0  perm = (0, 1, 2)  components = 3
+  pairwise crossing sums/2 (linking numbers if pure): {(0, 1): 0, (1, 2): 0, (0, 2): 0}
+  Garside: inf = -19  sup = 19  canonical length = 38
+  det psi(beta_w) = 1
+  Alexander(closure) = det(I-psi)/(1+t+t^2) = (t - 1)**4*(t**2 + 1)**2*(t**14 - t**13 + 4*t**12 - 4*t**11 + 9*t**10 - 10*t**9 + 14*t**8 - 12*t**7 + 14*t**6 - 10*t**5 + 9*t**4 - 4*t**3 + 4*t**2 - t + 1)**2/t**19
+  |Alexander(-1)| = det(link) = 614656  m^4 = 614656
+  Alexander is a square (up to unit)? True
+  tr(rho(h0)K0) / N6 = -Theta, Theta = (u**2 + 1)**2*(u**4 + 1)*(u**28 + u**26 + 4*u**24 + 4*u**22 + 9*u**20 + 10*u**18 + 14*u**16 + 12*u**14 + 14*u**12 + 10*u**10 + 9*u**8 + 4*u**6 + 4*u**4 + u**2 + 1)/u**18
+  Alexander / Theta(t)^2 = 1/t
+  Theta factors (deg in u, mult): [(2, 2), (4, 1), (28, 1)]
+  -d^2 - tr = x xbar ; its factors (deg in u, mult): [(20, 1), (20, 1)]
+== c14835 word=(1, 4, 8, 3, 5) len=5 sum=21
+  E0 = [[-681, -128], [-548, -103]]  tr = -784  det = -1  E0 mod 2 = [[1, 0], [0, 1]]
+  h-lift check pi(hb)==h0: True  e(h-lift) = 13  perm(h-lift Delta) = (0, 1, 2)
+  class braid beta_w = lift of E0^2: length 42  e = 0  perm = (0, 1, 2)  components = 3
+  pairwise crossing sums/2 (linking numbers if pure): {(0, 1): 0, (0, 2): 0, (1, 2): 0}
+  Garside: inf = -21  sup = 21  canonical length = 42
+  det psi(beta_w) = 1
+  Alexander(closure) = det(I-psi)/(1+t+t^2) = (t - 1)**4*(t**2 + 1)**2*(t**4 + 1)**2*(t**6 + 2*t**4 - t**3 + 2*t**2 + 1)**2*(t**6 - t**5 + t**4 - t**3 + t**2 - t + 1)**2/t**21
+  |Alexander(-1)| = det(link) = 614656  m^4 = 614656
+  Alexander is a square (up to unit)? True
+  tr(rho(h0)K0) / N6 = -Theta, Theta = (u**2 + 1)**2*(u**4 + 1)*(u**8 + 1)*(u**12 + 2*u**8 + u**6 + 2*u**4 + 1)*(u**6 - u**5 + u**4 - u**3 + u**2 - u + 1)*(u**6 + u**5 + u**4 + u**3 + u**2 + u + 1)/u**20
+  Alexander / Theta(t)^2 = 1/t
+  Theta factors (deg in u, mult): [(2, 2), (4, 1), (6, 1), (6, 1), (8, 1), (12, 1)]
+  -d^2 - tr = x xbar ; its factors (deg in u, mult): [(22, 1), (22, 1)]
+== c15384 word=(1, 5, 3, 8, 4) len=5 sum=21
+  E0 = [[-651, -158], [-548, -133]]  tr = -784  det = -1  E0 mod 2 = [[1, 0], [0, 1]]
+  h-lift check pi(hb)==h0: True  e(h-lift) = 1  perm(h-lift Delta) = (0, 1, 2)
+  class braid beta_w = lift of E0^2: length 42  e = 0  perm = (0, 1, 2)  components = 3
+  pairwise crossing sums/2 (linking numbers if pure): {(0, 1): 0, (0, 2): 0, (1, 2): 0}
+  Garside: inf = -21  sup = 21  canonical length = 42
+  det psi(beta_w) = 1
+  Alexander(closure) = det(I-psi)/(1+t+t^2) = (t - 1)**4*(t**2 + 1)**2*(t**4 + 1)**2*(t**6 + 2*t**4 - t**3 + 2*t**2 + 1)**2*(t**6 - t**5 + t**4 - t**3 + t**2 - t + 1)**2/t**21
+  |Alexander(-1)| = det(link) = 614656  m^4 = 614656
+  Alexander is a square (up to unit)? True
+  tr(rho(h0)K0) / N6 = -Theta, Theta = (u**2 + 1)**2*(u**4 + 1)*(u**8 + 1)*(u**12 + 2*u**8 + u**6 + 2*u**4 + 1)*(u**6 - u**5 + u**4 - u**3 + u**2 - u + 1)*(u**6 + u**5 + u**4 + u**3 + u**2 + u + 1)/u**20
+  Alexander / Theta(t)^2 = 1/t
+  Theta factors (deg in u, mult): [(2, 2), (4, 1), (6, 1), (6, 1), (8, 1), (12, 1)]
+  -d^2 - tr = x xbar ; its factors (deg in u, mult): [(22, 1), (22, 1)]
+== c1_27_27 word=(1, 27, 27) len=3 sum=55
+  E0 = [[-757, -28], [-730, -27]]  tr = -784  det = -1  E0 mod 2 = [[1, 0], [0, 1]]
+  h-lift check pi(hb)==h0: True  e(h-lift) = 7  perm(h-lift Delta) = (0, 1, 2)
+  class braid beta_w = lift of E0^2: length 110  e = 0  perm = (0, 1, 2)  components = 3
+  pairwise crossing sums/2 (linking numbers if pure): {(0, 1): 0, (0, 2): 0, (1, 2): 0}
+  Garside: inf = -55  sup = 55  canonical length = 110
+  det psi(beta_w) = 1
+  Alexander(closure) = det(I-psi)/(1+t+t^2) = (t - 1)**4*(t**2 + 1)**4*(t**6 - t**5 + t**4 - t**3 + t**2 - t + 1)**4*(t**6 + t**5 + t**4 + t**3 + t**2 + t + 1)**4*(t**12 - t**10 + t**8 - t**6 + t**4 - t**2 + 1)**4/t**55
+  |Alexander(-1)| = det(link) = 614656  m^4 = 614656
+  Alexander is a square (up to unit)? True
+  tr(rho(h0)K0) / N6 = -Theta, Theta = (u**2 + 1)**2*(u**4 + 1)**2*(u**6 - u**5 + u**4 - u**3 + u**2 - u + 1)**2*(u**6 + u**5 + u**4 + u**3 + u**2 + u + 1)**2*(u**12 - u**10 + u**8 - u**6 + u**4 - u**2 + 1)**2*(u**24 - u**20 + u**16 - u**12 + u**8 - u**4 + 1)**2/u**54
+  Alexander / Theta(t)^2 = 1/t
+  Theta factors (deg in u, mult): [(2, 2), (4, 2), (6, 2), (6, 2), (12, 2), (24, 2)]
+  -d^2 - tr = x xbar ; its factors (deg in u, mult): [(56, 1), (56, 1)]
+== ster25336 word=(2, 5, 3, 3, 6) len=5 sum=19
+  E0 = [[-731, -116], [-334, -53]]  tr = -784  det = -1  E0 mod 2 = [[1, 0], [0, 1]]
+  h-lift check pi(hb)==h0: True  e(h-lift) = 9  perm(h-lift Delta) = (0, 1, 2)
+  class braid beta_w = lift of E0^2: length 38  e = 0  perm = (0, 1, 2)  components = 3
+  pairwise crossing sums/2 (linking numbers if pure): {(0, 1): 0, (1, 2): 0, (0, 2): 0}
+  Garside: inf = -19  sup = 19  canonical length = 38
+  det psi(beta_w) = 1
+  Alexander(closure) = det(I-psi)/(1+t+t^2) = (t - 1)**4*(t**2 + 1)**4*(t**6 + 2*t**4 - t**3 + 2*t**2 + 1)**2*(t**6 - t**5 + t**4 - t**3 + t**2 - t + 1)**2/t**19
+  |Alexander(-1)| = det(link) = 614656  m^4 = 614656
+  Alexander is a square (up to unit)? True
+  tr(rho(h0)K0) / N6 = -Theta, Theta = (u**2 + 1)**2*(u**4 + 1)**2*(u**12 + 2*u**8 + u**6 + 2*u**4 + 1)*(u**6 - u**5 + u**4 - u**3 + u**2 - u + 1)*(u**6 + u**5 + u**4 + u**3 + u**2 + u + 1)/u**18
+  Alexander / Theta(t)^2 = 1/t
+  Theta factors (deg in u, mult): [(2, 2), (4, 2), (6, 1), (6, 1), (12, 1)]
+  -d^2 - tr = x xbar ; its factors (deg in u, mult): [(20, 1), (20, 1)]
+== ster26335 word=(2, 6, 3, 3, 5) len=5 sum=19
+  E0 = [[-721, -136], [-334, -63]]  tr = -784  det = -1  E0 mod 2 = [[1, 0], [0, 1]]
+  h-lift check pi(hb)==h0: True  e(h-lift) = 7  perm(h-lift Delta) = (0, 1, 2)
+  class braid beta_w = lift of E0^2: length 38  e = 0  perm = (0, 1, 2)  components = 3
+  pairwise crossing sums/2 (linking numbers if pure): {(0, 1): 0, (1, 2): 0, (0, 2): 0}
+  Garside: inf = -19  sup = 19  canonical length = 38
+  det psi(beta_w) = 1
+  Alexander(closure) = det(I-psi)/(1+t+t^2) = (t - 1)**4*(t**2 + 1)**4*(t**6 + 2*t**4 - t**3 + 2*t**2 + 1)**2*(t**6 - t**5 + t**4 - t**3 + t**2 - t + 1)**2/t**19
+  |Alexander(-1)| = det(link) = 614656  m^4 = 614656
+  Alexander is a square (up to unit)? True
+  tr(rho(h0)K0) / N6 = -Theta, Theta = (u**2 + 1)**2*(u**4 + 1)**2*(u**12 + 2*u**8 + u**6 + 2*u**4 + 1)*(u**6 - u**5 + u**4 - u**3 + u**2 - u + 1)*(u**6 + u**5 + u**4 + u**3 + u**2 + u + 1)/u**18
+  Alexander / Theta(t)^2 = 1/t
+  Theta factors (deg in u, mult): [(2, 2), (4, 2), (6, 1), (6, 1), (12, 1)]
+  -d^2 - tr = x xbar ; its factors (deg in u, mult): [(20, 1), (20, 1)]
