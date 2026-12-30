@@ -14,6 +14,7 @@ import EveryFamily
 import Knots
 import QRational
 import E2Bridge
+import DoubleZero
 
 namespace Obstruction
 namespace Statements
@@ -116,6 +117,17 @@ example (h g g' : Word) (μ : ℤ) (hμ : μ ≠ 0)
     (hadm : ((m h).1 * (!![0, 1; 1, 0] : Matrix (Fin 2) (Fin 2) ℤ) - 1) *ᵥ ((m g).1 *ᵥ ![1, 0]) = μ • ((m g').1 *ᵥ ![1, 0]))
     (Q : LP) (hQ : Mirror.DL h g g' = (U - 1) ^ 2 * Q) : Odd (evL Q) :=
   E2Bridge.d2_odd h g g' μ hμ htr hinv hadm Q hQ
+
+/-! ## 8. Le zéro double, sans hypothèse -/
+
+/-- Pour tout couple partenaire (`(E − 1) v_c = μ v_{c'}`, `tr E = −μ²`), `D` est divisible par `(u − 1)²`, et le
+coefficient `d₂ = Q(1)` change de signe par le miroir de `E`. -/
+example (h g g' : Word) (μ : ℤ) (hμ : μ ≠ 0)
+    (htr : ((m h).1 * (!![0, 1; 1, 0] : Matrix (Fin 2) (Fin 2) ℤ)).trace = -μ ^ 2)
+    (hadm : ((m h).1 * (!![0, 1; 1, 0] : Matrix (Fin 2) (Fin 2) ℤ) - 1) *ᵥ ((m g).1 *ᵥ ![1, 0]) = μ • ((m g').1 *ᵥ ![1, 0])) :
+    ∃ Q : LP, Mirror.DL h g g' = (U - 1) ^ 2 * Q ∧
+      ∃ Q' : LP, Mirror.DL h (h * tilW g * wS) (h * tilW g' * wS) = (U - 1) ^ 2 * Q' ∧ evL Q' = -evL Q :=
+  DoubleZero.DL_double_mirror h g g' μ hμ htr hadm
 
 end Statements
 end Obstruction

@@ -1,0 +1,6 @@
+twins : pairs with |k| <= 2000: 6078 ; allowed values with |k| <= 400: 345 ; reached: 65 (19 %)
+   new levels (|k| <= 400) first reached, by decade of n (10^d): {2: 7, 3: 14, 4: 14, 5: 10, 6: 4, 7: 5, 8: 4, 9: 3, 10: 4}
+   class k = 0 mod 7, k != 0, |k| <= 400: 114 values, 22 reached (19 %)
+mirror : pairs with |k| <= 2000: 6078 ; allowed values with |k| <= 400: 345 ; reached: 65 (19 %)
+   new levels (|k| <= 400) first reached, by decade of n (10^d): {2: 7, 3: 14, 4: 14, 5: 10, 6: 4, 7: 5, 8: 4, 9: 3, 10: 4}
+   class k = 0 mod 7, k != 0, |k| <= 400: 114 values, 22 reached (19 %)

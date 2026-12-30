@@ -1,0 +1,110 @@
+DoubleZero.lean:59:61: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+DoubleZero.lean:59:12: warning: Unused tactic linter: `ring1` does not change the goal.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+DoubleZero.lean:59:20: warning: Unused tactic linter: `exact ee_sq` does not change the goal.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+DoubleZero.lean:59:61: warning: Unused tactic linter: `linear_combination -ee_sq` is never executed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+DoubleZero.lean:63:61: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+DoubleZero.lean:63:12: warning: Unused tactic linter: `ring1` does not change the goal.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+DoubleZero.lean:63:20: warning: Unused tactic linter: `exact ee_sq` does not change the goal.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+DoubleZero.lean:63:61: warning: Unused tactic linter: `linear_combination -ee_sq` is never executed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+DoubleZero.lean:81:24: warning: Unused tactic linter: `exact ee_sq` does not change the goal.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+DoubleZero.lean:87:16: warning: Unused tactic linter: `ring1` does not change the goal.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+DoubleZero.lean:87:24: warning: Unused tactic linter: `exact ee_sq` does not change the goal.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+DoubleZero.lean:115:89: warning: `if_true` has been deprecated: Use `ite_true` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵t̵r̵u̵e̵i̲t̲e̲_̲t̲r̲u̲e̲
+DoubleZero.lean:115:98: warning: `if_false` has been deprecated: Use `ite_false` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵f̵a̵l̵s̵e̵i̲t̲e̲_̲f̲a̲l̲s̲e̲
+DoubleZero.lean:115:48: warning: This simp argument is unused:
+  Matrix.head_cons
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Mirror.DL, Dq, Seeds.ML, Palindrome.K0L, Matrix.mulVec, dotProduct, Fin.sum_univ_two,
+    Matrix.mul_apply, Matrix.sub_apply, Matrix.one_apply, Matrix.of_apply, Matrix.cons_val', Matrix.cons_val_zero,
+    Matrix.cons_val_one, Matrix.empty_val', Matrix.cons_val_fin_one, Matrix.head_fin_const, if_true, if_false, map_sub,
+    map_mul, map_add, map_one, map_zero, map_neg, pq_U, pq_V, Golden.map_rep uL pq uq rfl]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+DoubleZero.lean:115:66: warning: This simp argument is unused:
+  Matrix.head_fin_const
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Mirror.DL, Dq, Seeds.ML, Palindrome.K0L, Matrix.mulVec, dotProduct, Fin.sum_univ_two,
+    Matrix.mul_apply, Matrix.sub_apply, Matrix.one_apply, Matrix.of_apply, Matrix.cons_val', Matrix.cons_val_zero,
+    Matrix.cons_val_one, Matrix.empty_val', Matrix.cons_val_fin_one, Matrix.head_cons, if_true, if_false, map_sub,
+    map_mul, map_add, map_one, map_zero, map_neg, pq_U, pq_V, Golden.map_rep uL pq uq rfl]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+DoubleZero.lean:115:98: warning: This simp argument is unused:
+  if_false
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Mirror.DL, Dq, Seeds.ML, Palindrome.K0L, Matrix.mulVec, dotProduct, Fin.sum_univ_two,
+    Matrix.mul_apply, Matrix.sub_apply, Matrix.one_apply, Matrix.of_apply, Matrix.cons_val', Matrix.cons_val_zero,
+    Matrix.cons_val_one, Matrix.empty_val', Matrix.cons_val_fin_one, Matrix.head_cons, Matrix.head_fin_const, if_true,
+    map_sub, map_mul, map_add, map_one, map_zero, map_neg, pq_U, pq_V, Golden.map_rep uL pq uq rfl]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+DoubleZero.lean:132:70: warning: `if_true` has been deprecated: Use `ite_true` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵t̵r̵u̵e̵i̲t̲e̲_̲t̲r̲u̲e̲
+DoubleZero.lean:132:79: warning: `if_false` has been deprecated: Use `ite_false` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵f̵a̵l̵s̵e̵i̲t̲e̲_̲f̲a̲l̲s̲e̲
+DoubleZero.lean:132:29: warning: This simp argument is unused:
+  Matrix.head_cons
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Matrix.mulVec, dotProduct, Fin.sum_univ_two, Matrix.mul_apply, Matrix.sub_apply, Matrix.one_apply,
+    Matrix.of_apply, Matrix.cons_val', Matrix.cons_val_zero, Matrix.cons_val_one, Matrix.empty_val',
+    Matrix.cons_val_fin_one, Matrix.head_fin_const, if_true, if_false]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+DoubleZero.lean:132:47: warning: This simp argument is unused:
+  Matrix.head_fin_const
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Matrix.mulVec, dotProduct, Fin.sum_univ_two, Matrix.mul_apply, Matrix.sub_apply, Matrix.one_apply,
+    Matrix.of_apply, Matrix.cons_val', Matrix.cons_val_zero, Matrix.cons_val_one, Matrix.empty_val',
+    Matrix.cons_val_fin_one, Matrix.head_cons, if_true, if_false]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+DoubleZero.lean:132:79: warning: This simp argument is unused:
+  if_false
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Matrix.mulVec, dotProduct, Fin.sum_univ_two, Matrix.mul_apply, Matrix.sub_apply, Matrix.one_apply,
+    Matrix.of_apply, Matrix.cons_val', Matrix.cons_val_zero, Matrix.cons_val_one, Matrix.empty_val',
+    Matrix.cons_val_fin_one, Matrix.head_cons, Matrix.head_fin_const, if_true]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'Obstruction.DoubleZero.rep_bar' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Obstruction.DoubleZero.alg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Obstruction.DoubleZero.DL_double' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Obstruction.DoubleZero.DL_double_mirror' depends on axioms: [propext, Classical.choice, Quot.sound]
