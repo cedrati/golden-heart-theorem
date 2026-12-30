@@ -70,7 +70,33 @@ For <i>p</i> = 1 the step is −1, a whole number, and Λ is just the matrix <
 | Our quantum vectors are the <i>q</i>-rationals of Morier-Genoud and Ovsienko, and the matrix <i>E</i> acts as the mirror <i>u</i> ↔ <i>u</i><sup>−1</sup> | **Checked by Lean** (`QRational.lean`, `Mirror.lean`) |
 | The two open classes (1,9,11,2,2) and (1,2,2,11,9): no coincidence with determinant up to 10<sup>11</sup> (516,767,887 candidates each) | **Computed**; the completeness of the search is a written proof. **Open** beyond |
 
-## 6. Read more
+## 6. The open question: the twins
+
+**Where it comes from.** Every coincidence has a "DNA": an integer matrix <i>h</i>, read as a word of positive numbers such as (1,9,11,2,2). It depends only on the difference <i>m</i> = <i>a</i> − <i>b</i> between the two knots and the fraction. For each <i>m</i> there are finitely many classes of DNA. A class is **fertile** if it gives coincidences, and then infinitely many by §8 of the theorem; it is **sterile** if it gives none.
+
+**The census.** For <i>m</i> from 1 to 34 there are 1,309 classes. 166 are fertile, each with an exact example (**computed**). 1,141 are sterile, each with a certificate (**checked by Lean**). **Two are left**, both with <i>m</i> = 28: (1,9,11,2,2) and its mirror image (1,2,2,11,9). We call them **the twins**. They pass every test that fertile classes pass, and yet no coincidence has ever been found for them.
+
+**One number decides.** For each candidate <i>c</i> of a class, the computation gives one integer <i>d</i><sub>2</sub>(<i>c</i>). A coincidence needs <i>d</i><sub>2</sub>(<i>c</i>) = 0. So the question becomes: **is <i>d</i><sub>2</sub>(<i>c</i>) ever zero for the twins?** For the 43,578 candidates with denominator up to 1,000, the answer is no, and the smallest value is ±1680 (**computed**).
+
+<p align="center"><img src="figures/twins_farey.svg" alt="The Farey tessellation between -0.7 and 1.4, with the fractions coloured by parity (odd/odd, odd/even, even/odd). A large gold arc, the axis of E, goes from -0.403 to 1.110. E mod 2 keeps all three colours." width="860"></p>
+
+**What we know, layer by layer.** 28 = 2<sup>2</sup>·7, and each factor gives a law.
+
+| Layer | What it says | Status |
+| --- | --- | --- |
+| **2: parity** | Colour each fraction by the parity of its numerator and denominator. If the DNA swaps two colours, the class is sterile: 571 classes at once. The twins keep all three colours, so parity says nothing about them | **Checked by Lean** |
+| **7: the mod-7 law** | For the twins, <i>d</i><sub>2</sub> <i>n</i> ≡ 2 − 4<i>n</i><sup>2</sup> (mod 7), where <i>n</i> is the determinant of the knots. So a zero is only possible when <i>n</i> ≡ ±2 (mod 7) | **Checked by Lean** |
+| **Mirror** | The two twins have the same values of <i>d</i><sub>2</sub>, up to sign, so they are fertile or sterile together. Inside one twin, the matrix <i>E</i> sends <i>d</i><sub>2</sub> to −<i>d</i><sub>2</sub> | Between the twins: **written proof**. Inside one twin: **checked by Lean** |
+| **The far search** | No coincidence for <i>n</i> up to 10<sup>11</sup>: 516,767,887 candidates for each twin | **Computed**; that the search misses nothing is a written proof |
+| **Modular forms** | Along the symmetries that keep the candidates, <i>d</i><sub>2</sub> changes by a correction that comes only from an Eisenstein series, with no cusp-form part. This reduces the question to **one orbit** of candidates, that of (−5,17), and one equation. The correction is the same for fertile classes, so it cannot tell them apart | **Computed** (Eisenstein); the reduction is a written proof |
+
+<p align="center"><img src="figures/twins_status.svg" alt="Status of the twins. Lean: if n is not congruent to plus or minus 2 mod 7, no coincidence; double zero and mirror. Computed: no coincidence up to 10 to the 11; |d2| at least 1680 up to denominator 1000. Written proof: no other symmetry. Open: n congruent to plus or minus 2 mod 7 and n beyond 10 to the 11." width="860"></p>
+
+**What is left.** Only the candidates with <i>n</i> ≡ ±2 (mod 7) and <i>n</i> &gt; 10<sup>11</sup>. Local arguments (modulo 2, modulo 7, the class groups) cannot finish the job: they give the same answer for the twins as for some fertile classes (**written proof**). So if the twins are sterile, the reason is global. In the zeros we know, a zero of <i>d</i><sub>2</sub> is never an accident: it always comes with a real coincidence and an extra symmetry (**computed** in every fertile class tested). This is why we think the twins are sterile, but it is a **conjecture**.
+
+**The question, in one line.** For the class (1,9,11,2,2), prove that <i>d</i><sub>2</sub>(<i>c</i>) ≠ 0 for every admissible <i>c</i>, for example that |<i>d</i><sub>2</sub>(<i>c</i>)| ≥ 1680. It is a question about sums of Dedekind type, and the details are in [§9 and §10 of the theorem](THEOREM.md#10-synthesis-and-what-we-deduce-from-it) and in the [agents' notes](research/11-parallel-agents/README.md). Any idea is welcome in an issue.
+
+## 7. Read more
 
 - [**THEOREM.md**](THEOREM.md): the statement, the proof, the golden case, the criterion, the open questions, and a [synthesis](THEOREM.md#10-synthesis-and-what-we-deduce-from-it).
 - [**lean/**](lean/README.md): the Lean files, what they say and what they do not say. Start with [`Statements.lean`](lean/Statements.lean), which restates the definitions and the main statements for review.

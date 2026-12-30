@@ -72,7 +72,33 @@ For $p=1$ the step is $-1$, a whole number, and $\Lambda$ is just the matrix $T^
 | Our quantum vectors are the $q$-rationals of Morier-Genoud and Ovsienko, and the matrix $E$ acts as the mirror $u\leftrightarrow u^{-1}$ | **Checked by Lean** (`QRational.lean`, `Mirror.lean`) |
 | The two open classes $(1,9,11,2,2)$ and $(1,2,2,11,9)$: no coincidence with determinant up to $10^{11}$ (516,767,887 candidates each) | **Computed**; the completeness of the search is a written proof. **Open** beyond |
 
-## 6. Read more
+## 6. The open question: the twins
+
+**Where it comes from.** Every coincidence has a "DNA": an integer matrix $h$, read as a word of positive numbers such as $(1,9,11,2,2)$. It depends only on the difference $m=a-b$ between the two knots and the fraction. For each $m$ there are finitely many classes of DNA. A class is **fertile** if it gives coincidences, and then infinitely many by §8 of the theorem; it is **sterile** if it gives none.
+
+**The census.** For $m$ from 1 to 34 there are 1,309 classes. 166 are fertile, each with an exact example (**computed**). 1,141 are sterile, each with a certificate (**checked by Lean**). **Two are left**, both with $m=28$: $(1,9,11,2,2)$ and its mirror image $(1,2,2,11,9)$. We call them **the twins**. They pass every test that fertile classes pass, and yet no coincidence has ever been found for them.
+
+**One number decides.** For each candidate $c$ of a class, the computation gives one integer $d_2(c)$. A coincidence needs $d_2(c)=0$. So the question becomes: **is $d_2(c)$ ever zero for the twins?** For the 43,578 candidates with denominator up to 1,000, the answer is no, and the smallest value is $\pm1680$ (**computed**).
+
+<p align="center"><img src="figures/twins_farey.svg" alt="The Farey tessellation between -0.7 and 1.4, with the fractions coloured by parity (odd/odd, odd/even, even/odd). A large gold arc, the axis of E, goes from -0.403 to 1.110. E mod 2 keeps all three colours." width="860"></p>
+
+**What we know, layer by layer.** $28=2^2\cdot7$, and each factor gives a law.
+
+| Layer | What it says | Status |
+| --- | --- | --- |
+| **2: parity** | Colour each fraction by the parity of its numerator and denominator. If the DNA swaps two colours, the class is sterile: 571 classes at once. The twins keep all three colours, so parity says nothing about them | **Checked by Lean** |
+| **7: the mod-7 law** | For the twins, $d_2\,n\equiv2-4n^2 \pmod 7$, where $n$ is the determinant of the knots. So a zero is only possible when $n\equiv\pm2 \pmod 7$ | **Checked by Lean** |
+| **Mirror** | The two twins have the same values of $d_2$, up to sign, so they are fertile or sterile together. Inside one twin, the matrix $E$ sends $d_2$ to $-d_2$ | Between the twins: **written proof**. Inside one twin: **checked by Lean** |
+| **The far search** | No coincidence for $n$ up to $10^{11}$: 516,767,887 candidates for each twin | **Computed**; that the search misses nothing is a written proof |
+| **Modular forms** | Along the symmetries that keep the candidates, $d_2$ changes by a correction that comes only from an Eisenstein series, with no cusp-form part. This reduces the question to **one orbit** of candidates, that of $(-5,17)$, and one equation. The correction is the same for fertile classes, so it cannot tell them apart | **Computed** (Eisenstein); the reduction is a written proof |
+
+<p align="center"><img src="figures/twins_status.svg" alt="Status of the twins. Lean: if n is not congruent to plus or minus 2 mod 7, no coincidence; double zero and mirror. Computed: no coincidence up to 10 to the 11; |d2| at least 1680 up to denominator 1000. Written proof: no other symmetry. Open: n congruent to plus or minus 2 mod 7 and n beyond 10 to the 11." width="860"></p>
+
+**What is left.** Only the candidates with $n\equiv\pm2 \pmod 7$ and $n>10^{11}$. Local arguments (modulo 2, modulo 7, the class groups) cannot finish the job: they give the same answer for the twins as for some fertile classes (**written proof**). So if the twins are sterile, the reason is global. In the zeros we know, a zero of $d_2$ is never an accident: it always comes with a real coincidence and an extra symmetry (**computed** in every fertile class tested). This is why we think the twins are sterile, but it is a **conjecture**.
+
+**The question, in one line.** For the class $(1,9,11,2,2)$, prove that $d_2(c)\ne0$ for every admissible $c$, for example that $|d_2(c)|\ge1680$. It is a question about sums of Dedekind type, and the details are in [§9 and §10 of the theorem](THEOREM.md#10-synthesis-and-what-we-deduce-from-it) and in the [agents' notes](research/11-parallel-agents/README.md). Any idea is welcome in an issue.
+
+## 7. Read more
 
 - [**THEOREM.md**](THEOREM.md): the statement, the proof, the golden case, the criterion, the open questions, and a [synthesis](THEOREM.md#10-synthesis-and-what-we-deduce-from-it).
 - [**lean/**](lean/README.md): the Lean files, what they say and what they do not say. Start with [`Statements.lean`](lean/Statements.lean), which restates the definitions and the main statements for review.

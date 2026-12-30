@@ -70,7 +70,33 @@ Pour <i>p</i> = 1, le pas vaut −1, un nombre entier, et Λ est simplement la
 | Nos vecteurs quantiques sont les <i>q</i>-rationnels de Morier-Genoud et Ovsienko, et la matrice <i>E</i> agit comme le miroir <i>u</i> ↔ <i>u</i><sup>−1</sup> | **Vérifié par Lean** (`QRational.lean`, `Mirror.lean`) |
 | Les deux classes ouvertes (1,9,11,2,2) et (1,2,2,11,9) : aucune coïncidence de déterminant jusqu'à 10<sup>11</sup> (516 767 887 candidats chacune) | **Calculé** ; la complétude de la recherche est une preuve écrite. **Ouvert** au-delà |
 
-## 6. Pour aller plus loin
+## 6. La question ouverte : les jumelles
+
+**D'où elle vient.** Chaque coïncidence a un « ADN » : une matrice entière <i>h</i>, qu'on lit comme un mot de nombres positifs, par exemple (1,9,11,2,2). Il ne dépend que de l'écart <i>m</i> = <i>a</i> − <i>b</i> entre les deux nœuds et la fraction. Pour chaque <i>m</i>, il y a un nombre fini de classes d'ADN. Une classe est **fertile** si elle donne des coïncidences, et alors une infinité d'après le §8 du théorème ; elle est **stérile** si elle n'en donne aucune.
+
+**Le recensement.** Pour <i>m</i> de 1 à 34, il y a 1 309 classes. 166 sont fertiles, chacune avec un exemple exact (**calculé**). 1 141 sont stériles, chacune avec un certificat (**vérifié par Lean**). **Il en reste deux**, toutes deux avec <i>m</i> = 28 : (1,9,11,2,2) et son image miroir (1,2,2,11,9). Nous les appelons **les jumelles**. Elles passent tous les tests que passent les classes fertiles, et pourtant on ne leur a jamais trouvé de coïncidence.
+
+**Un seul nombre décide.** Pour chaque candidat <i>c</i> d'une classe, le calcul donne un entier <i>d</i><sub>2</sub>(<i>c</i>). Une coïncidence exige <i>d</i><sub>2</sub>(<i>c</i>) = 0. La question devient : **<i>d</i><sub>2</sub>(<i>c</i>) s'annule-t-il un jour pour les jumelles ?** Pour les 43 578 candidats de dénominateur jusqu'à 1 000, la réponse est non, et la plus petite valeur est ±1680 (**calculé**).
+
+<p align="center"><img src="figures/twins_farey_fr.svg" alt="Le pavage de Farey entre -0,7 et 1,4, avec les fractions colorées selon la parité (impair/impair, impair/pair, pair/impair). Un grand arc doré, l'axe de E, va de -0,403 à 1,110. E modulo 2 garde les trois couleurs." width="860"></p>
+
+**Ce qu'on sait, couche par couche.** 28 = 2<sup>2</sup>·7, et chaque facteur donne une loi.
+
+| Couche | Ce qu'elle dit | Statut |
+| --- | --- | --- |
+| **2 : la parité** | On colore chaque fraction selon la parité de son numérateur et de son dénominateur. Si l'ADN échange deux couleurs, la classe est stérile : 571 classes d'un coup. Les jumelles gardent les trois couleurs, donc la parité ne dit rien sur elles | **Vérifié par Lean** |
+| **7 : la loi modulo 7** | Pour les jumelles, <i>d</i><sub>2</sub> <i>n</i> ≡ 2 − 4<i>n</i><sup>2</sup> (mod 7), où <i>n</i> est le déterminant des nœuds. Un zéro n'est donc possible que si <i>n</i> ≡ ±2 (mod 7) | **Vérifié par Lean** |
+| **Le miroir** | Les deux jumelles ont les mêmes valeurs de <i>d</i><sub>2</sub>, au signe près : elles sont fertiles ou stériles ensemble. À l'intérieur d'une jumelle, la matrice <i>E</i> change <i>d</i><sub>2</sub> en −<i>d</i><sub>2</sub> | Entre les jumelles : **preuve écrite**. Dans une jumelle : **vérifié par Lean** |
+| **La recherche lointaine** | Aucune coïncidence pour <i>n</i> jusqu'à 10<sup>11</sup> : 516 767 887 candidats pour chaque jumelle | **Calculé** ; que la recherche n'oublie rien est une preuve écrite |
+| **Les formes modulaires** | Le long des symétries qui conservent les candidats, <i>d</i><sub>2</sub> change d'une correction qui vient seulement d'une série d'Eisenstein, sans partie parabolique. La question se ramène à **une seule orbite** de candidats, celle de (−5,17), et à une seule équation. La correction est la même pour des classes fertiles : elle ne peut donc pas les distinguer | **Calculé** (Eisenstein) ; la réduction est une preuve écrite |
+
+<p align="center"><img src="figures/twins_status_fr.svg" alt="Tableau de l'état des jumelles. Lean : si n n'est pas congru à plus ou moins 2 modulo 7, aucune coïncidence ; zéro double et miroir. Calculé : aucune coïncidence jusqu'à 10 puissance 11 ; |d2| au moins 1680 jusqu'au dénominateur 1000. Preuve écrite : pas d'autre symétrie. Ouvert : n congru à plus ou moins 2 modulo 7 et n au-delà de 10 puissance 11." width="860"></p>
+
+**Ce qui reste.** Seuls les candidats avec <i>n</i> ≡ ±2 (mod 7) et <i>n</i> &gt; 10<sup>11</sup>. Les arguments locaux (modulo 2, modulo 7, les groupes de classes) ne peuvent pas conclure : ils donnent la même réponse pour les jumelles que pour certaines classes fertiles (**preuve écrite**). Si les jumelles sont stériles, la raison est donc globale. Dans les zéros connus, un zéro de <i>d</i><sub>2</sub> n'est jamais un accident : il vient toujours avec une vraie coïncidence et une symétrie de plus (**calculé** dans toutes les classes fertiles testées). C'est pourquoi nous pensons que les jumelles sont stériles, mais c'est une **conjecture**.
+
+**La question, en une ligne.** Pour la classe (1,9,11,2,2), montrer que <i>d</i><sub>2</sub>(<i>c</i>) ≠ 0 pour tout <i>c</i> admissible, par exemple que |<i>d</i><sub>2</sub>(<i>c</i>)| ≥ 1680. C'est une question sur des sommes de type Dedekind ; les détails sont aux [§9 et §10 du théorème](THEOREM.fr.md#10-synthèse-et-ce-quon-en-déduit) et dans les [notes des agents](research/11-parallel-agents/README.md). Toute idée est bienvenue dans une issue.
+
+## 7. Pour aller plus loin
 
 - [**THEOREM.fr.md**](THEOREM.fr.md) : l'énoncé, la preuve, le cas doré, le critère, les questions ouvertes, et une [synthèse](THEOREM.fr.md#10-synthèse-et-ce-quon-en-déduit).
 - [**lean/**](lean/README.md) : les fichiers Lean, ce qu'ils disent et ce qu'ils ne disent pas (en anglais). Commencer par [`Statements.lean`](lean/Statements.lean), qui réécrit les définitions et les énoncés principaux pour la relecture.
