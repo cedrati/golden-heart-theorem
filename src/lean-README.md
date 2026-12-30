@@ -60,3 +60,5 @@ They are identical copies. [`Golden.lean`](Golden.lean), [`Doree.lean`](Doree.le
 ```bash
 cd lean && lake exe cache get && lake build
 ```
+
+To compile the files one by one, as for `compilation.log`, with a Mathlib already built: `bash compile.sh` (it also checks that no file uses `sorry` or `native_decide`).
