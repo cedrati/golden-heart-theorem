@@ -53,7 +53,9 @@ Si les jumelles sont stériles, la raison est **globale**.
 - **Un « indice de torsion »** (**conjecture**). Chercher un invariant global de la tresse de chaque classe (signature, invariant de Rademacher) qui vaudrait 0 pour les classes fertiles et ne serait pas nul pour les jumelles.
 - **Les quasi-zéros** (**conjecture** GAP2). Chaque niveau serait une réunion finie d'orbites d'un groupe de symétries de d₂ ; tous les points à ±1680 viendraient d'un nombre fini de « vis ».
 - **Un signal statistique** (**calculé**). Les petites valeurs de d₂ sont environ 9 fois plus rares chez les jumelles ; à calculer pour toutes les classes.
-- **Prédire avant de calculer.** Tester au-delà de m = 34 le critère des tresses trouvé après coup (agent B3), en écrivant d'abord quelles classes seraient stériles.
+- **Prédire avant de calculer : fait, critère réfuté.** Le critère des tresses trouvé après coup (agent B3) a été testé de m = 35 à 50 avec des prédictions gelées d'avance (agent [PR](../11-parallel-agents/PR/REPORT.md)) : les deux seules classes qu'il prédisait stériles sont fertiles (calculé, coïncidences vérifiées exactement).
+- **De nouvelles jumelles candidates** (calculé dans les bornes ; stérilité **conjecturale**) : (1,2,11,13,2) et son miroir pour m = 35, de même forme que les jumelles de m = 28, et (1,1,5)³ pour m = 42. Elles appuient l'idée que le phénomène est général.
+- **Pas d'indice de torsion de type signature** (agent [TI](../11-parallel-agents/TI/REPORT.md), preuve écrite) : l'amphichiralité annule Rademacher, Meyer, η et les signatures pour toutes les classes. Si quelque chose sépare les jumelles, c'est arithmétique.
 
 ## 6 bis. Le pont avec Cedra (piste pour une prochaine session)
 
