@@ -34,7 +34,21 @@ La seule différence trouvée jusqu'ici est une forme quadratique propre à chaq
 
 > **Question 5.** La question 1 est-elle décidable en pratique, par un argument fini ?
 
-## 4. Une question sur la méthode
+## 4. Ce que la physique pourrait apporter
+
+Les objets de ce travail vivent aussi en physique. Ce sont des faits connus, pas nos résultats :
+
+- Le polynôme de Jones sort d'une théorie quantique des champs, la théorie de Chern–Simons, où un nœud est la trajectoire d'une particule (Witten, 1989).
+- La gravité en 2+1 dimensions s'écrit aussi comme une théorie de Chern–Simons (Witten, 1988). Le même langage décrit donc les nœuds et un modèle simple de la gravité.
+- Les espaces lenticulaires $L(n,a)$, qui apparaissent dans nos sommes, sont des espaces où ces invariants quantiques se calculent exactement (Jeffrey, 1992).
+- Les formes modulaires quantiques, ce que $d_2$ s'avère être (**calculé numériquement**, agent MU), ont été introduites à partir des invariants quantiques des espaces de dimension 3 (Zagier, 2010).
+- Les états de certains trous noirs ont été comptés avec des sommes sur les fractions de Farey (« A Black Hole Farey Tail », Dijkgraaf, Maldacena, Moore et Verlinde, 2000) : le même pavage de Farey que sur notre figure des jumelles.
+
+La tension entre local et global a aussi une image physique : des lois locales en chaque point, et une forme globale de l'espace que les lois locales ne voient pas. Dans notre problème, les tests locaux ne voient rien, et la réponse est peut-être dans la géométrie globale de la surface $X_0(28)$, ses pointes et sa boucle fermée (**interprétation**).
+
+> **Question 7.** Des outils venus de la physique, comme les sommes de Farey, l'holographie ou le comptage d'états, peuvent-ils aider pour la question 1 ? Rien n'indique que les jumelles nous apprennent quelque chose sur la gravité quantique : le langage commun est une source d'outils, pas une découverte physique.
+
+## 5. Une question sur la méthode
 
 Ce travail a été fait par une personne et des IA. Chaque résultat est marqué comme vérifié par Lean, prouvé par écrit, calculé ou conjecturé, et les résultats négatifs sont gardés.
 

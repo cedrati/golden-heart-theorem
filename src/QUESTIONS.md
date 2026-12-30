@@ -34,7 +34,21 @@ The only difference found so far is a quadratic form attached to each class. An 
 
 > **Question 5.** Is Question 1 decidable in practice, by a finite argument?
 
-## 4. A question about the method
+## 4. What physics might bring
+
+The objects of this work also live in physics. These are known facts, not our results:
+
+- The Jones polynomial comes from a quantum field theory, Chern–Simons theory, where a knot is the path of a particle (Witten, 1989).
+- Gravity in 2+1 dimensions can also be written as a Chern–Simons theory (Witten, 1988). So the same language describes knots and a simple model of gravity.
+- Lens spaces $L(n,a)$, which appear in our sums, are spaces where these quantum invariants can be computed exactly (Jeffrey, 1992).
+- Quantum modular forms, which is what $d_2$ turns out to be (**computed numerically**, agent MU), were introduced from quantum invariants of 3-dimensional spaces (Zagier, 2010).
+- The states of certain black holes have been counted with sums over Farey fractions ("A Black Hole Farey Tail", Dijkgraaf, Maldacena, Moore and Verlinde, 2000): the same Farey tessellation as in our figure of the twins.
+
+The local-global tension also has a physical image: local laws at each point, and a global shape of space that the local laws do not see. In our problem, the local tests see nothing, and the answer may sit in the global geometry of the surface $X_0(28)$, its cusps and its closed loop (**interpretation**).
+
+> **Question 7.** Can tools from physics, such as Farey-tail sums, holography or state counting, help with Question 1? Nothing suggests that the twins teach us anything about quantum gravity; the shared language is a source of tools, not a physical discovery.
+
+## 5. A question about the method
 
 This work was done by a person and AI systems, with each result marked as checked by Lean, proved in writing, computed, or conjectured, and with the negative results kept.
 

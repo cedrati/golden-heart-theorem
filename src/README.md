@@ -100,7 +100,7 @@ For $p=1$ the step is $-1$, a whole number, and $\Lambda$ is just the matrix $T^
 
 ## 7. Questions about the question
 
-Behind the twins there are questions of another kind. Is there a hidden global reason, invisible to every local test? Is their sterility a rigid fact or a fact true by chance? Could it even be unprovable? And can a collaboration between a person and AI systems produce results that hold up under human review? These questions are not results; they are asked and explained on [**a page of their own**](QUESTIONS.md).
+Behind the twins there are questions of another kind. Is there a hidden global reason, invisible to every local test? Is their sterility a rigid fact or a fact true by chance? Could it even be unprovable? Can tools from physics, where the Jones polynomial and Farey sums also appear, help? And can a collaboration between a person and AI systems produce results that hold up under human review? These questions are not results; they are asked and explained on [**a page of their own**](QUESTIONS.md).
 
 ## 8. Read more
 

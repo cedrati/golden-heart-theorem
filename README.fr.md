@@ -98,7 +98,7 @@ Pour <i>p</i> = 1, le pas vaut −1, un nombre entier, et Λ est simplement la
 
 ## 7. Les questions sur la question
 
-Derrière les jumelles, il y a des questions d'un autre genre. Existe-t-il une raison globale cachée, invisible à tous les tests locaux ? Leur stérilité est-elle un fait rigide, ou un fait vrai par hasard ? Pourrait-elle même être indémontrable ? Et une collaboration entre une personne et des IA peut-elle produire des résultats qui tiennent face à une relecture humaine ? Ce ne sont pas des résultats ; ces questions sont posées et expliquées sur [**une page à part**](QUESTIONS.fr.md).
+Derrière les jumelles, il y a des questions d'un autre genre. Existe-t-il une raison globale cachée, invisible à tous les tests locaux ? Leur stérilité est-elle un fait rigide, ou un fait vrai par hasard ? Pourrait-elle même être indémontrable ? Les outils de la physique, où l'on retrouve le polynôme de Jones et les sommes de Farey, peuvent-ils aider ? Et une collaboration entre une personne et des IA peut-elle produire des résultats qui tiennent face à une relecture humaine ? Ce ne sont pas des résultats ; ces questions sont posées et expliquées sur [**une page à part**](QUESTIONS.fr.md).
 
 ## 8. Pour aller plus loin
 
