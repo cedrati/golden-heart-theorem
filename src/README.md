@@ -98,7 +98,11 @@ For $p=1$ the step is $-1$, a whole number, and $\Lambda$ is just the matrix $T^
 
 **The question, in one line.** For the class $(1,9,11,2,2)$, prove that $d_2(c)\ne0$ for every admissible $c$, for example that $|d_2(c)|\ge1680$. It is a question about sums of Dedekind type, and the details are in [§9 and §10 of the theorem](THEOREM.md#10-synthesis-and-what-we-deduce-from-it) and in the [agents' notes](research/11-parallel-agents/README.md). Any idea is welcome in an issue.
 
-## 7. Read more
+## 7. Questions about the question
+
+Behind the twins there are questions of another kind. Is there a hidden global reason, invisible to every local test? Is their sterility a rigid fact or a fact true by chance? Could it even be unprovable? And can a collaboration between a person and AI systems produce results that hold up under human review? These questions are not results; they are asked and explained on [**a page of their own**](QUESTIONS.md).
+
+## 8. Read more
 
 - [**THEOREM.md**](THEOREM.md): the statement, the proof, the golden case, the criterion, the open questions, and a [synthesis](THEOREM.md#10-synthesis-and-what-we-deduce-from-it).
 - [**lean/**](lean/README.md): the Lean files, what they say and what they do not say. Start with [`Statements.lean`](lean/Statements.lean), which restates the definitions and the main statements for review.

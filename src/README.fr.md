@@ -98,7 +98,11 @@ Pour $p=1$, le pas vaut $-1$, un nombre entier, et $\Lambda$ est simplement la m
 
 **La question, en une ligne.** Pour la classe $(1,9,11,2,2)$, montrer que $d_2(c)\ne0$ pour tout $c$ admissible, par exemple que $|d_2(c)|\ge1680$. C'est une question sur des sommes de type Dedekind ; les détails sont aux [§9 et §10 du théorème](THEOREM.fr.md#10-synthèse-et-ce-quon-en-déduit) et dans les [notes des agents](research/11-parallel-agents/README.md). Toute idée est bienvenue dans une issue.
 
-## 7. Pour aller plus loin
+## 7. Les questions sur la question
+
+Derrière les jumelles, il y a des questions d'un autre genre. Existe-t-il une raison globale cachée, invisible à tous les tests locaux ? Leur stérilité est-elle un fait rigide, ou un fait vrai par hasard ? Pourrait-elle même être indémontrable ? Et une collaboration entre une personne et des IA peut-elle produire des résultats qui tiennent face à une relecture humaine ? Ce ne sont pas des résultats ; ces questions sont posées et expliquées sur [**une page à part**](QUESTIONS.fr.md).
+
+## 8. Pour aller plus loin
 
 - [**THEOREM.fr.md**](THEOREM.fr.md) : l'énoncé, la preuve, le cas doré, le critère, les questions ouvertes, et une [synthèse](THEOREM.fr.md#10-synthèse-et-ce-quon-en-déduit).
 - [**lean/**](lean/README.md) : les fichiers Lean, ce qu'ils disent et ce qu'ils ne disent pas (en anglais). Commencer par [`Statements.lean`](lean/Statements.lean), qui réécrit les définitions et les énoncés principaux pour la relecture.

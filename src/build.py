@@ -4,7 +4,8 @@ even where LaTeX is not supported.   python3 build.py   (needs node and mathjax-
 import hashlib, json, os, re, subprocess, sys
 HERE = os.path.dirname(os.path.abspath(__file__)); ROOT = os.path.dirname(HERE)
 PAGES = {"README.md": "README.md", "README.fr.md": "README.fr.md", "THEOREM.md": "THEOREM.md", "THEOREM.fr.md": "THEOREM.fr.md",
-         "PRIOR-WORK.md": "PRIOR-WORK.md", "lean-README.md": "lean/README.md", "research-README.md": "research/README.md"}
+         "PRIOR-WORK.md": "PRIOR-WORK.md", "lean-README.md": "lean/README.md", "research-README.md": "research/README.md",
+         "QUESTIONS.md": "QUESTIONS.md", "QUESTIONS.fr.md": "QUESTIONS.fr.md"}
 NB = "\u00a0"
 SYM = {"Lambda": "Λ", "Sigma": "Σ", "rho": "<i>ρ</i>", "delta": "<i>δ</i>", "gamma": "<i>γ</i>", "lambda": "<i>λ</i>", "varphi": "<i>φ</i>", "alpha": "<i>α</i>", "beta": "<i>β</i>",
        "kappa": "<i>κ</i>", "equiv": " ≡ ", "to": " → ", "mapsto": " ↦ ", "le": " ≤ ", "ge": " ≥ ", "ne": " ≠ ", "pm": "±", "infty": "∞", "ast": "∗", "cdot": "·", "ldots": "…",

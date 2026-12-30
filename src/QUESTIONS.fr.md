@@ -1,0 +1,47 @@
+<p align="center"><b><a href="README.fr.md">Accueil</a></b> · <b><a href="THEOREM.fr.md">Le théorème</a></b> · <b><a href="QUESTIONS.md">English</a></b></p>
+
+# Les questions derrière les jumelles
+
+Tout ce qui est sur cette page est une **question** ou une **interprétation**, pas un résultat. Les résultats, chacun avec son statut, sont dans le [README](README.fr.md#6-la-question-ouverte--les-jumelles) et aux [§9 et §10 du théorème](THEOREM.fr.md#10-synthèse-et-ce-quon-en-déduit).
+
+## 1. La question mathématique
+
+Parmi les 1 309 classes de coïncidences avec $a-b$ de 1 à 34, deux ne sont pas tranchées : les jumelles $(1,9,11,2,2)$ et $(1,2,2,11,9)$. Une coïncidence exige qu'un entier $d_2(c)$ s'annule.
+
+> **Question 1.** Pour la classe $(1,9,11,2,2)$, a-t-on $d_2(c)\ne0$ pour tout $c$ admissible ? Par exemple, a-t-on toujours $|d_2(c)|\ge1680$ ?
+
+Ce qu'on sait : aucun zéro jusqu'à $10^{11}$ (**calculé**) ; un zéro n'est possible que si $n\equiv\pm2 \pmod 7$ (**Lean**) ; la question se ramène à une seule orbite et une seule équation (**preuve écrite**).
+
+## 2. Pourquoi les outils habituels ne suffisent pas
+
+Les jumelles passent tous les tests locaux : modulo 2, modulo 7, les groupes de classes. Ces tests donnent la même réponse pour les jumelles que pour certaines classes fertiles (**preuve écrite**). La structure modulaire de $d_2$ est elle aussi la même que dans des classes fertiles, qui ont bien des zéros (**calculé**).
+
+> **Question 2.** Qu'est-ce qui sépare les jumelles de la classe fertile $(1,1,1,2,1,2,1,2,6)$, qui a le même $m=28$, le même ordre et le même genre, et qui a pourtant des zéros ?
+
+La seule différence trouvée jusqu'ici est une forme quadratique propre à chaque classe. Un agent compare ces formes en ce moment.
+
+## 3. Trois questions sur la question
+
+**Une obstruction globale cachée ?** En géométrie arithmétique, une équation peut avoir des solutions modulo tout nombre et n'en avoir aucune : le principe local-global échoue. La raison est parfois un invariant caché qui ne voit que l'objet entier, comme l'obstruction de Brauer–Manin (Manin, 1970). Les jumelles ressemblent à cela : rien de local ne les exclut.
+
+> **Question 3.** Existe-t-il un invariant global, calculable pour chaque classe, nul pour les classes fertiles et non nul pour les jumelles ? Un tel invariant serait un objet nouveau, pas seulement une preuve.
+
+**Vrai par structure, ou vrai par hasard ?** Certains énoncés sont vrais sans raison profonde, comme une suite de chiffres qui n'apparaît pas dans le premier milliard de décimales de π. On ne peut les prouver qu'en vérifiant, ce qui est impossible ici, car la recherche est infinie. Nos données penchent vers la structure : dans toutes les classes fertiles testées, chaque zéro de $d_2$ trouvé était une vraie coïncidence, avec une symétrie de plus, jamais un accident (**calculé**). Mais une heuristique qui traite $d_2$ comme aléatoire ne peut pas non plus exclure un zéro tardif (**calculé**, agent HE).
+
+> **Question 4.** La stérilité des jumelles est-elle un fait rigide, avec une raison, ou un fait vrai par hasard ?
+
+**Pourrait-elle être indémontrable ?** En général, aucun algorithme ne décide si une équation en nombres entiers a une solution (Matiyasevich, 1970). Pour notre question, il y a un point subtil. Si une coïncidence existait, on pourrait la trouver et la vérifier. Donc si la question était indémontrable, il n'y aurait pas de coïncidence : les jumelles seraient stériles, sans preuve. C'est logiquement possible, mais très rare pour un énoncé aussi concret, et nous ne nous y attendons pas.
+
+> **Question 5.** La question 1 est-elle décidable en pratique, par un argument fini ?
+
+## 4. Une question sur la méthode
+
+Ce travail a été fait par une personne et des IA. Chaque résultat est marqué comme vérifié par Lean, prouvé par écrit, calculé ou conjecturé, et les résultats négatifs sont gardés.
+
+> **Question 6.** Ce genre de collaboration peut-il produire des résultats qui tiennent face à une relecture humaine ? **Aucun humain n'a encore relu ce travail.** Les remarques sont bienvenues dans une issue.
+
+## Pour aller plus loin
+
+- [Les jumelles dans le README](README.fr.md#6-la-question-ouverte--les-jumelles) : une explication courte, avec des figures.
+- [La synthèse](THEOREM.fr.md#10-synthèse-et-ce-quon-en-déduit) : les résultats et ce qu'on en déduit.
+- [Les notes des agents](research/11-parallel-agents/README.md) : toutes les pistes, y compris celles qui ont échoué.

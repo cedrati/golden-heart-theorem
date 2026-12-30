@@ -1,0 +1,47 @@
+<p align="center"><b><a href="README.md">Home</a></b> · <b><a href="THEOREM.md">The theorem</a></b> · <b><a href="QUESTIONS.fr.md">Français</a></b></p>
+
+# The questions behind the twins
+
+Everything on this page is a **question** or an **interpretation**, not a result. The results, each with its status, are in the [README](README.md#6-the-open-question-the-twins) and in [§9 and §10 of the theorem](THEOREM.md#10-synthesis-and-what-we-deduce-from-it).
+
+## 1. The mathematical question
+
+Among the 1,309 classes of coincidences with <i>a</i> − <i>b</i> from 1 to 34, two are undecided: the twins (1,9,11,2,2) and (1,2,2,11,9). A coincidence needs an integer <i>d</i><sub>2</sub>(<i>c</i>) to vanish.
+
+> **Question 1.** For the class (1,9,11,2,2), is <i>d</i><sub>2</sub>(<i>c</i>) ≠ 0 for every admissible <i>c</i>? For example, is |<i>d</i><sub>2</sub>(<i>c</i>)| ≥ 1680 always?
+
+What is known: no zero up to 10<sup>11</sup> (**computed**); a zero is only possible when <i>n</i> ≡ ±2 (mod 7) (**Lean**); the question reduces to one orbit and one equation (**written proof**).
+
+## 2. Why the usual tools are not enough
+
+The twins pass every local test: modulo 2, modulo 7, the class groups. These tests give the same answer for the twins as for some fertile classes (**written proof**). The modular structure of <i>d</i><sub>2</sub> is also the same as in fertile classes, which do have zeros (**computed**).
+
+> **Question 2.** What separates the twins from the fertile class (1,1,1,2,1,2,1,2,6), which has the same <i>m</i> = 28, the same order and the same genus, and yet has zeros?
+
+The only difference found so far is a quadratic form attached to each class. An agent is comparing these forms now.
+
+## 3. Three questions about the question
+
+**A hidden global obstruction?** In arithmetic geometry, an equation can have solutions modulo every number and still have no solution at all: the local-global principle fails. Sometimes the reason is a hidden invariant that only sees the whole object, such as the Brauer–Manin obstruction (Manin, 1970). The twins look like this: nothing local excludes them.
+
+> **Question 3.** Is there a global invariant, computable for every class, that is zero for fertile classes and non-zero for the twins? Such an invariant would be a new object, not only a proof.
+
+**True by structure, or true by chance?** Some statements are true for no deep reason, like a string of digits that happens never to appear in the first billion digits of π. They cannot be proved except by checking, which is impossible here because the search is infinite. Our data lean towards structure: in every fertile class tested, every zero of <i>d</i><sub>2</sub> found was a real coincidence, with an extra symmetry, never an accident (**computed**). But a heuristic that treats <i>d</i><sub>2</sub> as random cannot exclude a late zero either (**computed**, agent HE).
+
+> **Question 4.** Is the sterility of the twins a rigid fact, with a reason, or a fact that is true by chance?
+
+**Could it be unprovable?** In general, there is no algorithm that decides whether an equation in integers has a solution (Matiyasevich, 1970). For our question there is a subtle point. If a coincidence existed, one could find it and check it. So if the question were unprovable, there would be no coincidence: the twins would be sterile, without a proof. This is logically possible, but very rare for such a concrete statement, and we do not expect it.
+
+> **Question 5.** Is Question 1 decidable in practice, by a finite argument?
+
+## 4. A question about the method
+
+This work was done by a person and AI systems, with each result marked as checked by Lean, proved in writing, computed, or conjectured, and with the negative results kept.
+
+> **Question 6.** Can this kind of collaboration produce results that hold up under human review? **No human has reviewed this work yet.** Comments are welcome in an issue.
+
+## Where to go next
+
+- [The twins in the README](README.md#6-the-open-question-the-twins): a short explanation, with figures.
+- [The synthesis](THEOREM.md#10-synthesis-and-what-we-deduce-from-it): the results and what we deduce from them.
+- [The agents' notes](research/11-parallel-agents/README.md): every lead, including the ones that failed.
