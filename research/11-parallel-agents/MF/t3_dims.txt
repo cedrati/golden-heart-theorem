@@ -1,0 +1,29 @@
+PARI stack size set to 2000000000 bytes, maximum size set to 2000003072
+N=  1 : dim M4=1, S4=0, S4new=0, E4=1 (=nb de pointes)
+N=  2 : dim M4=2, S4=0, S4new=0, E4=2 (=nb de pointes)
+N=  4 : dim M4=3, S4=0, S4new=0, E4=3 (=nb de pointes)
+N=  7 : dim M4=3, S4=1, S4new=1, E4=2 (=nb de pointes)
+     newform 0 : corps y, a_1..a_7 = [1, -1, -2, -7, 16, 2, -7]
+N= 14 : dim M4=8, S4=4, S4new=2, E4=4 (=nb de pointes)
+     newform 0 : corps y, a_1..a_7 = [1, 2, -2, 4, -12, -4, 7]
+     newform 1 : corps y, a_1..a_7 = [1, -2, 8, 4, -14, -16, -7]
+N= 28 : dim M4=15, S4=9, S4new=2, E4=6 (=nb de pointes)
+     newform 0 : corps y, a_1..a_7 = [1, 0, 4, 0, 6, 0, 7]
+     newform 1 : corps y, a_1..a_7 = [1, 0, -10, 0, -8, 0, -7]
+N= 49 : dim M4=18, S4=10, S4new=8, E4=8 (=nb de pointes)
+     newform 0 : corps y, a_1..a_7 = [1, -1, 2, -7, -16, -2, 0]
+     newform 1 : corps y, a_1..a_7 = [1, -5, 0, 17, 0, 0, 0]
+     newform 2 : corps y, a_1..a_7 = [1, 2, 7, -4, 7, 14, 0]
+     newform 3 : corps y, a_1..a_7 = [1, 2, -7, -4, -7, -14, 0]
+N= 98 : dim M4=50, S4=34, S4new=10, E4=16 (=nb de pointes)
+     newform 0 : corps y, a_1..a_7 = [1, 2, 5, 4, 9, 10, 0]
+     newform 1 : corps y, a_1..a_7 = [1, 2, 2, 4, 12, 4, 0]
+     newform 2 : corps y, a_1..a_7 = [1, 2, -5, 4, -9, -10, 0]
+     newform 3 : corps y, a_1..a_7 = [1, -2, 1, 4, -7, -2, 0]
+     newform 4 : corps y, a_1..a_7 = [1, -2, -1, 4, 7, 2, 0]
+     newform 5 : corps y, a_1..a_7 = [1, -2, -8, 4, 14, 16, 0]
+N=196 : dim M4=96, S4=72, S4new=10, E4=24 (=nb de pointes)
+     newform 0 : corps y, a_1..a_7 = [1, 0, 10, 0, 8, 0, 0]
+     newform 1 : corps y, a_1..a_7 = [1, 0, 4, 0, 20, 0, 0]
+     newform 2 : corps y, a_1..a_7 = [1, 0, -4, 0, -6, 0, 0]
+     newform 3 : corps y, a_1..a_7 = [1, 0, -4, 0, -20, 0, 0]

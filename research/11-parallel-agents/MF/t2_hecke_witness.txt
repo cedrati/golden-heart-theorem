@@ -1,0 +1,63 @@
+mot (1, 1, 1, 2, 1, 2, 1, 2, 6) E = (-713, -112, -452, -71) m = 28
+indice [SL2(Z):Gamma'] = 336 (4.9s)
+generateurs de Schreier non triviaux : 113
+nombre de pointes : 24  somme des largeurs : 336
+
+pointe s = g.oo | largeur w | admissible | bord de P|Gamma' (=w) | bord de P^R (=lambda^2 w') | bord de C~ = m(bR - w)
+oo         | 196 | False | 196 | 1/196 | -38415/7
+0          |  49 | False | 49 | 16/49 | -9540/7
+2          |  49 | False | 49 | 1/49 | -9600/7
+3          |   4 | False | 4 | 1/4 | -105
+10         |   1 | True  | 1 | 1 | 0
+53/6       |   4 | False | 4 | 1/4 | -105
+391/44     |   4 | False | 4 | 1/4 | -105
+1342/151   |   1 | True  | 1 | 1 | 0
+7492/843   |   1 | False | 1 | 16 | 420
+1025284/115365 |   1 | False | 1 | 16 | 420
+1622742/182591 |   1 | False | 1 | 2401 | 67200
+1364548/153539 |   1 | False | 1 | 16 | 420
+8954378/1007547 |   1 | True  | 1 | 1 | 0
+3794915/427004 |   4 | False | 4 | 1/4 | -105
+24134038/2715563 |   1 | True  | 1 | 1 | 0
+100331067/11289256 |   4 | False | 4 | 1/4 | -105
+1328437909/149475891 |   4 | False | 4 | 2401/4 | 16695
+9700389631/1091488261 |   4 | False | 4 | 1/4 | -105
+6943182746/781247223 |   1 | True  | 1 | 1 | 0
+1428768976/160765147 |   1 | False | 1 | 16 | 420
+31723868/3569571 |   1 | False | 1 | 16 | 420
+169632/19087 |   1 | False | 1 | 16 | 420
+2124/239   |   1 | False | 1 | 38416 | 1075620
+222/25     |   1 | True  | 1 | 1 | 0
+
+classes de pointes admissibles de Gamma' (N<120) : indice -> nb de points, min |d2| (point)
+  pointe 4 (10) : 39 points, min |d2| = 7920 en c = 18/41
+  pointe 7 (1342/151) : 35 points, min |d2| = 480 en c = -6/47
+  pointe 12 (8954378/1007547) : 39 points, min |d2| = 7920 en c = 38/85
+  pointe 14 (24134038/2715563) : 35 points, min |d2| = 0 en c = -46/99
+  pointe 18 (6943182746/781247223) : 44 points, min |d2| = 0 en c = -2/11
+  pointe 23 (222/25) : 36 points, min |d2| = 58320 en c = -10/83
+
+classes non nulles ?
+  C~ sur Gamma'                cobord ? non
+  P|Gamma'                     cobord ? non
+  P^R                          cobord ? non
+  P^R - P                      cobord ? non
+
+niveau 1 : generateurs S, T
+  p=2 : T_p [P] = 9 [P]   (1+p^3 = 9, p(1+p^3)=18)
+  p=3 : T_p [P] = 28 [P]   (1+p^3 = 28, p(1+p^3)=84)
+  p=5 : T_p [P] = 126 [P]   (1+p^3 = 126, p(1+p^3)=630)
+  p=7 : T_p [P] = 344 [P]   (1+p^3 = 344, p(1+p^3)=2408)
+  p=11 : T_p [P] = 1332 [P]   (1+p^3 = 1332, p(1+p^3)=14652)
+  p=13 : T_p [P] = 2198 [P]   (1+p^3 = 2198, p(1+p^3)=28574)
+
+Hecke sur Gamma' (p premier a 196)
+  T_3 sur C~                   rang 4, solution lambda = 28
+  T_3 sur P|Gamma'             rang 4, solution lambda = 28
+  T_3 sur P^R                  rang 4, solution lambda = 28
+  T_5 sur C~                   rang 4, solution lambda = 126
+  T_5 sur P|Gamma'             rang 4, solution lambda = 126
+  T_5 sur P^R                  rang 4, solution lambda = 126
+  T_11 sur C~                  rang 4, solution lambda = 1332
+  T_11 sur P|Gamma'            rang 4, solution lambda = 1332
+  T_11 sur P^R                 rang 4, solution lambda = 1332

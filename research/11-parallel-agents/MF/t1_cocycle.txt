@@ -1,0 +1,8 @@
+(a) cocycle P et phi=P(e1): echecs 0 / 1000
+E = (-575, -232, -518, -209) m = 28 q = (Fraction(213834, 7), Fraction(25907, 1), Fraction(38483, 7))
+admissibles N<400 : 5203
+(b) d2 forme P vs d2_closed W : 0 echecs / 400
+    min |d2| sur ces points : 1680  entiers : True
+(c) Gamma' = V^-1 Gamma^0(196) V : elements hors Gamma' : 0
+    d2(gamma f) - d2(f) = C~_gamma(f) : echecs 0 / 300
+    Gamma^0(14) hors Gamma^0(196) : admissibilite preservee 84 / 190

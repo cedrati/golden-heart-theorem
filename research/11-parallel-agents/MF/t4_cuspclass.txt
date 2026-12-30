@@ -1,0 +1,6 @@
+classe 12 :  26 points, t=zY mod 7 : [2], d2/240 mod 7 : [0], min|d2| = 1680, E envoie vers [15]
+classe 13 :  25 points, t=zY mod 7 : [3], d2/240 mod 7 : [1], min|d2| = 4800, E envoie vers [16]
+classe 15 :  21 points, t=zY mod 7 : [5], d2/240 mod 7 : [0], min|d2| = 1680, E envoie vers [12]
+classe 16 :  24 points, t=zY mod 7 : [4], d2/240 mod 7 : [6], min|d2| = 4800, E envoie vers [13]
+classe 18 :  22 points, t=zY mod 7 : [1], d2/240 mod 7 : [1], min|d2| = 40080, E envoie vers [23]
+classe 23 :  25 points, t=zY mod 7 : [6], d2/240 mod 7 : [6], min|d2| = 13680, E envoie vers [18]
