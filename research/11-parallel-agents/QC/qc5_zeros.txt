@@ -1,0 +1,42 @@
+277826 points de X (Y < 200, |z| <= 45 Y), 25 s
+
+jum (1, 9, 11, 2, 2) : 0 zeros ; min |d2| non nul = 1680 en -107/15
+
+mir (1, 2, 2, 11, 9) : 0 zeros ; min |d2| non nul = 1680 en 31/3
+
+cous (2, 2, 5, 5, 5) : 2 zeros ; min |d2| non nul = 2448 en 53/9
+   x0 = 27/5  t=2  cf=[5, 2, 2]  Y^2H = -100853670 = -Q ; v2,v3,v5,v7 de Y^2H : [1, 1, 1, 0] ; Y^2H/1680 = -3361789/56
+   x0 = 29/5  t=5  cf=[5, 1, 4]  Y^2H = -124935530 = -Q ; v2,v3,v5,v7 de Y^2H : [1, 0, 1, 0] ; Y^2H/1680 = -12493553/168
+
+tem (1, 1, 1, 2, 1, 2, 1, 2, 6) : 4 zeros ; min |d2| non nul = 480 en -29/3
+   x0 = -107/11  t=6  cf=[-10, 3, 1, 2]  Y^2H = 2851771610 = -Q ; v2,v3,v5,v7 de Y^2H : [1, 0, 1, 0] ; Y^2H/1680 = 285177161/168
+   x0 = -125/13  t=6  cf=[-10, 2, 1, 1, 2]  Y^2H = 3847267930 = -Q ; v2,v3,v5,v7 de Y^2H : [1, 0, 1, 0] ; Y^2H/1680 = 384726793/168
+   x0 = -965/99  t=1  cf=[-10, 3, 1, 24]  Y^2H = 232435427670 = -Q ; v2,v3,v5,v7 de Y^2H : [1, 2, 1, 0] ; Y^2H/1680 = 7747847589/56
+   x0 = -1181/123  t=1  cf=[-10, 2, 1, 1, 24]  Y^2H = 342935519190 = -Q ; v2,v3,v5,v7 de Y^2H : [1, 1, 1, 0] ; Y^2H/1680 = 11431183973/56
+
+c1483 (1, 4, 8, 3, 5) : 2 zeros ; min |d2| non nul = 480 en -85/37
+   x0 = -11/5  t=1  cf=[-3, 1, 4]  Y^2H = 7072070 = -Q ; v2,v3,v5,v7 de Y^2H : [1, 0, 1, 0] ; Y^2H/1680 = 707207/168
+   x0 = -269/117  t=6  cf=[-3, 1, 2, 2, 1, 11]  Y^2H = 4384925610 = -Q ; v2,v3,v5,v7 de Y^2H : [1, 1, 1, 0] ; Y^2H/1680 = 146164187/56
+
+c1538 (1, 5, 3, 8, 4) : 5 zeros ; min |d2| non nul = 480 en 25/3
+   x0 = 39/5  t=6  cf=[7, 1, 4]  Y^2H = -303852750 = -Q ; v2,v3,v5,v7 de Y^2H : [1, 1, 3, 0] ; Y^2H/1680 = -10128425/56
+   x0 = 269/33  t=1  cf=[8, 6, 1, 1, 2]  Y^2H = -15105433170 = -Q ; v2,v3,v5,v7 de Y^2H : [1, 1, 1, 0] ; Y^2H/1680 = -503514439/56
+   x0 = 1361/173  t=1  cf=[7, 1, 6, 1, 1, 11]  Y^2H = -373206786290 = -Q ; v2,v3,v5,v7 de Y^2H : [1, 0, 1, 0] ; Y^2H/1680 = -37320678629/168
+   x0 = 1489/179  t=6  cf=[8, 3, 7, 8]  Y^2H = -472283010190 = -Q ; v2,v3,v5,v7 de Y^2H : [1, 0, 1, 0] ; Y^2H/1680 = -47228301019/168
+   x0 = 1587/193  t=6  cf=[8, 4, 2, 21]  Y^2H = -530343903150 = -Q ; v2,v3,v5,v7 de Y^2H : [1, 2, 2, 0] ; Y^2H/1680 = -17678130105/56
+
+(b) localite de Y^2 H mod M (collisions : meme (z,Y) mod L, valeurs differentes mod M)
+   M=   16 L=   16 : 277762 comparaisons, 0 desaccords -> LOCAL (dans les bornes)
+   M=   32 L=   32 : 277570 comparaisons, 0 desaccords -> LOCAL (dans les bornes)
+   M=   32 L=   64 : 276802 comparaisons, 0 desaccords -> LOCAL (dans les bornes)
+   M=    3 L=    3 : 277818 comparaisons, 0 desaccords -> LOCAL (dans les bornes)
+   M=    9 L=    9 : 277754 comparaisons, 184639 desaccords -> non local
+   M=    5 L=    5 : 277802 comparaisons, 0 desaccords -> LOCAL (dans les bornes)
+   M=   25 L=   25 : 277226 comparaisons, 221468 desaccords -> non local
+   M=    7 L=    7 : 277790 comparaisons, 0 desaccords -> LOCAL (dans les bornes)
+   M=   49 L=   49 : 276062 comparaisons, 231134 desaccords -> non local
+   M=   49 L=  343 : 253298 comparaisons, 214907 desaccords -> non local
+   M= 1680 L= 1680 : 227400 comparaisons, 0 desaccords -> LOCAL (dans les bornes)
+   M= 3360 L= 3360 : 182278 comparaisons, 0 desaccords -> LOCAL (dans les bornes)
+   M= 5040 L= 5040 : 142248 comparaisons, 94828 desaccords -> non local
+   M=11760 L=11760 : 33336 comparaisons, 28432 desaccords -> non local

@@ -1,0 +1,18 @@
+t=1 representant x_t = 1/1 ; L cap Z^3 : Q_base=(0, 50570, 0) + n*(1, -2, 1)
+t=2 representant x_t = 9/1 ; L cap Z^3 : Q_base=(460445, -2069920, 45) + n*(1, -18, 81)
+t=3 representant x_t = 3/1 ; L cap Z^3 : Q_base=(151200, -220870, 0) + n*(1, -6, 9)
+t=4 representant x_t = 11/1 ; L cap Z^3 : Q_base=(563009, -3094908, 89) + n*(1, -22, 121)
+t=5 representant x_t = 5/1 ; L cap Z^3 : Q_base=(254957, -633960, 5) + n*(1, -10, 25)
+t=6 representant x_t = 13/1 ; L cap Z^3 : Q_base=(663988, -4305678, 52) + n*(1, -26, 169)
+
+M= 3  |S_t| = [3, 3, 3, 3, 3, 3] ; orbites t ou un sol reste possible : jum:[1, 2, 3, 4, 5, 6]  mir:[1, 2, 3, 4, 5, 6]  cous:[1, 2, 3, 4, 5, 6]  tem:[1, 2, 3, 4, 5, 6]  c1483:[1, 2, 3, 4, 5, 6]  c1538:[1, 2, 3, 4, 5, 6]
+M= 4  |S_t| = [4, 4, 4, 4, 4, 4] ; orbites t ou un sol reste possible : jum:[1, 2, 3, 4, 5, 6]  mir:[1, 2, 3, 4, 5, 6]  cous:[1, 2, 3, 4, 5, 6]  tem:[1, 2, 3, 4, 5, 6]  c1483:[1, 2, 3, 4, 5, 6]  c1538:[1, 2, 3, 4, 5, 6]
+M= 5  |S_t| = [3, 3, 3, 3, 3, 3] ; orbites t ou un sol reste possible : jum:[1, 2, 3, 4, 5, 6]  mir:[1, 2, 3, 4, 5, 6]  cous:[1, 2, 3, 4, 5, 6]  tem:[1, 2, 3, 4, 5, 6]  c1483:[1, 2, 3, 4, 5, 6]  c1538:[1, 2, 3, 4, 5, 6]
+M= 7  |S_t| = [7, 7, 7, 7, 7, 7] ; orbites t ou un sol reste possible : jum:[2, 5]  mir:[2, 5]  cous:[2, 5]  tem:[1, 6]  c1483:[1, 6]  c1538:[1, 6]
+M= 8  |S_t| = [6, 6, 6, 6, 6, 6] ; orbites t ou un sol reste possible : jum:[1, 2, 3, 4, 5, 6]  mir:[1, 2, 3, 4, 5, 6]  cous:[1, 2, 3, 4, 5, 6]  tem:[1, 2, 3, 4, 5, 6]  c1483:[1, 2, 3, 4, 5, 6]  c1538:[1, 2, 3, 4, 5, 6]
+M= 9  |S_t| = [3, 3, 3, 3, 3, 3] ; orbites t ou un sol reste possible : jum:[1, 2, 3, 4, 5, 6]  mir:[1, 2, 3, 4, 5, 6]  cous:[1, 2, 3, 4, 5, 6]  tem:[1, 2, 3, 4, 5, 6]  c1483:[1, 2, 3, 4, 5, 6]  c1538:[1, 2, 3, 4, 5, 6]
+M=16  |S_t| = [7, 7, 7, 7, 7, 7] ; orbites t ou un sol reste possible : jum:[1, 2, 3, 4, 5, 6]  mir:[1, 2, 3, 4, 5, 6]  cous:[1, 2, 3, 4, 5, 6]  tem:[1, 2, 3, 4, 5, 6]  c1483:[1, 2, 3, 4, 5, 6]  c1538:[1, 2, 3, 4, 5, 6]
+M=25  |S_t| = [3, 3, 3, 3, 3, 3] ; orbites t ou un sol reste possible : jum:[1, 2, 3, 4, 5, 6]  mir:[1, 2, 3, 4, 5, 6]  cous:[1, 2, 3, 4, 5, 6]  tem:[1, 2, 3, 4, 5, 6]  c1483:[1, 2, 3, 4, 5, 6]  c1538:[1, 2, 3, 4, 5, 6]
+M=27  |S_t| = [3, 3, 3, 3, 3, 3] ; orbites t ou un sol reste possible : jum:[1, 2, 3, 4, 5, 6]  mir:[1, 2, 3, 4, 5, 6]  cous:[1, 2, 3, 4, 5, 6]  tem:[1, 2, 3, 4, 5, 6]  c1483:[1, 2, 3, 4, 5, 6]  c1538:[1, 2, 3, 4, 5, 6]
+M=32  |S_t| = [10, 10, 10, 10, 10, 10] ; orbites t ou un sol reste possible : jum:[1, 2, 3, 4, 5, 6]  mir:[1, 2, 3, 4, 5, 6]  cous:[1, 2, 3, 4, 5, 6]  tem:[1, 2, 3, 4, 5, 6]  c1483:[1, 2, 3, 4, 5, 6]  c1538:[1, 2, 3, 4, 5, 6]
+M=49  |S_t| = [13, 13, 13, 13, 13, 13] ; orbites t ou un sol reste possible : jum:[2, 5]  mir:[2, 5]  cous:[2, 5]  tem:[1, 6]  c1483:[1, 6]  c1538:[1, 6]

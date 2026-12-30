@@ -1,0 +1,24 @@
+30606 points (Y < 260, |z| <= 3Y)
+(a) M = 2^6 : 29582 comparaisons, 0 desaccords
+(a) M = 2^7 : 26602 comparaisons, 13234 desaccords
+(a) M = 2^8 : 18426 comparaisons, 13768 desaccords
+(a) M = 2^9 : 10232 comparaisons, 8878 desaccords
+(a) M = 2^10 : 2416 comparaisons, 2252 desaccords
+(b) jum    orbite t=+-2 : 0 atteint mod 2^k pour k <= 15 ; v2(d2) max = 15 ; plus petit |d2| : 197947680
+(b) jum    orbite t=+-1 : 0 atteint mod 2^k pour k <= 17 ; v2(d2) max = 17 ; plus petit |d2| : 15844320
+(b) jum    orbite t=+-3 : 0 atteint mod 2^k pour k <= 15 ; v2(d2) max = 15 ; plus petit |d2| : 6438000
+(b) mir    orbite t=+-2 : 0 atteint mod 2^k pour k <= 23 ; v2(d2) max = 23 ; plus petit |d2| : 258384000
+(b) mir    orbite t=+-1 : 0 atteint mod 2^k pour k <= 18 ; v2(d2) max = 18 ; plus petit |d2| : 18596160
+(b) mir    orbite t=+-3 : 0 atteint mod 2^k pour k <= 19 ; v2(d2) max = 19 ; plus petit |d2| : 8746320
+(b) cous   orbite t=+-2 : 0 atteint mod 2^k pour k <= 19 ; v2(d2) max = 19 ; plus petit |d2| : 18103680
+(b) cous   orbite t=+-1 : 0 atteint mod 2^k pour k <= 18 ; v2(d2) max = 18 ; plus petit |d2| : 2559552
+(b) cous   orbite t=+-3 : 0 atteint mod 2^k pour k <= 16 ; v2(d2) max = 16 ; plus petit |d2| : 474672
+(b) tem    orbite t=+-2 : 0 atteint mod 2^k pour k <= 18 ; v2(d2) max = 18 ; plus petit |d2| : 259001760
+(b) tem    orbite t=+-1 : 0 atteint mod 2^k pour k <= 22 ; v2(d2) max = 22 ; plus petit |d2| : 18637920
+(b) tem    orbite t=+-3 : 0 atteint mod 2^k pour k <= 16 ; v2(d2) max = 16 ; plus petit |d2| : 8767440
+(b) c1483  orbite t=+-2 : 0 atteint mod 2^k pour k <= 18 ; v2(d2) max = 18 ; plus petit |d2| : 480
+(b) c1483  orbite t=+-1 : 0 atteint mod 2^k pour k <= 39 ; v2(d2) max = 17 ; plus petit |d2| : 10080
+(b) c1483  orbite t=+-3 : 0 atteint mod 2^k pour k <= 16 ; v2(d2) max = 16 ; plus petit |d2| : 2160
+(b) c1538  orbite t=+-2 : 0 atteint mod 2^k pour k <= 18 ; v2(d2) max = 18 ; plus petit |d2| : 106079760
+(b) c1538  orbite t=+-1 : 0 atteint mod 2^k pour k <= 16 ; v2(d2) max = 16 ; plus petit |d2| : 9120720
+(b) c1538  orbite t=+-3 : 0 atteint mod 2^k pour k <= 18 ; v2(d2) max = 18 ; plus petit |d2| : 3383040

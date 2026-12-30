@@ -1,0 +1,21 @@
+(a) 19 pointes : L_x0 non vide sur Q, denominateurs de B0 : [1, 5, 11, 13, 17, 31, 33, 41, 59, 79, 89, 107, 113, 131, 169, 173, 251, 289, 375, 961, 1681, 1815, 3267, 4805, 6241, 8405, 11449, 12769, 17161, 17405, 23763, 29929, 63001]
+(b) H(x0) + B(x0) = 0 : echecs 0 / 19
+(c) cous   zero 27/5 : Delta(f0) = 0, mu = Delta(f0,g) = 0, Delta(g) = 1543864/243 -> Delta = lambda l^2 : True
+(c) cous   zero 29/5 : Delta(f0) = 0, mu = Delta(f0,g) = 0, Delta(g) = 4631592/841 -> Delta = lambda l^2 : True
+(c) tem    zero -107/11 : Delta(f0) = 0, mu = Delta(f0,g) = 0, Delta(g) = -25605720/11449 -> Delta = lambda l^2 : True
+(c) tem    zero -125/13 : Delta(f0) = 0, mu = Delta(f0,g) = 0, Delta(g) = -5121144/3125 -> Delta = lambda l^2 : True
+(c) tem    zero -965/99 : Delta(f0) = 0, mu = Delta(f0,g) = 0, Delta(g) = -5121144/186245 -> Delta = lambda l^2 : True
+(c) tem    zero -1181/123 : Delta(f0) = 0, mu = Delta(f0,g) = 0, Delta(g) = -25605720/1394761 -> Delta = lambda l^2 : True
+(c) c1483  zero -11/5 : Delta(f0) = 0, mu = Delta(f0,g) = 0, Delta(g) = -59640/121 -> Delta = lambda l^2 : True
+(c) c1483  zero -269/117 : Delta(f0) = 0, mu = Delta(f0,g) = 0, Delta(g) = -59640/72361 -> Delta = lambda l^2 : True
+(c) c1538  zero 39/5 : Delta(f0) = 0, mu = Delta(f0,g) = 0, Delta(g) = 4527040/507 -> Delta = lambda l^2 : True
+(c) c1538  zero 269/33 : Delta(f0) = 0, mu = Delta(f0,g) = 0, Delta(g) = 13581120/72361 -> Delta = lambda l^2 : True
+(c) c1538  zero 1361/173 : Delta(f0) = 0, mu = Delta(f0,g) = 0, Delta(g) = 13581120/1852321 -> Delta = lambda l^2 : True
+(c) c1538  zero 1489/179 : Delta(f0) = 0, mu = Delta(f0,g) = 0, Delta(g) = 13581120/2217121 -> Delta = lambda l^2 : True
+(c) c1538  zero 1587/193 : Delta(f0) = 0, mu = Delta(f0,g) = 0, Delta(g) = 4527040/839523 -> Delta = lambda l^2 : True
+(d) jum    : mu multiple de d2 en 0 / 19 pointes ; ex. -41/9: d2=-188358240 mu=42787920 ; 17/15: d2=-7278319200 mu=3401284560 ; 1/3: d2=-228291600 mu=-72152040 ; 5/3: d2=-338917920 mu=118195920
+(d) mir    : mu multiple de d2 en 0 / 19 pointes ; ex. -41/9: d2=6387400320 mu=-1411304160 ; 17/15: d2=4001170560 mu=-1864206720 ; 1/3: d2=207013200 mu=72474120 ; 5/3: d2=132876480 mu=-41634240
+(d) cous   : mu multiple de d2 en 0 / 19 pointes ; ex. -41/9: d2=2207487072 mu=-486561936 ; 17/15: d2=528083040 mu=-245662800 ; 1/3: d2=34053168 mu=12323736 ; 5/3: d2=14509728 mu=-4231056
+(d) tem    : mu multiple de d2 en 0 / 19 pointes ; ex. -41/9: d2=-333876960 mu=75320880 ; 17/15: d2=-7956614880 mu=3717841200 ; 1/3: d2=-254975760 mu=-81003240 ; 5/3: d2=-366149280 mu=127275120
+(d) c1483  : mu multiple de d2 en 0 / 19 pointes ; ex. -41/9: d2=49448640 mu=-10669920 ; 17/15: d2=-102960960 mu=48306240 ; 1/3: d2=-1843440 mu=-603480 ; 5/3: d2=-7176960 mu=2775360
+(d) c1538  : mu multiple de d2 en 0 / 19 pointes ; ex. -41/9: d2=4197709680 mu=-926692440 ; 17/15: d2=1939063920 mu=-903045000 ; 1/3: d2=107059200 mu=37884480 ; 5/3: d2=61103280 mu=-18786600

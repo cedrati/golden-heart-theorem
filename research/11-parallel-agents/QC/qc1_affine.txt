@@ -1,0 +1,21 @@
+jum (1, 9, 11, 2, 2) : admissible <=> V f in (14z,Y), z/Y in X : desaccords 0 / 6516
+mir (1, 2, 2, 11, 9) : admissible <=> V f in (14z,Y), z/Y in X : desaccords 0 / 6516
+cous (2, 2, 5, 5, 5) : admissible <=> V f in (14z,Y), z/Y in X : desaccords 0 / 6516
+tem (1, 1, 1, 2, 1, 2, 1, 2, 6) : admissible <=> V f in (14z,Y), z/Y in X : desaccords 0 / 6516
+c1483 (1, 4, 8, 3, 5) : admissible <=> V f in (14z,Y), z/Y in X : desaccords 0 / 6516
+c1538 (1, 5, 3, 8, 4) : admissible <=> V f in (14z,Y), z/Y in X : desaccords 0 / 6516
+(b) denominateurs des coefficients de r_g sur 15 elements : [1]
+    r_T14 = (Fraction(-1075620, 1), Fraction(-15058680, 1), Fraction(-70273840, 1))  ; r_L14 = (Fraction(-70273840, 1), Fraction(-15058680, 1), Fraction(-1075620, 1))
+    pgcd des coefficients des r_g : 140
+(c) jum : d2 = Y'^2[H + Q'] apres changement de V : echecs 0 / 128
+(d)   Q' pour T14, L14, -I et 5 elements aleatoires : disc=-641255410571900 def- contenu=10 | disc=-6695712150539900 def- contenu=10 | disc=-15098329276700 def- contenu=10 | disc=-346640171764639100 def+ contenu=10 | disc=-763763617163551100 def+ contenu=10 | disc=1633719200546199244900 indef contenu=10 | disc=604528754036877700 indef contenu=10 | disc=-13960220698407244700 def- contenu=10
+(c) mir : d2 = Y'^2[H + Q'] apres changement de V : echecs 0 / 120
+(d)   Q' pour T14, L14, -I et 5 elements aleatoires : disc=-512520875900 def- contenu=10 | disc=6859345069600900 indef contenu=10 | disc=-19606625942300 def+ contenu=10 | disc=-4946194587219967100 def+ contenu=10 | disc=-14315441781961471100 def+ contenu=10 | disc=167024790614940518500 indef contenu=10 | disc=20579940568424647300 indef contenu=10 | disc=-169564913720294300 def- contenu=10
+(c) cous : d2 = Y'^2[H + Q'] apres changement de V : echecs 0 / 104
+(d)   Q' pour T14, L14, -I et 5 elements aleatoires : disc=-9562152744380 def- contenu=2 | disc=1152223923994180 indef contenu=2 | disc=-2014923032540 def+ contenu=2 | disc=-3363197194387299260 def+ contenu=2 | disc=-9517112682907875260 def+ contenu=2 | disc=323861988032651127460 indef contenu=2 | disc=13137866557865061700 indef contenu=2 | disc=-869849810860470620 def- contenu=2
+(c) tem : d2 = Y'^2[H + Q'] apres changement de V : echecs 0 / 104
+(d)   Q' pour T14, L14, -I et 5 elements aleatoires : disc=-652933091450300 def- contenu=10 | disc=-7527671067155900 def- contenu=10 | disc=-19650242779100 def- contenu=10 | disc=-433115164720211900 def+ contenu=10 | disc=-1013672408877395900 def+ contenu=10 | disc=1612527095302272436900 indef contenu=10 | disc=957373231613848900 indef contenu=10 | disc=-13859087362730673500 def- contenu=10
+(c) c1483 : d2 = Y'^2[H + Q'] apres changement de V : echecs 0 / 104
+(d)   Q' pour T14, L14, -I et 5 elements aleatoires : disc=-114514682608700 def- contenu=10 | disc=-97774249226300 def- contenu=10 | disc=-2155243100 def- contenu=10 | disc=-1544107558502397500 def+ contenu=10 | disc=-4130571032092029500 def+ contenu=10 | disc=755560633352041099300 indef contenu=10 | disc=5132821422066184900 indef contenu=10 | disc=-4251228621941620700 def- contenu=10
+(c) c1538 : d2 = Y'^2[H + Q'] apres changement de V : echecs 0 / 128
+(d)   Q' pour T14, L14, -I et 5 elements aleatoires : disc=-2412772375100 def- contenu=10 | disc=3584690091842500 indef contenu=10 | disc=-8452808923100 def+ contenu=10 | disc=-4202545596271466300 def+ contenu=10 | disc=-12052548318002090300 def+ contenu=10 | disc=227566033162436500900 indef contenu=10 | disc=17045737490626869700 indef contenu=10 | disc=-388178399053675100 def- contenu=10

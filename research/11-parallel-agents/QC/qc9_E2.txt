@@ -1,0 +1,6 @@
+jum    g_E2 = (-40566511, -293827520, 5685568, 41181169) ; dans Gamma_0^0(14) : True ; trace 614658 ; Q_cl|g + r_g = Q_cl : True
+mir    g_E2 = (-8297071, 84207872, -878080, 8911729) ; dans Gamma_0^0(14) : True ; trace 614658 ; Q_cl|g + r_g = Q_cl : True
+cous   g_E2 = (-8297071, 48118784, -1536640, 8911729) ; dans Gamma_0^0(14) : True ; trace 614658 ; Q_cl|g + r_g = Q_cl : True
+tem    g_E2 = (-47635055, -463275008, 4961152, 48249713) ; dans Gamma_0^0(14) : True ; trace 614658 ; Q_cl|g + r_g = Q_cl : True
+c1483  g_E2 = (-13214319, -30381568, 6014848, 13828977) ; dans Gamma_0^0(14) : True ; trace 614658 ; Q_cl|g + r_g = Q_cl : True
+c1538  g_E2 = (-13521647, 110220992, -1734208, 14136305) ; dans Gamma_0^0(14) : True ; trace 614658 ; Q_cl|g + r_g = Q_cl : True

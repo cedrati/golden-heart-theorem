@@ -1,0 +1,63 @@
+(1, 1, 391)                      NONE  somme impaire Q=(1070160, -9886630, -1070160) pts 24 echecs 0  rep32=(0, 26, 0) rep49=(0, 2, 0)
+(1, 3, 195)                      NONE  somme impaire Q=(-52177188, -13728622, -1072932) pts 34 echecs 0  rep32=(0, 10, 0) rep49=(0, 2, 0)
+(1, 7, 97)                       NONE  somme impaire Q=(-10670520, -193836550, -900479160) pts 36 echecs 0  rep32=(0, 26, 0) rep49=(0, 2, 0)
+(1, 13, 55) NONE : smith2 echoue
+(1, 27, 27)                      GIVES somme impaire Q=(-1075620, -15008110, -69565860) pts 27 echecs 0  rep32=(0, 10, 0) rep49=(0, 2, 0)
+(1, 55, 13)                      NONE  somme impaire Q=(1094772, 37213346, 244667892) pts 35 echecs 0  rep32=(0, 26, 0) rep49=(0, 2, 0)
+(1, 97, 7) NONE : smith2 echoue
+(1, 195, 3)                      NONE  somme impaire Q=(12489372, 178909586, 631535772) pts 32 echecs 0  rep32=(0, 10, 0) rep49=(0, 2, 0)
+(1, 2, 2, 1, 77)                 NONE  somme impaire Q=(-5466552, -50211382, -117907608) pts 35 echecs 0  rep32=(0, 10, 0) rep49=(0, 45, 0)
+(1, 1, 3, 2, 48)                 NONE  somme impaire Q=(537348, -3680878, 8219652) pts 31 echecs 0  rep32=(0, 10, 0) rep49=(0, 2, 0)
+(1, 2, 38, 1, 5)                 NONE  somme impaire Q=(1149960, 19311770, 70103880) pts 31 echecs 0  rep32=(0, 26, 0) rep49=(0, 37, 0)
+(1, 1, 4, 24, 3)                 NONE  somme impaire Q=(1000440, -12613510, 51790200) pts 41 echecs 0  rep32=(0, 26, 0) rep49=(0, 21, 0)
+(1, 4, 22, 1, 5)                 NONE  somme impaire Q=(644868, 31831298, 249286212) pts 30 echecs 0  rep32=(0, 26, 0) rep49=(0, 16, 0)
+(1, 5, 19, 2, 2)                 NONE  somme impaire Q=(320628, -1302286, 1731828) pts 42 echecs 0  rep32=(0, 10, 0) rep49=(0, 36, 0)
+(1, 9, 11, 2, 2)                 OPEN  somme impaire Q=(-799680, -7578070, -22673280) pts 42 echecs 0  rep32=(0, 10, 0) rep49=(0, 25, 0)
+(1, 2, 2, 11, 9)                 OPEN  somme impaire Q=(767760, -7672150, 25551120) pts 35 echecs 0  rep32=(0, 10, 0) rep49=(0, 25, 0)
+(1, 2, 2, 19, 5)                 NONE  somme impaire Q=(-443940, -2553550, -4876452) pts 33 echecs 0  rep32=(0, 10, 0) rep49=(0, 36, 0)
+(1, 5, 1, 22, 4)                 NONE  somme impaire Q=(-495432, -3127654, -6476232) pts 33 echecs 0  rep32=(0, 26, 0) rep49=(0, 16, 0)
+(1, 1, 3, 24, 4)                 NONE  somme impaire Q=(887460, -9961630, 36496740) pts 39 echecs 0  rep32=(0, 26, 0) rep49=(0, 21, 0)
+(1, 5, 1, 38, 2)                 NONE  somme impaire Q=(1352400, -18767110, 78185520) pts 39 echecs 0  rep32=(0, 26, 0) rep49=(0, 37, 0)
+(1, 1, 48, 2, 3)                 NONE  somme impaire Q=(591612, 17393042, 89999868) pts 35 echecs 0  rep32=(0, 10, 0) rep49=(0, 2, 0)
+(1, 1, 6, 2, 27)                 NONE  somme impaire Q=(-699720, -4441750, -8216040) pts 36 echecs 0  rep32=(0, 10, 0) rep49=(0, 2, 0)
+(1, 1, 27, 2, 6)                 NONE  somme impaire Q=(-509040, -1501750, 11109840) pts 36 echecs 0  rep32=(0, 10, 0) rep49=(0, 2, 0)
+(1, 2, 1, 2, 1, 3, 13) NONE : smith2 echoue
+(1, 2, 1, 2, 1, 13, 3)           NONE  somme impaire Q=(-521892, -3500446, -7745892) pts 36 echecs 0  rep32=(0, 26, 0) rep49=(0, 16, 0)
+(1, 1, 1, 2, 2, 2, 16)           NONE  somme impaire Q=(887208, -10240918, 39377352) pts 40 echecs 0  rep32=(0, 10, 0) rep49=(0, 33, 0)
+(1, 4, 8, 3, 5)                  GIVES somme impaire Q=(-120120, -162790, -59640) pts 36 echecs 0  rep32=(0, 26, 0) rep49=(0, 37, 0)
+(1, 5, 3, 8, 4)                  GIVES somme impaire Q=(621600, -5031430, 13581120) pts 31 echecs 0  rep32=(0, 26, 0) rep49=(0, 37, 0)
+(1, 1, 1, 16, 2, 2, 2)           NONE  somme impaire Q=(699048, -4972438, 2686152) pts 35 echecs 0  rep32=(0, 10, 0) rep49=(0, 33, 0)
+(1, 1, 2, 10, 1, 4, 2)           NONE  somme impaire Q=(-289380, -1087870, -1364580) pts 35 echecs 0  rep32=(0, 26, 0) rep49=(0, 28, 0)
+(2, 2, 5, 5, 5)                  GIVES somme impaire Q=(434280, -2455750, 4631592) pts 39 echecs 0  rep32=(0, 26, 0) rep49=(0, 32, 0)
+(1, 1, 2, 4, 1, 10, 2)           NONE  somme impaire Q=(-277200, -987910, -1167600) pts 35 echecs 0  rep32=(0, 26, 0) rep49=(0, 28, 0)
+(1, 1, 1, 1, 12, 1, 10)          NONE  somme impaire Q=(388920, -1962070, 3288600) pts 39 echecs 0  rep32=(0, 10, 0) rep49=(0, 37, 0)
+(2, 5, 3, 3, 6)                  NONE  somme impaire Q=(-302652, -1196494, -1586172) pts 36 echecs 0  rep32=(0, 10, 0) rep49=(0, 37, 0)
+(2, 6, 3, 3, 5)                  NONE  somme impaire Q=(-626892, -5119630, -13948620) pts 35 echecs 0  rep32=(0, 10, 0) rep49=(0, 37, 0)
+(1, 1, 1, 1, 10, 1, 12)          NONE  somme impaire Q=(-619500, -5002030, -13481580) pts 33 echecs 0  rep32=(0, 10, 0) rep49=(0, 37, 0)
+(1, 1, 1, 1, 11, 1, 1, 1, 3)     NONE  somme impaire Q=(-148848, -142198, 226128) pts 36 echecs 0  rep32=(0, 10, 0) rep49=(0, 0, 0)
+(1, 1, 1, 1, 3, 1, 1, 1, 11)     NONE  somme impaire Q=(-175392, -273910, -151200) pts 32 echecs 0  rep32=(0, 10, 0) rep49=(0, 0, 0)
+(1, 1, 1, 2, 1, 2, 1, 2, 6)      GIVES somme impaire Q=(-768600, -7685830, -25605720) pts 34 echecs 0  rep32=(0, 26, 0) rep49=(0, 16, 0)
+(1, 1, 1, 6, 2, 1, 2, 1, 2)      GIVES somme impaire Q=(-105000, -159430, -105000) pts 32 echecs 0  rep32=(0, 26, 0) rep49=(0, 16, 0)
+(1, 2, 3, 1, 9, 1, 4) NONE : smith2 echoue
+(1, 3, 2, 1, 4, 1, 9)            NONE  somme impaire Q=(641172, -5349502, 14872788) pts 20 echecs 0  rep32=(0, 26, 0) rep49=(0, 24, 0)
+(1, 2, 2, 2, 4, 1, 7)            NONE  somme impaire Q=(146580, -285070, 200340) pts 31 echecs 0  rep32=(0, 10, 0) rep49=(0, 12, 0)
+(1, 4, 2, 2, 2, 1, 7)            NONE  somme impaire Q=(-507780, -3342670, -7308420) pts 33 echecs 0  rep32=(0, 10, 0) rep49=(0, 12, 0)
+
+--- regroupement par orbite affine mod 32 ---
+(0, 26, 0) {'NONE': 13, 'GIVES': 5} [(1, 4, 8, 3, 5), (1, 5, 3, 8, 4), (2, 2, 5, 5, 5), (1, 1, 1, 2, 1, 2, 1, 2, 6), (1, 1, 1, 6, 2, 1, 2, 1, 2)]
+(0, 10, 0) {'NONE': 19, 'GIVES': 1, 'OPEN': 2} [(1, 27, 27), (1, 9, 11, 2, 2), (1, 2, 2, 11, 9)]
+
+--- regroupement par orbite affine mod 49 ---
+(0, 2, 0) {'NONE': 9, 'GIVES': 1} [(1, 27, 27)]
+(0, 45, 0) {'NONE': 1} []
+(0, 37, 0) {'NONE': 6, 'GIVES': 2} [(1, 4, 8, 3, 5), (1, 5, 3, 8, 4)]
+(0, 21, 0) {'NONE': 2} []
+(0, 16, 0) {'NONE': 3, 'GIVES': 2} [(1, 1, 1, 2, 1, 2, 1, 2, 6), (1, 1, 1, 6, 2, 1, 2, 1, 2)]
+(0, 36, 0) {'NONE': 2} []
+(0, 25, 0) {'OPEN': 2} [(1, 9, 11, 2, 2), (1, 2, 2, 11, 9)]
+(0, 33, 0) {'NONE': 2} []
+(0, 28, 0) {'NONE': 2} []
+(0, 32, 0) {'GIVES': 1} [(2, 2, 5, 5, 5)]
+(0, 0, 0) {'NONE': 2} []
+(0, 24, 0) {'NONE': 1} []
+(0, 12, 0) {'NONE': 2} []

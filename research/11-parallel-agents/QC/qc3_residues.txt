@@ -1,0 +1,19 @@
+2886 points de X (Y < 80)
+jum    t=+-1 :  968 pts, zeros 0, pgcd 240, (d2/pgcd mod 4) {0: 236, 1: 240, 2: 252, 3: 240} ; 0 atteint mod : 32:oui 64:oui 128:oui 9:oui 27:oui 25:oui 125:oui 49:NON 343:NON
+jum    t=+-2 :  954 pts, zeros 0, pgcd 1680, (d2/pgcd mod 4) {0: 232, 1: 241, 2: 240, 3: 241} ; 0 atteint mod : 32:oui 64:oui 128:oui 9:oui 27:oui 25:oui 125:oui 49:oui 343:oui
+jum    t=+-3 :  964 pts, zeros 0, pgcd 240, (d2/pgcd mod 4) {0: 232, 1: 246, 2: 240, 3: 246} ; 0 atteint mod : 32:oui 64:oui 128:oui 9:oui 27:oui 25:oui 125:oui 49:NON 343:NON
+mir    t=+-1 :  968 pts, zeros 0, pgcd 240, (d2/pgcd mod 4) {0: 252, 1: 240, 2: 236, 3: 240} ; 0 atteint mod : 32:oui 64:oui 128:oui 9:oui 27:oui 25:oui 125:oui 49:NON 343:NON
+mir    t=+-2 :  954 pts, zeros 0, pgcd 1680, (d2/pgcd mod 4) {0: 240, 1: 241, 2: 232, 3: 241} ; 0 atteint mod : 32:oui 64:oui 128:oui 9:oui 27:oui 25:oui 125:oui 49:oui 343:oui
+mir    t=+-3 :  964 pts, zeros 0, pgcd 240, (d2/pgcd mod 4) {0: 240, 1: 246, 2: 232, 3: 246} ; 0 atteint mod : 32:oui 64:oui 128:oui 9:oui 27:oui 25:oui 125:oui 49:NON 343:NON
+cous   t=+-1 :  968 pts, zeros 0, pgcd 48, (d2/pgcd mod 4) {0: 244, 1: 240, 2: 244, 3: 240} ; 0 atteint mod : 32:oui 64:oui 128:oui 9:oui 27:oui 25:oui 125:oui 49:NON 343:NON
+cous   t=+-2 :  954 pts, zeros 0, pgcd 336, (d2/pgcd mod 4) {0: 236, 1: 244, 2: 236, 3: 238} ; 0 atteint mod : 32:oui 64:oui 128:oui 9:oui 27:oui 25:oui 125:oui 49:oui 343:oui
+cous   t=+-3 :  964 pts, zeros 0, pgcd 48, (d2/pgcd mod 4) {0: 236, 1: 250, 2: 236, 3: 242} ; 0 atteint mod : 32:oui 64:oui 128:oui 9:oui 27:oui 25:oui 125:oui 49:NON 343:NON
+tem    t=+-1 :  968 pts, zeros 0, pgcd 1680, (d2/pgcd mod 4) {0: 244, 1: 240, 2: 244, 3: 240} ; 0 atteint mod : 32:oui 64:oui 128:oui 9:oui 27:oui 25:oui 125:oui 49:oui 343:oui
+tem    t=+-2 :  954 pts, zeros 0, pgcd 240, (d2/pgcd mod 4) {0: 236, 1: 238, 2: 236, 3: 244} ; 0 atteint mod : 32:oui 64:oui 128:oui 9:oui 27:oui 25:oui 125:oui 49:NON 343:NON
+tem    t=+-3 :  964 pts, zeros 0, pgcd 240, (d2/pgcd mod 4) {0: 236, 1: 250, 2: 236, 3: 242} ; 0 atteint mod : 32:oui 64:oui 128:oui 9:oui 27:oui 25:oui 125:oui 49:NON 343:NON
+c1483  t=+-1 :  968 pts, zeros 1, pgcd 1680, (d2/pgcd mod 4) {0: 244, 1: 240, 2: 244, 3: 240} ; 0 atteint mod : 32:oui 64:oui 128:oui 9:oui 27:oui 25:oui 125:oui 49:oui 343:oui
+c1483  t=+-2 :  954 pts, zeros 0, pgcd 240, (d2/pgcd mod 4) {0: 236, 1: 244, 2: 236, 3: 238} ; 0 atteint mod : 32:oui 64:oui 128:oui 9:oui 27:oui 25:oui 125:oui 49:NON 343:NON
+c1483  t=+-3 :  964 pts, zeros 0, pgcd 240, (d2/pgcd mod 4) {0: 236, 1: 242, 2: 236, 3: 250} ; 0 atteint mod : 32:oui 64:oui 128:oui 9:oui 27:oui 25:oui 125:oui 49:NON 343:NON
+c1538  t=+-1 :  968 pts, zeros 0, pgcd 1680, (d2/pgcd mod 4) {0: 240, 1: 244, 2: 240, 3: 244} ; 0 atteint mod : 32:oui 64:oui 128:oui 9:oui 27:oui 25:oui 125:oui 49:oui 343:oui
+c1538  t=+-2 :  954 pts, zeros 0, pgcd 240, (d2/pgcd mod 4) {0: 238, 1: 236, 2: 244, 3: 236} ; 0 atteint mod : 32:oui 64:oui 128:oui 9:oui 27:oui 25:oui 125:oui 49:NON 343:NON
+c1538  t=+-3 :  964 pts, zeros 0, pgcd 240, (d2/pgcd mod 4) {0: 250, 1: 236, 2: 242, 3: 236} ; 0 atteint mod : 32:oui 64:oui 128:oui 9:oui 27:oui 25:oui 125:oui 49:NON 343:NON
