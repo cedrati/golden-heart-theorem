@@ -1,0 +1,3 @@
+{"m": 35, "word": [1, 2, 11, 13, 2], "N0": 5001, "NM": 30000, "found": false, "rot_e_N": null, "exact": null, "tried": 113976187}
+{"m": 35, "word": [1, 2, 13, 11, 2], "N0": 5001, "NM": 30000, "found": false, "rot_e_N": null, "exact": null, "tried": 113987838}
+{"m": 42, "word": [1, 1, 5, 1, 1, 5, 1, 1, 5], "N0": 5001, "NM": 30000, "found": false, "rot_e_N": null, "exact": null, "tried": 256481757}

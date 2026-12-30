@@ -296,3 +296,13 @@ Four agents (**Q**, **Q-lean**, **LQ**, **K**); main results checked again by th
 - **Δ = Θ<sup>2</sup>/*t* for every class** (**written proof**: tr *Ê*<sup>2</sup> = (tr *Ê*)<sup>2</sup> + 2 when det *Ê* = −1), extending agent B3's check on 10 classes.
 - **Negative** (**computed**, 1,230 classes including the 166 fertile ones): four criteria on the roots of Θ and related polynomials on the unit circle, written before looking at the twins, all take the twins' values on some fertile class. They recover known criteria (the "negative *t*" test, and the parity theorem).
 - **Interpretation**: amphichirality kills everything odd, and what is even is already used by known tests. If something separates the twins, it is arithmetic (integrality, ideals), not a signature. Not done: Rademacher invariants with characters on Γ<sub>0</sub>(*N*).
+
+## Agent PR: a pre-registered test beyond *m* = 34 refutes the braid criterion
+
+[`PR/`](PR/REPORT.md) (report in French). The criterion C1 of agent B3 ("cyclotomic part of Θ exactly Φ<sub>2</sub><sup>2</sup>Φ<sub>4</sub><sup>2</sup> with a non-cyclotomic rest" ⇒ sterile) was found after the fact on *m* ≤ 34, so it was tested on new classes, with the predictions written down first.
+
+- **Classes** (**computed**, exact): from *m* = 35 to 50, 2,228 classes, of which 137 pass the two conditions and have an odd word sum. The code first reproduces B3's list on *m* ≤ 34.
+- **Predictions frozen before any search**: [`PREDICTIONS.md`](PR/PREDICTIONS.md), sha256 `49d994c8…c6d3a535`. The file was also published by accident in commit c7dc11a, before the later search stages, with the same hash.
+- **Result: C1 is refuted** (**computed**, each coincidence checked exactly as Laurent polynomials, 134 of 134): the only two surviving classes that satisfy C1, (1,1,1,2,1,7,4,1,3) and its mirror (1,1,1,3,1,4,7,1,2) for *m* = 44, are fertile (knot 1759/(−715) and fraction 759/1759; mirror 1759/(−679)). Predicted fertile: 132 confirmed, 3 without a coincidence up to *N* = 30,000.
+- **New candidate twins** (**computed** within these bounds; sterility is a **conjecture**): (1,2,11,13,2) and its mirror for *m* = 35, of the same shape as the twins of *m* = 28, and (1,1,5)<sup>3</sup> for *m* = 42. The other local tests and the far search have not been run on them yet.
+- The criterion C2 (odd harmonics, agent TP) was not tested: too costly.
