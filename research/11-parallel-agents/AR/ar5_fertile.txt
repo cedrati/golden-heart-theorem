@@ -1,0 +1,33 @@
+== witness (1, 1, 1, 2, 1, 2, 1, 2, 6) : 13 zeros dans la boite Y <= 1500
+  [-10, 3, 1, 2]                           x= -9.72727  positions libres -> 1:deg3 2:deg2 3:deg3
+  [-10, 2, 1, 1, 2]                        x= -9.61538  positions libres -> 1:deg3 2:deg3 3:deg2 4:deg3
+  [-10, 3, 1, 24]                          x= -9.74747  positions libres -> 1:deg3 2:deg2 3:deg3
+  [-10, 2, 1, 1, 24]                       x= -9.60163  positions libres -> 1:deg3 2:deg3 3:deg2 4:deg3
+  [-10, 3, 1, 1, 1, 1, 1, 1, 3, 2]         x= -9.72351  positions libres -> 1:deg3 2:deg2 3:deg3 4:deg3 5:NUL 6:deg3 7:deg3 8:deg2 9:deg3
+  [-10, 2, 1, 1, 1, 1, 1, 1, 1, 3, 2]      x= -9.61810  positions libres -> 1:deg3 2:deg3 3:deg2 4:deg3 5:deg3 6:NUL 7:deg3 8:deg3 9:deg2 10:deg3
+  [-10, 3, 1, 2, 2, 22]                    x= -9.73070  positions libres -> 1:deg3 2:deg2 3:deg3 4:NUL 5:deg3
+  [-10, 3, 1, 1, 1, 2, 22]                 x= -9.72419  positions libres -> 1:deg3 2:deg2 3:deg3 4:deg3 5:NUL 6:deg3
+  [-10, 2, 1, 1, 2, 2, 22]                 x= -9.61295  positions libres -> 1:deg3 2:deg3 3:deg2 4:deg3 5:NUL 6:deg3
+  [-10, 2, 1, 1, 1, 1, 2, 22]              x= -9.61761  positions libres -> 1:deg3 2:deg3 3:deg2 4:deg3 5:deg3 6:NUL 7:deg3
+  [-10, 3, 1, 1, 1, 4, 22]                 x= -9.72551  positions libres -> 1:deg3 2:deg2 3:deg3 4:deg3 5:NUL 6:deg3
+  [-10, 2, 1, 1, 1, 1, 4, 22]              x= -9.61665  positions libres -> 1:deg3 2:deg3 3:deg2 4:deg3 5:deg3 6:NUL 7:deg3
+  [-10, 4, 1, 1, 1, 1, 3, 1, 1, 1, 4]      x= -9.78305  positions libres -> 1:deg3 2:deg3 3:deg3 4:deg3 5:deg3 6:deg2 7:deg3 8:deg3 9:deg3 10:deg3
+== cousin (2, 2, 5, 5, 5) : 18 zeros dans la boite Y <= 1500
+  [5, 2, 2]                                x=  5.40000  positions libres -> 1:deg2 2:deg3
+  [5, 1, 4]                                x=  5.80000  positions libres -> 1:deg2 2:deg3
+  [5, 1, 4, 5, 3, 3]                       x=  5.80727  positions libres -> 1:deg2 2:deg3 3:NUL 4:deg3 5:deg3
+  [5, 2, 2, 5, 3, 3]                       x=  5.40702  positions libres -> 1:deg2 2:deg3 3:NUL 4:deg3 5:deg3
+  [5, 2, 1, 1, 7, 1, 2, 3]                 x=  5.39518  positions libres -> 1:deg2 2:deg3 3:deg3 4:NUL 5:deg3 6:deg3 7:deg3
+  [5, 1, 3, 1, 7, 1, 2, 3]                 x=  5.79529  positions libres -> 1:deg2 2:deg3 3:deg3 4:NUL 5:deg3 6:deg3 7:deg3
+  [5, 2, 1, 1, 13, 3, 3]                   x=  5.39712  positions libres -> 1:deg2 2:deg3 3:deg3 4:NUL 5:deg3 6:deg3
+  [5, 1, 4, 13, 1, 2, 3]                   x=  5.80288  positions libres -> 1:deg2 2:deg3 3:NUL 4:deg3 5:deg3 6:deg3
+  [5, 2, 2, 13, 1, 2, 3]                   x=  5.40284  positions libres -> 1:deg2 2:deg3 3:NUL 4:deg3 5:deg3 6:deg3
+  [5, 1, 3, 1, 13, 3, 3]                   x=  5.79716  positions libres -> 1:deg2 2:deg3 3:deg3 4:NUL 5:deg3 6:deg3
+  [5, 1, 4, 19, 3, 3]                      x=  5.80205  positions libres -> 1:deg2 2:deg3 3:NUL 4:deg3 5:deg3
+  [5, 2, 2, 19, 3, 3]                      x=  5.40203  positions libres -> 1:deg2 2:deg3 3:NUL 4:deg3 5:deg3
+  [5, 2, 1, 1, 21, 1, 2, 3]                x=  5.39821  positions libres -> 1:deg2 2:deg3 3:deg3 4:NUL 5:deg3 6:deg3 7:deg3
+  [5, 1, 3, 1, 21, 1, 2, 3]                x=  5.79822  positions libres -> 1:deg2 2:deg3 3:deg3 4:NUL 5:deg3 6:deg3 7:deg3
+  [5, 2, 1, 1, 27, 3, 3]                   x=  5.39857  positions libres -> 1:deg2 2:deg3 3:deg3 4:NUL 5:deg3 6:deg3
+  [5, 1, 4, 27, 1, 2, 3]                   x=  5.80143  positions libres -> 1:deg2 2:deg3 3:NUL 4:deg3 5:deg3 6:deg3
+  [5, 2, 2, 27, 1, 2, 3]                   x=  5.40142  positions libres -> 1:deg2 2:deg3 3:NUL 4:deg3 5:deg3 6:deg3
+  [5, 1, 3, 1, 27, 3, 3]                   x=  5.79858  positions libres -> 1:deg2 2:deg3 3:deg3 4:NUL 5:deg3 6:deg3

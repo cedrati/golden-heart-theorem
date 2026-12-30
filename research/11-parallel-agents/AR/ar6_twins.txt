@@ -1,0 +1,10 @@
+classe twins (1, 9, 11, 2, 2) : a0=-8 B=6 Lmax=4 I=[-7.25,-7.13] : 1380 familles, 1586 polynomes (classes t0 mod 14) ; degres {2: 468, 3: 1118}
+familles identiquement nulles : 0
+familles a d2 constant non nul : 0 ; valeurs []
+zeros isoles (racines entieres de polynomes non nuls) : 0 points distincts
+petites valeurs |d2| <= 5040 atteintes sur les familles (points distincts) : {1680: 5}
+   |d2|=1680  x=-107/15  FC=[-8, 1, 6, 2]
+   |d2|=1680  x=-123/17  FC=[-8, 1, 3, 4]
+   |d2|=1680  x=-1311/181  FC=[-8, 1, 3, 8, 1, 4]
+   |d2|=1680  x=-2871/397  FC=[-8, 1, 3, 3, 5, 1, 4]
+   |d2|=1680  x=-3233/453  FC=[-8, 1, 6, 3, 3, 1, 4]

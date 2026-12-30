@@ -1,0 +1,8 @@
+classe witness (1, 1, 1, 2, 1, 2, 1, 2, 6) : a0=-10 B=6 Lmax=4 I=[-9.73,-9.6] : 5244 familles, 18284 polynomes (classes t0 mod 14) ; degres {0: 70, 2: 4270, 3: 13944}
+familles identiquement nulles : 0
+familles a d2 constant non nul : 70 ; valeurs [-6731280, -2226480, -1032720, -473280, -420000, -245760, -160080, -105360, -77760, -76080, -45840, -31920, -18960, -15120, -11760, -8880, 480, 14640, 16800, 26880]
+zeros isoles (racines entieres de polynomes non nuls) : 4 points distincts
+   x = -107/11  FC=[-10, 3, 1, 2]  via ((-10,), 3, (1, 2))
+   x = -125/13  FC=[-10, 2, 1, 1, 2]  via ((-10, 2), 1, (1, 2))
+   x = -965/99  FC=[-10, 3, 1, 24]  via ((-10, 3, 1), 24, ())
+   x = -1181/123  FC=[-10, 2, 1, 1, 24]  via ((-10, 2, 1, 1), 24, ())

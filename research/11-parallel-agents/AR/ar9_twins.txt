@@ -1,0 +1,5 @@
+twins B=4 Lmax=3 : 25 polynomes, 21 distincts (en s, au signe pres)
+twins B=6 Lmax=3 : 75 polynomes, 64 distincts (en s, au signe pres)
+twins B=6 Lmax=4 : 497 polynomes, 422 distincts (en s, au signe pres)
+twins B=8 Lmax=4 : 1210 polynomes, 1085 distincts (en s, au signe pres)
+twins B=10 Lmax=4 : 2348 polynomes, 2143 distincts (en s, au signe pres)

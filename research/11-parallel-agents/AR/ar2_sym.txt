@@ -1,0 +1,7 @@
+twins    (i) echecs 0  (ii) echecs 0  (iii) echecs 0   / 400   a-c = 21873600, a+c = -23472960
+mirror   (i) echecs 0  (ii) echecs 0  (iii) echecs 0   / 400   a-c = -24783360, a+c = 26318880
+cousin   (i) echecs 0  (ii) echecs 0  (iii) echecs 0   / 400   a-c = -4197312, a+c = 5065872
+witness  (i) echecs 0  (ii) echecs 0  (iii) echecs 0   / 400   a-c = 24837120, a+c = -26374320
+c1835    (i) echecs 0  (ii) echecs 0  (iii) echecs 0   / 400   a-c = -60480, a+c = -179760
+c1538    (i) echecs 0  (ii) echecs 0  (iii) echecs 0   / 400   a-c = -12959520, a+c = 14202720
+twins : d2_bhk = MF.d2 aux points (z,Y), (Y,z), (-Y,z) : echecs 0 / 123

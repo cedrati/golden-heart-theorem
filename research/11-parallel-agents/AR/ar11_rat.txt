@@ -1,0 +1,3 @@
+twins    : 497 polynomes ; avec racine rationnelle : 0 (dont entiere, tout residu : 0) ; exemples []
+witness  : 5586 polynomes ; avec racine rationnelle : 56 (dont entiere, tout residu : 40) ; exemples [([-10, 3], [2], 1, [1, -3]), ([-10, 3], [2], 11, [1, -3]), ([-10, 4], [], 3, [-25]), ([-10, 4], [], 11, [-3])]
+cousin   : 6072 polynomes ; avec racine rationnelle : 120 (dont entiere, tout residu : 114) ; exemples [([5, 1], [], 2, [9, 4, 214/5]), ([5, 1], [], 4, [9, 4, 214/5]), ([5, 1], [1], 1, [8, 3, 209/5]), ([5, 1], [1], 3, [8, 3, 209/5])]
