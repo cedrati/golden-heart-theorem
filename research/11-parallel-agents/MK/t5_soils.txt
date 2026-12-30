@@ -1,0 +1,16 @@
+temoin sols 40 points (sol,pompe neutre) 36
+cousin sols 40 points (sol,pompe neutre) 0
+14835 sols 40 points (sol,pompe neutre) 11
+12727 sols 40 points (sol,pompe neutre) 0
+('14835', 'jum_libre') 7
+('14835', 'jum_pompe') 0
+('14835', 'mir_libre') 7
+('14835', 'mir_pompe') 0
+('14835', 'pts') 11
+('14835', 'soi') 11
+('temoin', 'jum_libre') 8
+('temoin', 'jum_pompe') 0
+('temoin', 'mir_libre') 8
+('temoin', 'mir_pompe') 0
+('temoin', 'pts') 36
+('temoin', 'soi') 36

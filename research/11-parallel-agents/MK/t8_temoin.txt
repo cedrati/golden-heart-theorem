@@ -1,0 +1,5 @@
+PARI stack size set to 2000000000 bytes, maximum size set to 2000003072
+temoin sols 60 pompes bilaterales 6117 neutres 77
+(('temoin',), '-', '-') 27
+(('temoin',), '-', 'jum_libre') 9
+(('temoin',), 'jum_pompe', 'jum_libre') 3

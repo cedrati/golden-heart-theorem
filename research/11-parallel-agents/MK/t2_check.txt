@@ -1,0 +1,13 @@
+temoin (18, 1) (y,z)=(34,44) g= -447076  G trouves: 2  dont pompes: 1 [(-103, 63, -224, 137)]
+temoin (18, 1) (y,z)=(34,-44) g= 139356  G trouves: 0  dont pompes: 0 []
+temoin (18, 1) (y,z)=(34,-26700) g= -447076  G trouves: 2  dont pompes: 1 [(137, -63, 224, -103)]
+temoin (18, 1) (y,z)=(34,-26612) g= 139356  G trouves: 0  dont pompes: 0 []
+jumelles (8, 1) (y,z)=(34,44) g= -447076  G trouves: 0  dont pompes: 0 []
+jumelles (8, 1) (y,z)=(34,-44) g= 139356  G trouves: 2  dont pompes: 1 [(-331243, 247227, -443856, 331277)]
+jumelles (8, 1) (y,z)=(34,-26700) g= -447076  G trouves: 0  dont pompes: 0 []
+jumelles (8, 1) (y,z)=(34,-26612) g= 139356  G trouves: 2  dont pompes: 1 [(331277, -247227, 443856, -331243)]
+miroir (14, 1) (y,z)=(34,44) g= -447076  G trouves: 0  dont pompes: 0 []
+miroir (14, 1) (y,z)=(34,-44) g= 139356  G trouves: 2  dont pompes: 1 [(-53791, 28533, -101472, 53825)]
+miroir (14, 1) (y,z)=(34,-26700) g= -447076  G trouves: 0  dont pompes: 0 []
+miroir (14, 1) (y,z)=(34,-26612) g= 139356  G trouves: 2  dont pompes: 1 [(53825, -28533, 101472, -53791)]
+direction necessaire : 450 paires, echecs 0

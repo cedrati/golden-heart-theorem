@@ -1,0 +1,1 @@
+solutions 18 accord (pompe <=> gamma in ((xi-1)/2) b) : 18

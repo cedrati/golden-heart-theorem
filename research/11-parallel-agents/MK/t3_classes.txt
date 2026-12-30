@@ -1,0 +1,3 @@
+classes representees 44
+(realisable, cond. de classe) : {(False, False): 15272, (False, True): 1595, (True, True): 733}
+exemples de desaccord [((1, 0), 18, -1932, False, True), ((2, 0), 18, -1932, False, True), ((4, 1), 18, -1932, False, True), ((5, 1), 18, -1932, False, True), ((6, 0), 18, -1932, False, True)]

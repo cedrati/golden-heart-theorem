@@ -1,0 +1,2 @@
+Fricke det(-1,1) : tr[X,G] = -x^2+y^2-z^2+xyz-2 ; 4(k-2)=(x^2+4)(y^2-4)-(2z-xy)^2 ; disc(Z<X,G>) = -(k-2)^2 : 20000 tests OK
+W2 temoin : -1788302 -447076  jumelles : 557426 139356

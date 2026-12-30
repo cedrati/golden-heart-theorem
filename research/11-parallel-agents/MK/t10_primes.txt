@@ -1,0 +1,11 @@
+p=2 : ['e=1 f=1 classe=(1, 0)', 'e=1 f=1 classe=(21, 0)']
+p=3 : ['e=1 f=2 classe=(0, 0)']
+p=5 : ['e=2 f=1 classe=(11, 1)']
+p=7 : ['e=1 f=1 classe=(21, 1)', 'e=1 f=1 classe=(1, 1)']
+p=79 : ['e=1 f=1 classe=(6, 0)', 'e=1 f=1 classe=(16, 0)']
+p=2281 : ['e=1 f=1 classe=(14, 0)', 'e=1 f=1 classe=(8, 0)']
+temoin (18, 1) g= -447076  cible -2[a]= (8, 0)  classes de norme |g| : [(4, 0), (6, 0), (8, 0), (10, 0), (12, 0), (14, 0), (16, 0), (18, 0)]  de norme |g|/196 : [(8, 0), (14, 0)]
+jumelles (8, 1) g= -447076  cible -2[a]= (6, 0)  classes de norme |g| : [(4, 0), (6, 0), (8, 0), (10, 0), (12, 0), (14, 0), (16, 0), (18, 0)]  de norme |g|/196 : [(8, 0), (14, 0)]
+temoin (18, 1) g= 139356  cible -2[a]= (8, 0)  classes de norme |g| : [(2, 0), (4, 0), (6, 0), (8, 0), (10, 0), (12, 0), (14, 0), (16, 0), (18, 0), (20, 0)]  de norme |g|/196 : [(6, 0), (16, 0)]
+jumelles (8, 1) g= 139356  cible -2[a]= (6, 0)  classes de norme |g| : [(2, 0), (4, 0), (6, 0), (8, 0), (10, 0), (12, 0), (14, 0), (16, 0), (18, 0), (20, 0)]  de norme |g|/196 : [(6, 0), (16, 0)]
+paires-solutions testees 35 ; 196 | g quand pompe : OK

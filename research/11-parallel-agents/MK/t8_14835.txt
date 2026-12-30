@@ -1,0 +1,4 @@
+PARI stack size set to 2000000000 bytes, maximum size set to 2000003072
+14835 sols 60 pompes bilaterales 5573 neutres 9
+(('14835',), '-', '-') 3
+(('14835',), '-', 'jum_libre') 4
