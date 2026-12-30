@@ -4,6 +4,17 @@
 
 Tout ce qui est sur cette page est une **question** ou une **interprétation**, pas un résultat. Les résultats, chacun avec son statut, sont dans le [README](README.fr.md#6-la-question-ouverte--les-jumelles) et aux [§9 et §10 du théorème](THEOREM.fr.md#10-synthèse-et-ce-quon-en-déduit).
 
+## 0. La question centrale
+
+> **Existe-t-il un élément γ du groupe Γ′ tel que C̃<sub>γ</sub>(f<sub>1</sub>) = −d<sub>2</sub>(f<sub>1</sub>) ?**
+
+Ici Γ′ est le groupe qui conserve les points admissibles, C̃ est le cocycle d'Eisenstein qui dit comment $d_2$ change le long de Γ′, et f<sub>1</sub> = (−5, 17) est un point de la seule orbite où un zéro reste possible ([agent MF](research/11-parallel-agents/README.md#agent-mf-eisenstein-or-cusp-forms-purely-eisenstein), **preuve écrite**).
+
+- Si la réponse est **non**, les deux classes jumelles sont stériles.
+- Si la réponse est **oui**, on obtient un candidat, un point où $d_2=0$, qu'il faudra encore examiner à tous les ordres.
+
+**Le programme de recherche :** déterminer l'image du cocycle sur l'orbite admissible, **au-delà des congruences** (taille, signe, structure), et prouver que la valeur interdite n'en fait pas partie. Les congruences seules ne suffiront pas : sur les 22 modules testés, aucun n'exclut la valeur interdite (**calculé**, [agent QC2](research/11-parallel-agents/README.md#agent-qc2-qc-finished-no-local-obstruction-the-number-240-is-not-forced)). Tout le reste de cette page (Farey, modulo 7, Eisenstein, géométrie de Fricke, physique) est un outil au service de cette question.
+
 ## 1. La question mathématique
 
 Parmi les 1 309 classes de coïncidences avec $a-b$ de 1 à 34, deux ne sont pas tranchées : les jumelles $(1,9,11,2,2)$ et $(1,2,2,11,9)$. Une coïncidence exige qu'un entier $d_2(c)$ s'annule.

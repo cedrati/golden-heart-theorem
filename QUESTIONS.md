@@ -4,6 +4,17 @@
 
 Everything on this page is a **question** or an **interpretation**, not a result. The results, each with its status, are in the [README](README.md#6-the-open-question-the-twins) and in [§9 and §10 of the theorem](THEOREM.md#10-synthesis-and-what-we-deduce-from-it).
 
+## 0. The central question
+
+> **Is there an element γ of the group Γ′ such that C̃<sub>γ</sub>(f<sub>1</sub>) = −d<sub>2</sub>(f<sub>1</sub>)?**
+
+Here Γ′ is the group that keeps the admissible points, C̃ is the Eisenstein cocycle that says how <i>d</i><sub>2</sub> changes along Γ′, and f<sub>1</sub> = (−5, 17) is a point of the only orbit where a zero is still possible ([agent MF](research/11-parallel-agents/README.md#agent-mf-eisenstein-or-cusp-forms-purely-eisenstein), **written proof**).
+
+- If the answer is **no**, the two twin classes are sterile.
+- If the answer is **yes**, we get a candidate, a point where <i>d</i><sub>2</sub> = 0, which still has to be checked at every order.
+
+**The research programme:** determine the image of the cocycle on the admissible orbit, **beyond congruences** (size, sign, structure), and prove that the forbidden value is not in it. Congruences alone will not do: on the 22 moduli tested, none excludes the forbidden value (**computed**, [agent QC2](research/11-parallel-agents/README.md#agent-qc2-qc-finished-no-local-obstruction-the-number-240-is-not-forced)). Everything else on this page (Farey, modulo 7, Eisenstein, Fricke geometry, physics) is a tool for this question.
+
 ## 1. The mathematical question
 
 Among the 1,309 classes of coincidences with <i>a</i> − <i>b</i> from 1 to 34, two are undecided: the twins (1,9,11,2,2) and (1,2,2,11,9). A coincidence needs an integer <i>d</i><sub>2</sub>(<i>c</i>) to vanish.
