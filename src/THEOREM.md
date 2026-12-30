@@ -323,7 +323,7 @@ So replacing the pair $(c,c')$ by $(E\cdot c,E\cdot c')$ reverses the polynomial
 5. *Intensity is not enough; the phase matters.* $d_2$ is an even coefficient and does not see orientation; the odd coefficients (the "phase", which changes sign in the mirror) separate every accidental solution from the true coincidences (**computed**). Asking for both at once is much stronger than $d_2=0$ alone, and the twins are chiral (**direction to explore**).
 6. *A result beyond the twins.* The parity theorem is a one-addition test: if the sum of the word is even, there is no coincidence (**Lean**). It excludes almost half of the classes, and is probably the most directly usable result of this section.
 
-**In pictures.** The first figure is exact: the fractions coloured by parity, and the axis of $E$ between its two fixed points the roots of $259x^2-183x-116=0$, about $-0.403$ and $1.110$. The second is schematic: it shows the shape of the surface $X_0(28)$ (genus 2, 6 cusps) and the closed loop that the axis draws on it, but not its true path. The third sums up where the twins stand.
+**In pictures.** The first figure is exact: the fractions coloured by parity, and the axis of $E$ between its two fixed points, the roots of $259x^2-183x-116=0$, about $-0.403$ and $1.110$. The second is schematic: it shows the shape of the surface $X_0(28)$ (genus 2, 6 cusps) and the closed loop that the axis draws on it, but not its true path. The third sums up where the twins stand.
 
 <p align="center"><img src="figures/twins_farey.svg" alt="The Farey tessellation between -0.7 and 1.4, with the fractions coloured by parity (odd/odd, odd/even, even/odd). A large gold arc, the axis of E, goes from -0.403 to 1.110. E mod 2 keeps all three colours." width="860"></p>
 
