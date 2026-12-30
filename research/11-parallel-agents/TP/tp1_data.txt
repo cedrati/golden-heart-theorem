@@ -1,0 +1,6 @@
+twins    t=+-2 :  172269 points, |n| <= 1e+08, max Y 42831, 99 s
+witness  t=+-1 :  172228 points, |n| <= 1e+08, max Y 40025, 111 s
+c1835    t=+-1 :  172198 points, |n| <= 1e+08, max Y 44119, 105 s
+cousin   t=+-2 :  172277 points, |n| <= 1e+08, max Y 22361, 103 s
+twins    t=+-1 :  172290 points, |n| <= 1e+08, max Y 42689, 103 s
+twins    t=+-3 :  172283 points, |n| <= 1e+08, max Y 42905, 111 s
