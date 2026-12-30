@@ -35,6 +35,7 @@ E2Bridge.lean  exit 0  errors 0
 DoubleZero.lean  exit 0  errors 0
 L7Mod7.lean  exit 0  errors 0
 Burau.lean  exit 0  errors 0
+GapFamilies.lean  exit 0  errors 0
 Below3000_1.lean  exit 0  errors 0
 Below3000_2.lean  exit 0  errors 0
 Below3000_3.lean  exit 0  errors 0
@@ -124,6 +125,20 @@ Statements.lean  exit 0  errors 0
 'Obstruction.Burau.rho_Delta' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Obstruction.Burau.K0_sq' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Obstruction.Burau.psi_braid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Obstruction.GapFam.d2_invariant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Obstruction.GapFam.near_miss_even' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Obstruction.GapFam.near_miss_odd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Obstruction.GapFam.point_even' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Obstruction.GapFam.point_odd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Obstruction.GapFam.gz_pow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Obstruction.GapFam.val_13a' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Obstruction.GapFam.val_13b' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Obstruction.GapFam.val_16a' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Obstruction.GapFam.val_16b' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Obstruction.GapFam.family_13a' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Obstruction.GapFam.family_13b' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Obstruction.GapFam.family_16a' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Obstruction.GapFam.family_16b' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Obstruction.Census.table3000_families' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Obstruction.Census.table3000_length' does not depend on any axioms
 'Obstruction.Census.table3000_sorted' depends on axioms: [propext, Classical.choice]
@@ -181,6 +196,7 @@ d2662cd671a3831c0619ce00165c305b5298f292225ee47d6a224f112fef8e9b  E2Bridge.lean
 187b06d3aaac1e8de1d830fc1475a4f251b9f518ab9adb22925917234a79ab21  DoubleZero.lean
 10d9ab52e56ab6d9febbb0560219292d22327ebe0c8245facacd33f4e24b49b0  L7Mod7.lean
 5cbdc34357af48d9377997c59470f087384f6b5cbd60c14b358db3e59293f204  Burau.lean
+05e7d5b28186826b8d97875d5c79407296a5baec96d04b3a673c9a1fe69c2ba8  GapFamilies.lean
 dede5106cdd0d2aa0bb5632765150ca11f8fe48e96904a46bac39b79bf05301e  Below3000_1.lean
 ab5fdc4a4b063aa18a51c0eb2fa9e23aa1d767c8a8f4df9d16366f64e1c74ae6  Below3000_2.lean
 cd5b1f9deb46ee4f5415c42f08c164a3dea95a8e72a62a03c26ada2174672b8c  Below3000_3.lean
