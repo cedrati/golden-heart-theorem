@@ -67,11 +67,15 @@ For $p=1$ the step is $-1$, a whole number, and $\Lambda$ is just the matrix $T^
 | There are no other flanks for this heart | **Conjectured**; computed up to denominator 3,000 |
 | Coincidences with $s<30{,}000$ and $a-b=p$ between 3 and 9: there are 741. The theorem gives 516 of them, which are all those with a torus remainder. A second heart, with the same $\Lambda$, gives 71 more | **Computed**; both constructions are **checked by Lean**. The 154 others come from six more hearts of the same kind, whose families are **checked by Lean** too, so **none is left unexplained** in this range |
 | Below $s=3{,}000$: all 518 classes with a torus remainder are explained; the 249 others all start from another heart with its own infinite family | **Computed**; the infinite family of each one is **checked by Lean** |
+| The census of the classes that give the first coincidences, for $a-b$ from 1 to 34: 1,309 classes, 1,307 decided (166 fertile, 1,141 sterile) | Each coincidence **computed** exactly; the sterility certificates **checked by Lean** ([§9](THEOREM.md)) |
+| **Parity**: if the sum of the word of a class is even, the class gives no coincidence (571 classes at once) | **Checked by Lean** (`E2Bridge.lean`, `d2_odd`) |
+| Our quantum vectors are the $q$-rationals of Morier-Genoud and Ovsienko, and the matrix $E$ acts as the mirror $u\leftrightarrow u^{-1}$ | **Checked by Lean** (`QRational.lean`, `Mirror.lean`) |
+| The two open classes $(1,9,11,2,2)$ and $(1,2,2,11,9)$: no coincidence with determinant up to $10^{11}$ (516,767,887 candidates each) | **Computed**; the completeness of the search is a written proof. **Open** beyond |
 
 ## 6. Read more
 
 - [**THEOREM.md**](THEOREM.md): the statement, the proof, the golden case, the criterion, the open questions.
-- [**lean/**](lean/README.md): the Lean files, what they say and what they do not say.
+- [**lean/**](lean/README.md): the Lean files, what they say and what they do not say. Start with [`Statements.lean`](lean/Statements.lean), which restates the definitions and the main statements for review.
 - [**PRIOR-WORK.md**](PRIOR-WORK.md): what was already known, and who to read.
 - [**research/**](research/README.md): the working notes and programs, with the negative results (in French).
 - [**jones-rational-coincidences**](https://github.com/cedrati/jones-rational-coincidences): where this started, with the pair 943.
