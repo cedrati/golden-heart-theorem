@@ -1,0 +1,6 @@
+(1, 9, 11, 2, 2) : d2 = Y^2[H + Q_cl] echecs 0 / 469 ; disc Q_cl = -15098329276700 (definie) ; zeros N<120 : [] ; plus petit |d2| non nul : (Fraction(1680, 1), Fraction(17, 15))
+(1, 2, 2, 11, 9) : d2 = Y^2[H + Q_cl] echecs 0 / 507 ; disc Q_cl = -19606625942300 (definie) ; zeros N<120 : [] ; plus petit |d2| non nul : (Fraction(1680, 1), Fraction(9, 7))
+(2, 2, 5, 5, 5) : d2 = Y^2[H + Q_cl] echecs 0 / 467 ; disc Q_cl = -2014923032540 (definie) ; zeros N<120 : ['5/2', '-5/26'] ; plus petit |d2| non nul : (Fraction(2448, 1), Fraction(-13, 6))
+(1, 1, 1, 2, 1, 2, 1, 2, 6) : d2 = Y^2[H + Q_cl] echecs 0 / 465 ; disc Q_cl = -19650242779100 (definie) ; zeros N<120 : ['-2/11', '18/13', '-46/99'] ; plus petit |d2| non nul : (Fraction(480, 1), Fraction(2, 3))
+(1, 4, 8, 3, 5) : d2 = Y^2[H + Q_cl] echecs 0 / 469 ; disc Q_cl = -2155243100 (definie) ; zeros N<120 : ['6/5', '-22/117'] ; plus petit |d2| non nul : (Fraction(480, 1), Fraction(-6, 37))
+(1, 5, 3, 8, 4) : d2 = Y^2[H + Q_cl] echecs 0 / 446 ; disc Q_cl = -8452808923100 (definie) ; zeros N<120 : ['5/4'] ; plus petit |d2| non nul : (Fraction(480, 1), Fraction(-3, 20))

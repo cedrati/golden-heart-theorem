@@ -1,0 +1,11 @@
+(a) t22 rapide = t22 direct : echecs 0
+(b) gammas : 214578 (CMAX=40, DMAX=2500), 317 s ; controle -1680 + 81 r_g(x1) = d2 : 0 echecs / 4292
+(c) d2 non divisible par 1680 : 0 ; d2 = 0 : 0 ; min |d2| = 1680
+    niveaux k = d2/1680, |k| <= 12 : [(-1, 4)]
+    exemples |d2| = 1680 : [((-191, -714, 42, 157), '-1405/309'), ((-157, -714, 42, 191), '-11/3'), ((-1229, -5600, 336, 1531), '-11/3'), ((-1543, -7028, 420, 1913), '-11/3')]
+(d) |d2| / max(|T_a|,|T_t|,|T_d|,|T_pol|) sur 4292 gammas : min 5.26e-04, mediane 1.00e+00, max 1.93e+00
+(e) motifs de signe (fraction des cas) : {'sign d2 = sign Ta': 0.398, 'sign d2 = sign(Ta+Tt+Td)': 0.398, 'sign d2 = sign Tp': 0.993, "sign d2 = -sign(z')": 0.296, 'sign d2 = sign(U)': 0.64, 'd2 < 0': 0.773}
+
+real	5m17.085s
+user	4m52.388s
+sys	0m1.648s

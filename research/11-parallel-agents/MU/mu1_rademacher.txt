@@ -1,0 +1,6 @@
+(a) s3 par reciprocite = s3 direct : echecs 0
+(b) Rademacher poids -2 pour S3 : echecs 0 / 223
+(c) |d2| = |Y^2 G(z/Y)| : echecs 0 / 500 ; meme signe que mflib.d2 : 500 / 500
+(d) gammas testes 150 : (cx+d)^2 G(gx) - G(x) = r_g(x) formule explicite : echecs 0 ; r_g quadratique en x : echecs 0 ; Y^2 r_g = C~_{g'}(f) de MF : echecs 0
+(e) f1 = (-5, 17)  (z,Y) = (-41, 9)  zY mod 7 = 2  G(x1) = -560/27  Y^2 G = -1680  mflib d2 = -1680
+    196 s3(z1,14Y1) = 1786/15309  s3(14z1,Y1) = -62/2187  -10 cub(x1) = -133520/729
