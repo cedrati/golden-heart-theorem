@@ -33,6 +33,7 @@ QRational.lean  exit 0  errors 0
 E2Parity.lean  exit 0  errors 0
 E2Bridge.lean  exit 0  errors 0
 DoubleZero.lean  exit 0  errors 0
+L7Mod7.lean  exit 0  errors 0
 Below3000_1.lean  exit 0  errors 0
 Below3000_2.lean  exit 0  errors 0
 Below3000_3.lean  exit 0  errors 0
@@ -109,6 +110,13 @@ Statements.lean  exit 0  errors 0
 'Obstruction.DoubleZero.alg' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Obstruction.DoubleZero.DL_double' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Obstruction.DoubleZero.DL_double_mirror' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Obstruction.L7.first_order' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Obstruction.L7.core7' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Obstruction.L7.d2_mod7' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Obstruction.L7.d2_mod7_table' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Obstruction.L7.d2_ne_zero_of_mod7' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Obstruction.L7.level_mod7' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Obstruction.L7.lv_table' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Obstruction.Census.table3000_families' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Obstruction.Census.table3000_length' does not depend on any axioms
 'Obstruction.Census.table3000_sorted' depends on axioms: [propext, Classical.choice]
@@ -164,6 +172,7 @@ ea6604c9ff9ef1c766dc270fbf4d713dd38cc1f80f0c11bad1bd5a4306a99aba  Seeds.lean
 5df4fe8a14e4e3b044337d51c80a5016bcd0f4388c2f401a0e8fc9339c925d66  E2Parity.lean
 d2662cd671a3831c0619ce00165c305b5298f292225ee47d6a224f112fef8e9b  E2Bridge.lean
 187b06d3aaac1e8de1d830fc1475a4f251b9f518ab9adb22925917234a79ab21  DoubleZero.lean
+10d9ab52e56ab6d9febbb0560219292d22327ebe0c8245facacd33f4e24b49b0  L7Mod7.lean
 dede5106cdd0d2aa0bb5632765150ca11f8fe48e96904a46bac39b79bf05301e  Below3000_1.lean
 ab5fdc4a4b063aa18a51c0eb2fa9e23aa1d767c8a8f4df9d16366f64e1c74ae6  Below3000_2.lean
 cd5b1f9deb46ee4f5415c42f08c164a3dea95a8e72a62a03c26ada2174672b8c  Below3000_3.lean
@@ -174,4 +183,4 @@ e80d9cb83cce774f2f8b817c6dd6c51e760ee87b705214cd7a3493341b4b7b3e  Below30000_3.l
 23df6e8b45914fa62f7076640a0a6641de8c4248533143ba47956f37729f808d  Below30000_4.lean
 c99c91e3bf460205cb23bf71d36312543e0c9a90a250b2eb46b52154330f1f83  EveryFamily.lean
 889a0005a16c6cc2a82a481f86033e7129217dda67507b72f7444907e3a50cd7  NewHearts.lean
-c7f7d8463ea7966e3862ba904f37f70c7ed416392c0fcba2849c2e0e8632c306  Statements.lean
+0b435c482096c605a06832ee13cdd18ff631eebfc49a31b52bd6c8b808bb9a9a  Statements.lean

@@ -1,0 +1,42 @@
+L7Mod7.lean:357:48: warning: This simp argument is unused:
+  Matrix.head_cons
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Mirror.DL, Seeds.ML, Palindrome.K0L, Matrix.mulVec, dotProduct, Fin.sum_univ_two, Matrix.mul_apply,
+    Matrix.sub_apply, Matrix.one_apply, Matrix.of_apply, Matrix.cons_val', Matrix.cons_val_zero, Matrix.cons_val_one,
+    Matrix.empty_val', Matrix.cons_val_fin_one, Matrix.head_fin_const, ite_true, ite_false]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+L7Mod7.lean:357:66: warning: This simp argument is unused:
+  Matrix.head_fin_const
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Mirror.DL, Seeds.ML, Palindrome.K0L, Matrix.mulVec, dotProduct, Fin.sum_univ_two, Matrix.mul_apply,
+    Matrix.sub_apply, Matrix.one_apply, Matrix.of_apply, Matrix.cons_val', Matrix.cons_val_zero, Matrix.cons_val_one,
+    Matrix.empty_val', Matrix.cons_val_fin_one, Matrix.head_cons, ite_true, ite_false]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+L7Mod7.lean:357:99: warning: This simp argument is unused:
+  ite_false
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Mirror.DL, Seeds.ML, Palindrome.K0L, Matrix.mulVec, dotProduct, Fin.sum_univ_two, Matrix.mul_apply,
+    Matrix.sub_apply, Matrix.one_apply, Matrix.of_apply, Matrix.cons_val', Matrix.cons_val_zero, Matrix.cons_val_one,
+    Matrix.empty_val', Matrix.cons_val_fin_one, Matrix.head_cons, Matrix.head_fin_const, ite_true]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+L7Mod7.lean:438:48: warning: This simp argument is unused:
+  Matrix.head_cons
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [toM, Matrix.of_apply, Matrix.cons_val', Matrix.cons_val_zero, Matrix.cons_val_one,
+    Matrix.empty_val', Matrix.cons_val_fin_one, K7_a] at hD
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'Obstruction.L7.first_order' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Obstruction.L7.core7' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Obstruction.L7.d2_mod7' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Obstruction.L7.d2_mod7_table' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Obstruction.L7.d2_ne_zero_of_mod7' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Obstruction.L7.level_mod7' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Obstruction.L7.lv_table' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -15,6 +15,7 @@ import Knots
 import QRational
 import E2Bridge
 import DoubleZero
+import L7Mod7
 
 namespace Obstruction
 namespace Statements
@@ -128,6 +129,17 @@ example (h g g' : Word) (μ : ℤ) (hμ : μ ≠ 0)
     ∃ Q : LP, Mirror.DL h g g' = (U - 1) ^ 2 * Q ∧
       ∃ Q' : LP, Mirror.DL h (h * tilW g * wS) (h * tilW g' * wS) = (U - 1) ^ 2 * Q' ∧ evL Q' = -evL Q :=
   DoubleZero.DL_double_mirror h g g' μ hμ htr hadm
+
+/-! ## 9. La loi modulo 7 des jumelles -/
+
+/-- Pour la classe ouverte `(1,9,11,2,2)` (`E = (−575, −232; −518, −209)`, `m = 28`) : si `n = det(f', f)` n'est pas
+congru à `±2` modulo 7, alors `d₂ = Q(1) ≠ 0`. (La factorisation `D = (u − 1)² Q` existe toujours, section 8.) -/
+example (h g g' : Word) (hE : (m h).1 * (!![0, 1; 1, 0] : Matrix (Fin 2) (Fin 2) ℤ) = !![-575, -232; -518, -209])
+    (hadm : ((m h).1 * (!![0, 1; 1, 0] : Matrix (Fin 2) (Fin 2) ℤ) - 1) *ᵥ ((m g).1 *ᵥ ![1, 0]) = (28 : ℤ) • ((m g').1 *ᵥ ![1, 0]))
+    (Q : LP) (hQ : Mirror.DL h g g' = (U - 1) ^ 2 * Q)
+    (hn : ¬ ((m g').1 0 0 * (m g).1 1 0 - (m g').1 1 0 * (m g).1 0 0 ≡ 2 [ZMOD 7]))
+    (hn' : ¬ ((m g').1 0 0 * (m g).1 1 0 - (m g').1 1 0 * (m g).1 0 0 ≡ -2 [ZMOD 7])) : evL Q ≠ 0 :=
+  L7.d2_ne_zero_of_mod7 h g g' hE hadm Q hQ hn hn'
 
 end Statements
 end Obstruction
