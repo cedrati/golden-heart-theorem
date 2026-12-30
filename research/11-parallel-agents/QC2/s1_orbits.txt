@@ -1,0 +1,15 @@
+generateurs prets (2s)
+M=   7 : tailles [1, 1, 1, 1, 1, 1] (sous <T14,L14,-I> seul : [1, 1, 1, 1, 1, 1]) ; 3 jeux identiques, cloture OK ; classes : {jum,mir,cous} {tem,c1483,c1538} ; jumelles separees des 4 fertiles : non ; rep min jum = (0, 4, 0)
+M=  16 : tailles [4, 4, 4, 4, 4, 4] (sous <T14,L14,-I> seul : [4, 4, 4, 4, 4, 4]) ; 3 jeux identiques, cloture OK ; classes : {jum,mir,cous,tem,c1483,c1538} ; jumelles separees des 4 fertiles : non ; rep min jum = (0, 10, 0)
+M=  32 : tailles [8, 8, 8, 8, 8, 8] (sous <T14,L14,-I> seul : [8, 8, 8, 8, 8, 8]) ; 3 jeux identiques, cloture OK ; classes : {jum,mir} {cous,tem,c1483,c1538} ; jumelles separees des 4 fertiles : OUI ; rep min jum = (0, 10, 0)
+M=  64 : tailles [16, 16, 16, 16, 16, 16] (sous <T14,L14,-I> seul : [16, 16, 16, 16, 16, 16]) ; 3 jeux identiques, cloture OK ; classes : {jum,mir} {cous,tem} {c1483,c1538} ; jumelles separees des 4 fertiles : OUI ; rep min jum = (0, 42, 0)
+M= 128 : tailles [64, 64, 64, 64, 64, 64] (sous <T14,L14,-I> seul : [64, 64, 64, 64, 64, 64]) ; 3 jeux identiques, cloture OK ; classes : {jum,mir} {cous,tem} {c1483,c1538} ; jumelles separees des 4 fertiles : OUI ; rep min jum = (0, 42, 0)
+M= 256 : tailles [256, 256, 256, 256, 256, 256] (sous <T14,L14,-I> seul : [256, 256, 256, 256, 256, 256]) ; 3 jeux identiques, cloture OK ; classes : {jum,mir} {cous,tem} {c1483,c1538} ; jumelles separees des 4 fertiles : OUI ; rep min jum = (0, 42, 0)
+M=  49 : tailles [49, 49, 49, 49, 49, 49] (sous <T14,L14,-I> seul : [49, 49, 49, 7, 7, 7]) ; 3 jeux identiques, cloture OK ; classes : {jum,mir} {cous} {tem} {c1483,c1538} ; jumelles separees des 4 fertiles : OUI ; rep min jum = (0, 25, 0)
+M= 343 : tailles [16807, 16807, 16807, 16807, 16807, 16807] (sous <T14,L14,-I> seul : [2401, 2401, 2401, 343, 343, 343]) ; 3 jeux identiques, cloture OK ; classes : {jum,mir} {cous} {tem} {c1483,c1538} ; jumelles separees des 4 fertiles : OUI ; rep min jum = (0, 25, 0)
+M=  98 : tailles [49, 49, 49, 49, 49, 49] (sous <T14,L14,-I> seul : [49, 49, 49, 7, 7, 7]) ; 3 jeux identiques, cloture OK ; classes : {jum,mir} {cous} {tem} {c1483,c1538} ; jumelles separees des 4 fertiles : OUI ; rep min jum = (0, 74, 0)
+M= 196 : tailles [49, 49, 49, 49, 49, 49] (sous <T14,L14,-I> seul : [49, 49, 49, 7, 7, 7]) ; 3 jeux identiques, cloture OK ; classes : {jum,mir} {cous} {tem} {c1483,c1538} ; jumelles separees des 4 fertiles : OUI ; rep min jum = (0, 74, 0)
+M= 224 : tailles [8, 8, 8, 8, 8, 8] (sous <T14,L14,-I> seul : [8, 8, 8, 8, 8, 8]) ; 3 jeux identiques, cloture OK ; classes : {jum,mir} {cous} {tem,c1483,c1538} ; jumelles separees des 4 fertiles : OUI ; rep min jum = (0, 74, 0)
+M=1568 : tailles [392, 392, 392, 392, 392, 392] (sous <T14,L14,-I> seul : [392, 392, 392, 56, 56, 56]) ; 3 jeux identiques, cloture OK ; classes : {jum,mir} {cous} {tem} {c1483,c1538} ; jumelles separees des 4 fertiles : OUI ; rep min jum = (0, 74, 0)
+CRT : |orb_1568| = |orb_32| |orb_49| : True
+total 37s

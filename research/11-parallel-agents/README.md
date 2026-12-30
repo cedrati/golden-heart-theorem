@@ -238,3 +238,12 @@ Four agents (**Q**, **Q-lean**, **LQ**, **K**); main results checked again by th
 ## Agent QC (unfinished): the quadratic form of each class
 
 [`QC/`](QC/README.md). The agent was stopped before writing its report; its scripts and outputs are published as they are, with a summary by the main session (outputs read, not recomputed). **Raw observations, nothing proved.** The class form *Q*<sub>cl</sub> is only defined up to an affine action, so its sign is not an invariant. Modulo 32 and 49 its orbit separates the twins from the four fertile classes; but no congruence forbids *d*<sub>2</sub> = 0 on the twins' orbits, and an exact obstruction test modulo *M* finds only the mod-7 law, which the fertile class (2,2,5,5,5) shares with the twins (negative).
+
+## Agent QC2: QC finished, no local obstruction; the number 240 is not forced
+
+[`QC2/`](QC2/REPORT.md) (report in French; `s1_orbits.py` rerun by the main session, same orbits; the gcd counts checked again on `X/scan_all.tsv`).
+
+- **The separation is real** (**computed**): modulo 32, 49, 64, 98, 196, 224 and 1568, the orbit of *Q*<sub>cl</sub> separates the twins from the four fertile classes, with three independent sets of generators. Modulo 49 the invariant is the middle coefficient of *Q*<sub>cl</sub>, a refinement of the mod-7 law (**written proof** from two computed facts). Modulo 32 it is a two-valued label that does not show on the values of *d*<sub>2</sub>, and the fertile class (1,27,27) has the same label as the twins.
+- **No local obstruction** (negative): the soil test of QC8 is the strongest possible at each modulus, one representative per orbit is enough (**written proof**), and combined moduli add nothing (Chinese remainders). On 22 moduli only the mod-7 law appears, and the fertile class (2,2,5,5,5) keeps the same allowed orbits as the twins. So, if the twins are sterile, the reason is not a congruence.
+- **240 is not forced** (**computed**): over the 1,309 classes the gcd of *d*<sub>2</sub> is 3, 15, 48, 96, 240 or 480 (240 for 91 fertile classes too). For *m* = 28 it is read on *Q*<sub>cl</sub> mod 240 (40 of 40 classes agree). No link with *E*<sub>4</sub> or *E*<sub>8</sub> is established.
+- **28 = 1 + 3<sup>3</sup> is a coincidence**: the Hecke eigenvalue is 1 + *p*<sup>3</sup> for every class and every *p* not dividing *m* (**written proof**, MF's argument does not use *m*; **computed** for *m* = 5, 7, 11, 28).

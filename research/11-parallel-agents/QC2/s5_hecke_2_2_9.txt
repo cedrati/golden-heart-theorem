@@ -1,0 +1,34 @@
+mot (2, 2, 9) E = (-47, -5, -19, -2) m = 7
+indice [SL2(Z):Gamma'] = 56 (1.2s)
+generateurs de Schreier non triviaux : 20
+nombre de pointes : 8  somme des largeurs : 56
+
+pointe s = g.oo | largeur w | admissible | bord de P|Gamma' (=w) | bord de P^R (=lambda^2 w') | bord de C~ = m(bR - w)
+oo         |  49 | False | 49 | 1/49 | -2400/7
+5          |   1 | False | 1 | 2401 | 16800
+23/6       |   1 | True  | 1 | 1 | 0
+41/11      |   1 | True  | 1 | 1 | 0
+18/5       |   1 | True  | 1 | 1 | 0
+13/4       |   1 | True  | 1 | 1 | 0
+8/3        |   1 | True  | 1 | 1 | 0
+3/2        |   1 | True  | 1 | 1 | 0
+
+classes de pointes admissibles de Gamma' (N<120) : indice -> nb de points, min |d2| (point)
+  pointe 2 (23/6) : 231 points, min |d2| = 432 en c = -11/51
+  pointe 3 (41/11) : 239 points, min |d2| = 432 en c = -12/55
+  pointe 4 (18/5) : 227 points, min |d2| = 48 en c = -1/4
+  pointe 5 (13/4) : 227 points, min |d2| = 48 en c = -17/82
+  pointe 6 (8/3) : 231 points, min |d2| = 48 en c = -9/71
+  pointe 7 (3/2) : 225 points, min |d2| = 48 en c = -23/106
+p=2 : 3 representants de Gamma'\Delta_p (p+1 = 3) ; m = 7 ; 1+p^3 = 9
+  T_2 sur C~             rang 4, lambda = 9
+p=3 : 4 representants de Gamma'\Delta_p (p+1 = 4) ; m = 7 ; 1+p^3 = 28
+  T_3 sur C~             rang 4, lambda = 28
+p=5 : 6 representants de Gamma'\Delta_p (p+1 = 6) ; m = 7 ; 1+p^3 = 126
+  T_5 sur C~             rang 4, lambda = 126
+p=7 : 14 representants de Gamma'\Delta_p (p+1 = 8) ; m = 7 ; 1+p^3 = 344
+  (p divise le niveau : operateur non standard, saute)
+p=11 : 12 representants de Gamma'\Delta_p (p+1 = 12) ; m = 7 ; 1+p^3 = 1332
+  T_11 sur C~            rang 4, lambda = 1332
+p=13 : 14 representants de Gamma'\Delta_p (p+1 = 14) ; m = 7 ; 1+p^3 = 2198
+  T_13 sur C~            rang 4, lambda = 2198

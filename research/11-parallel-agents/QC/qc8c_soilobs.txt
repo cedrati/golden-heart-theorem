@@ -1,0 +1,7 @@
+t=1 representant x_t = 1/1 ; L cap Z^3 : Q_base=(0, 50570, 0) + n*(1, -2, 1)
+t=2 representant x_t = 9/1 ; L cap Z^3 : Q_base=(460445, -2069920, 45) + n*(1, -18, 81)
+t=3 representant x_t = 3/1 ; L cap Z^3 : Q_base=(151200, -220870, 0) + n*(1, -6, 9)
+t=4 representant x_t = 11/1 ; L cap Z^3 : Q_base=(563009, -3094908, 89) + n*(1, -22, 121)
+t=5 representant x_t = 5/1 ; L cap Z^3 : Q_base=(254957, -633960, 5) + n*(1, -10, 25)
+t=6 representant x_t = 13/1 ; L cap Z^3 : Q_base=(663988, -4305678, 52) + n*(1, -26, 169)
+

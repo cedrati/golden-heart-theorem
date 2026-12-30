@@ -1,6 +1,8 @@
 # Piste QC : la forme quadratique propre à chaque classe (travail inachevé)
 
-**Statut : inachevé.** L'agent a été arrêté le 30/12/2026 vers 9 h 21, avant d'écrire son rapport. Les scripts et leurs sorties sont publiés tels quels. La session principale a seulement relu les sorties et rédigé ce résumé, sans les recalculer. **Rien ici n'est démontré** : ce sont des observations calculées, à confirmer.
+**Statut : inachevé. Suite et vérification dans [`QC2/`](../QC2/REPORT.md)**, qui confirme la séparation modulo 32 et 49 mais montre qu'elle ne donne aucune obstruction.
+
+**Statut d'origine : inachevé.** L'agent a été arrêté le 30/12/2026 vers 9 h 21, avant d'écrire son rapport. Les scripts et leurs sorties sont publiés tels quels. La session principale a seulement relu les sorties et rédigé ce résumé, sans les recalculer. **Rien ici n'est démontré** : ce sont des observations calculées, à confirmer.
 
 Les 6 classes de m = 28 : jumelles `jum` (1,9,11,2,2) et `mir` (1,2,2,11,9) ; classes fertiles `cous` (2,2,5,5,5), `tem` (1,1,1,2,1,2,1,2,6), `c1483` (1,4,8,3,5) et `c1538` (1,5,3,8,4). D'après l'agent MU, d₂ = Y²[H(x) + Q_cl(x,1)], avec le même H pour toutes.
 
