@@ -307,4 +307,12 @@ So replacing the pair (<i>c</i>,<i>c</i>′) by (<i>E</i>·<i>c</i>,<i>E</i>·<i
 5. *Intensity is not enough; the phase matters.* <i>d</i><sub>2</sub> is an even coefficient and does not see orientation; the odd coefficients (the "phase", which changes sign in the mirror) separate every accidental solution from the true coincidences (**computed**). Asking for both at once is much stronger than <i>d</i><sub>2</sub> = 0 alone, and the twins are chiral (**direction to explore**).
 6. *A result beyond the twins.* The parity theorem is a one-addition test: if the sum of the word is even, there is no coincidence (**Lean**). It excludes almost half of the classes, and is probably the most directly usable result of this section.
 
+**In pictures.** The first figure is exact: the fractions coloured by parity, and the axis of <i>E</i> between its two fixed points the roots of 259<i>x</i><sup>2</sup> − 183<i>x</i> − 116 = 0, about −0.403 and 1.110. The second is schematic: it shows the shape of the surface <i>X</i><sub>0</sub>(28) (genus 2, 6 cusps) and the closed loop that the axis draws on it, but not its true path. The third sums up where the twins stand.
+
+<p align="center"><img src="figures/twins_farey.svg" alt="The Farey tessellation between -0.7 and 1.4, with the fractions coloured by parity (odd/odd, odd/even, even/odd). A large gold arc, the axis of E, goes from -0.403 to 1.110. E mod 2 keeps all three colours." width="860"></p>
+
+<p align="center"><img src="figures/twins_surface.svg" alt="A surface with two holes (genus 2) and six cusps. A dashed gold loop goes around both holes: the axis of E closed up, of length about 13.3. The drawing is schematic." width="860"></p>
+
+<p align="center"><img src="figures/twins_status.svg" alt="Status of the twins. Lean: if n is not congruent to plus or minus 2 mod 7, no coincidence; double zero and mirror. Computed: no coincidence up to 10 to the 11; |d2| at least 1680 up to denominator 1000. Written proof: no other symmetry. Open: n congruent to plus or minus 2 mod 7 and n beyond 10 to the 11." width="860"></p>
+
 **What we would do next.** Write a short note with the parity theorem, the reduction to <i>d</i><sub>2</sub>, the mod-7 law, the search up to 10<sup>11</sup> and the open question stated with the strategy of shapes, and submit it to specialists of Dedekind sums, of <i>q</i>-rationals or of knots.

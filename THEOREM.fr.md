@@ -307,4 +307,12 @@ Remplacer le couple (<i>c</i>,<i>c</i>′) par (<i>E</i>·<i>c</i>,<i>E</i>·<i>
 5. *L'intensité ne suffit pas, la phase compte.* <i>d</i><sub>2</sub> est un coefficient pair et ne voit pas l'orientation ; les coefficients impairs (la « phase », qui change de signe dans le miroir) séparent toutes les solutions accidentelles des vraies coïncidences (**calculé**). Exiger les deux à la fois est bien plus fort que <i>d</i><sub>2</sub> = 0 seul, et les jumelles sont chirales (**piste à explorer**).
 6. *Un résultat qui dépasse les jumelles.* Le théorème de parité est un test en une addition : si la somme du mot est paire, il n'y a aucune coïncidence (**Lean**). Il exclut presque la moitié des classes, et c'est sans doute le résultat le plus directement utilisable de cette partie.
 
+**En images.** Le premier schéma est exact : les fractions colorées selon la parité, et l'axe de <i>E</i> entre ses deux points fixes racines de 259<i>x</i><sup>2</sup> − 183<i>x</i> − 116 = 0, soit environ −0,403 et 1,110. Le deuxième est schématique : il montre la forme de la surface <i>X</i><sub>0</sub>(28) (genre 2, 6 pointes) et la boucle fermée que dessine l'axe, mais pas son tracé réel. Le troisième résume l'état des jumelles.
+
+<p align="center"><img src="figures/twins_farey_fr.svg" alt="Le pavage de Farey entre -0,7 et 1,4, avec les fractions colorées selon la parité (impair/impair, impair/pair, pair/impair). Un grand arc doré, l'axe de E, va de -0,403 à 1,110. E modulo 2 garde les trois couleurs." width="860"></p>
+
+<p align="center"><img src="figures/twins_surface_fr.svg" alt="Une surface à deux trous (genre 2) avec six pointes. Une boucle dorée en pointillés passe autour des deux trous : c'est l'axe de E refermé, de longueur environ 13,3. Le tracé est schématique." width="860"></p>
+
+<p align="center"><img src="figures/twins_status_fr.svg" alt="Tableau de l'état des jumelles. Lean : si n n'est pas congru à plus ou moins 2 modulo 7, aucune coïncidence ; zéro double et miroir. Calculé : aucune coïncidence jusqu'à 10 puissance 11 ; |d2| au moins 1680 jusqu'au dénominateur 1000. Preuve écrite : pas d'autre symétrie. Ouvert : n congru à plus ou moins 2 modulo 7 et n au-delà de 10 puissance 11." width="860"></p>
+
 **Ce que nous ferions ensuite.** Rédiger une note courte avec le théorème de parité, la réduction à <i>d</i><sub>2</sub>, la loi modulo 7, la recherche jusqu'à 10<sup>11</sup> et la question ouverte posée avec la stratégie des formes, et la soumettre à des spécialistes des sommes de Dedekind, des <i>q</i>-rationnels ou des nœuds.

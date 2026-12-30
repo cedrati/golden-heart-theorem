@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 500" role="img" font-family="system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif"><title>The twins (1,9,11,2,2) and (1,2,2,11,9): where things stand</title><defs><marker id="a1f2a36" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="4.6" markerHeight="4.6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#1f2a36"/></marker><marker id="a5b6876" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="4.6" markerHeight="4.6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#5b6876"/></marker><marker id="a2563a8" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="4.6" markerHeight="4.6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#2563a8"/></marker><marker id="ad4691e" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="4.6" markerHeight="4.6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#d4691e"/></marker><marker id="a2f8557" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="4.6" markerHeight="4.6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#2f8557"/></marker><marker id="ab3372f" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="4.6" markerHeight="4.6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#b3372f"/></marker></defs><rect width="860" height="500" rx="14" fill="#ffffff"/><text x="430.0" y="40.0" font-size="22" fill="#1f2a36" text-anchor="middle" font-weight="600" >The twins (1,9,11,2,2) and (1,2,2,11,9): where things stand</text>
+<rect x="40.0" y="80.0" width="780.0" height="52.0" rx="10" fill="#e2f1e8" stroke="#2f8557" stroke-width="1.5" />
+<text x="60.0" y="112.0" font-size="15" fill="#2f8557" text-anchor="start" font-weight="600" >Lean</text>
+<text x="250.0" y="112.0" font-size="15" fill="#1f2a36" text-anchor="start" font-weight="400" >if n ≢ ±2 (mod 7), no coincidence</text>
+<rect x="40.0" y="144.0" width="780.0" height="52.0" rx="10" fill="#e2f1e8" stroke="#2f8557" stroke-width="1.5" />
+<text x="60.0" y="176.0" font-size="15" fill="#2f8557" text-anchor="start" font-weight="600" >Lean</text>
+<text x="250.0" y="176.0" font-size="15" fill="#1f2a36" text-anchor="start" font-weight="400" >double zero at u = 1, and mirror: d₂(E·c) = −d₂(c)</text>
+<rect x="40.0" y="208.0" width="780.0" height="52.0" rx="10" fill="#e4eef8" stroke="#2563a8" stroke-width="1.5" />
+<text x="60.0" y="240.0" font-size="15" fill="#2563a8" text-anchor="start" font-weight="600" >Computed</text>
+<text x="250.0" y="240.0" font-size="15" fill="#1f2a36" text-anchor="start" font-weight="400" >no coincidence with n ≤ 10¹¹ (completeness: written proof)</text>
+<rect x="40.0" y="272.0" width="780.0" height="52.0" rx="10" fill="#e4eef8" stroke="#2563a8" stroke-width="1.5" />
+<text x="60.0" y="304.0" font-size="15" fill="#2563a8" text-anchor="start" font-weight="600" >Computed</text>
+<text x="250.0" y="304.0" font-size="15" fill="#1f2a36" text-anchor="start" font-weight="400" >|d₂| ≥ 1680 = 240 × 7 for every denominator ≤ 1000</text>
+<rect x="40.0" y="336.0" width="780.0" height="52.0" rx="10" fill="#fbeadd" stroke="#d4691e" stroke-width="1.5" />
+<text x="60.0" y="368.0" font-size="15" fill="#d4691e" text-anchor="start" font-weight="600" >Written proof</text>
+<text x="250.0" y="368.0" font-size="15" fill="#1f2a36" text-anchor="start" font-weight="400" >no other symmetry: the matrices commuting with E are ±Eᵏ</text>
+<rect x="40.0" y="400.0" width="780.0" height="52.0" rx="10" fill="#f8e3e1" stroke="#b3372f" stroke-width="1.5" />
+<text x="60.0" y="432.0" font-size="15" fill="#b3372f" text-anchor="start" font-weight="600" >Open</text>
+<text x="250.0" y="432.0" font-size="15" fill="#1f2a36" text-anchor="start" font-weight="400" >n ≡ ±2 (mod 7) and n > 10¹¹</text>
+<text x="430.0" y="478.0" font-size="14" fill="#5b6876" text-anchor="middle" font-weight="400" >n is the common determinant of the two knots; d₂ is the integer that a coincidence forces to vanish.</text></svg>
