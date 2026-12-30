@@ -57,6 +57,10 @@ The objects of this work also live in physics. These are known facts, not our re
 
 The local-global tension also has a physical image: local laws at each point, and a global shape of space that the local laws do not see. In our problem, the local tests see nothing, and the answer may sit in the global geometry of the surface <i>X</i><sub>0</sub>(28), its cusps and its closed loop (**interpretation**).
 
+**Closed orbits and hidden symmetry** (**interpretation**). A classical orbit in a 1/r potential, a planet or a classical electron, closes up because of a hidden symmetry (the Runge–Lenz vector). In our problem, every zero found in a fertile class comes with an extra symmetry: <i>M</i> intertwines two parabolic matrices (**written proof** that a soil is equivalent to this, agent Z). The twins seem to have no extra symmetry: the only matrices that commute with <i>E</i> are ±<i>E</i><sup><i>k</i></sup> (**written proof**). In this image, they would be an orbit that never closes. Two more analogies: <i>d</i><sub>2</sub> only takes values on discrete levels, with a gap between 0 and 1680, like energy levels; and the mod-7 law forbids a zero unless <i>n</i> ≡ ±2 (mod 7), like a selection rule.
+
+**A bridge between closed orbits and spectra.** The Selberg trace formula (1956) relates the lengths of the closed geodesics of a surface, such as the loop of length about 13.3 that the twins' axis draws on <i>X</i><sub>0</sub>(28), to the spectrum of that surface. Its counterpart in physics is the Gutzwiller trace formula (1971), which relates the classical periodic orbits of a system to its quantum energy levels. Our objects (closed geodesics, Eisenstein series, Hecke operators with eigenvalues 1 + <i>p</i><sup>3</sup>) live in this setting. Such a formula might help to control the size of <i>d</i><sub>2</sub> along the orbit; this has not been tried.
+
 > **Question 7.** Can tools from physics, such as Farey-tail sums, holography or state counting, help with Question 1? Nothing suggests that the twins teach us anything about quantum gravity; the shared language is a source of tools, not a physical discovery.
 
 ## 5. A question about the method
